@@ -740,6 +740,11 @@
       "url": "https://esolangs.org",
       "type": "wiki",
       "notes": "Community-maintained wiki cataloging esoteric/joke/minimalist programming languages in exhaustive, lore-rich detail — creator histories, design philosophy, IRC community, companion 'Esoteric Files Archive' of implementations. Deep hobbyist rabbit hole, good recurring hunting ground for future obsession scouting."
+    },
+    {
+      "url": "https://isfa.org",
+      "type": "specialist nonprofit archive",
+      "notes": "International String Figure Association (founded 1978) — small-group-run site preserving string figure traditions worldwide via bulletins, bibliographies, and regional projects (e.g. the Arctic String Figure Project at isfa.org/arctic.htm, which links out to the Huma-Num Inuit Corpus database). Rich vein for future 'hidden gem' entries beyond today's Arctic angle — e.g. Pacific Islander or African string figure traditions documented in the same bulletin archive."
     }
   ]
 }
