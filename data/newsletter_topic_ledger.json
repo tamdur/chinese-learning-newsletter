@@ -1,46 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-10-29",
-      "rank": 1,
-      "topic_id": "ai",
-      "topic": "AI investment boom",
-      "angle": "The AI-bubble story turns to the companies selling compute. After the IMF's overvaluation warning (14 Oct), the Anthropic IPO entries (11-19 Oct) and the finding that ordinary companies see no return yet (26 Oct), Google Cloud's fastest growth in years is the first hard sign that the $800B capex wave is bringing in revenue for the hyperscalers that sell AI compute, even if their customers aren't profiting yet.",
-      "headline": "谷歌雲端收入翻倍，AI投資開始回本"
-    },
-    {
-      "date": "2026-10-29",
-      "rank": 2,
-      "topic_id": "economics",
-      "topic": "Global monetary tightening",
-      "angle": "The 27 Oct three-central-banks preview gets its first answer. The Fed decides whether September's surprise hike was a one-off or the start of a tightening run, and the Chair's language shows how Washington weighs war-driven inflation against a slowing economy a week before the midterms.",
-      "headline": "聯準會決定不升息，兩人投反對票"
-    },
-    {
-      "date": "2026-10-29",
-      "rank": 3,
-      "topic_id": "chicago",
-      "topic": "Chicago transit",
-      "angle": "Chicago transit seen through ageing infrastructure and service disruption: a single river bridge took out two 'L' lines for over a week and ran late. This differs from 6 Oct's Metra battery-train technology entry.",
-      "headline": "湖街橋完工，綠線和粉紅線恢復行駛"
-    },
-    {
-      "date": "2026-10-29",
-      "rank": 4,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Bears",
-      "angle": "A contender-test lens rather than another quarterback-health or result story: for the first time this season the Bears face the defending champion, so the question is whether a 5-2 start built partly on soft opponents is real. This differs from 22 Oct's short-week schedule preview and 24 Oct's Patriots result.",
-      "headline": "熊隊碰上冠軍海鷹隊，是真強還是運氣好？"
-    },
-    {
-      "date": "2026-10-29",
-      "rank": 5,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "The hardest league trip of the autumn, now without Saka. The player the beat profiled on 17 Oct as Arsenal's answer to the striker shortage is injured, so the question is where the goals come from at Anfield days after the League Cup embarrassment. This differs from 28 Oct's cup-exit result and 25 Oct's Everton win.",
-      "headline": "少了薩卡，兵工廠要去利物浦搶分"
-    },
-    {
       "date": "2026-10-30",
       "rank": 1,
       "topic_id": "sports-chicago",
@@ -815,6 +775,14 @@
       "topic": "Arsenal FC",
       "angle": "Pre-City team news as a 'who is actually available for the title clash' lens: Raya's fitness after the keeper scare, Saliba's second comeback, and Saka's return target slipping later into December.",
       "headline": "David Raya misses Arsenal training as Mikel Arteta issues update ahead of Man City game"
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 5,
+      "topic_id": "sports-chicago",
+      "topic": "Michigan football",
+      "angle": "The answer to the 28 Nov 'season-arc verdict' preview: Whittingham's first-year rebuild ends its regular season 6-6 after a historic 45-0 shutout in Columbus, so the story is the size of the gap between Michigan and its rival, and what a bowl-eligible but rivalry-humiliated first year means going into the offseason.",
+      "headline": "Ohio State routs Michigan 45-0 in 'The Game'"
     }
   ]
 }
