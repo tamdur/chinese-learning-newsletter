@@ -745,6 +745,11 @@
       "url": "https://isfa.org",
       "type": "specialist nonprofit archive",
       "notes": "International String Figure Association (founded 1978) — small-group-run site preserving string figure traditions worldwide via bulletins, bibliographies, and regional projects (e.g. the Arctic String Figure Project at isfa.org/arctic.htm, which links out to the Huma-Num Inuit Corpus database). Rich vein for future 'hidden gem' entries beyond today's Arctic angle — e.g. Pacific Islander or African string figure traditions documented in the same bulletin archive."
+    },
+    {
+      "url": "https://curlie.org/en/Recreation/Radio/Amateur/VHF/Moonbounce",
+      "type": "aggregator",
+      "notes": "Human-edited Curlie (ex-DMOZ) directory category collecting personal EME/moonbounce station pages (Alaska, Greenland expeditions, conference notes) — a good hunting ground for future amateur-radio/passive-reflector gems distinct from today's VA7MM pick."
     }
   ]
 }
