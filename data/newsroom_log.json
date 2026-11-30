@@ -1,0 +1,21 @@
+{
+  "issues": [
+    {
+      "date": "2026-11-30",
+      "candidates": 144,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "news",
+        "follow-up",
+        "news",
+        "follow-up",
+        "follow-up"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "The lead is AI safety: Amodei's 'Pace the Frontier, Part 2' (with a concrete speed-limit law proposal) and OpenAI's 'People must remain in control' came out on the same day; both primary texts fetched to confirm details. Spain runs second as the payoff of the 27 Nov preview: PP won, Sánchez conceded and today resigned as party leader, PP–Vox coalition next. Nvidia runs third as a real turn: the reader last read the board refused to bring Huang back; an SEC 8-K shows he was reinstated on Nov 23 and he faces Congress this week. BAAJA permitting reform fills the US national slot as an overlooked move with lasting effects, relevant to energy and data-centre buildout; vote tallies conflict, so passage is attributed to NPR without a date.\n\nDropped: Anthropic ML-KEM cryptanalysis claim (Guardian/MR/HN) — unverifiable today, held for tomorrow if Anthropic confirms. Dec 11 shutdown deadline (already known, nothing decided). Proposal E (failed Nov 3, four weeks stale); Benson transition grumbling (horse-race); U-M athletics culture review (July). End of hurricane season and PERILS Raphaela loss estimate (routine for a cat modeler). Sarkozy appeal and New Mexico inmate escape (water-cooler).\n\nSports: Michigan basketball weekend results not findable; Bears had no game since Thursday. Slots went to an Arsenal follow-up (Kroenke at a transfer summit, City's formal letter to PGMOL) and a Michigan football what-next piece (bowl bid, firing calls, buyout, portal), with football facts flagged for attribution."
+    }
+  ]
+}
