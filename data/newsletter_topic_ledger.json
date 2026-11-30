@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-10-30",
-      "rank": 1,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan football",
-      "angle": "A bounce-back preview after the Indiana overtime loss (a result the paper never printed): can Whittingham's first-year rebuild steady itself against a struggling Rutgers side it is favoured to beat? This differs from 23 Oct's betting-line underdog preview, 21 Oct's quarterback change and 15 Oct's two-rebuilds Penn State preview.",
-      "headline": "密西根萬聖節出戰羅格斯，想找回信心"
-    },
-    {
       "date": "2026-10-31",
       "rank": 1,
       "topic_id": "world",
@@ -783,6 +775,14 @@
       "topic": "Michigan football",
       "angle": "The answer to the 28 Nov 'season-arc verdict' preview: Whittingham's first-year rebuild ends its regular season 6-6 after a historic 45-0 shutout in Columbus, so the story is the size of the gap between Michigan and its rival, and what a bowl-eligible but rivalry-humiliated first year means going into the offseason.",
       "headline": "Ohio State routs Michigan 45-0 in 'The Game'"
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 6,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "angle": "Day-one result of the 28 Nov 'who is available for the title clash' preview: the actual outcome of the Arsenal-Man City title-race meeting, built around a controversial late VAR penalty call and Maresca's public complaint, not a squad-news or injury angle.",
+      "headline": "Arsenal 2-2 Manchester City: VAR spares Gyokeres, Maresca wants an apology"
     }
   ]
 }
