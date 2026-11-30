@@ -129,7 +129,9 @@ def main() -> int:
     # Idempotent: a same-day re-run doesn't re-log ledger entries, but it still
     # writes the newsroom log (the assembler stages that file; a missing path
     # would abort `git add` and the whole issue commit).
-    already_logged = any(isinstance(e, dict) and e.get("date") == issue_date for e in entries)
+    # Idempotent per story, not per day: a re-run skips stories already logged for
+    # this date, while a second issue the same day still records its new stories.
+    logged = {(e.get("date"), e.get("topic")) for e in entries if isinstance(e, dict)}
 
     articles = load_json(ARTICLES_PATH)
     cn_headlines, echoed = printed_headlines_by_rank(articles)
@@ -138,14 +140,6 @@ def main() -> int:
               "falling back to article_id (may misalign if the writer skipped a story)")
 
     stories = [s for s in stories if isinstance(s, dict)]
-    if already_logged:
-        printed = [s.get("rank") for s in stories
-                   if not isinstance(articles, list) or s.get("rank") in cn_headlines]
-        dropped = [{"rank": s.get("rank"), "title": s.get("title", "")} for s in stories
-                   if s.get("rank") not in printed]
-        append_newsroom_log(issue_date, stories, printed, dropped, selected_doc)
-        print(f"ledger_update: {issue_date} already in ledger; newsroom log updated, ledger unchanged")
-        return 0
     added = 0
     dropped = []
     printed_ranks = []
@@ -155,6 +149,8 @@ def main() -> int:
             dropped.append({"rank": rank, "title": story.get("title", "")})
             continue
         printed_ranks.append(rank)
+        if (issue_date, story.get("topic", "")) in logged:
+            continue
         entries.append({
             "date": issue_date,
             "rank": rank,

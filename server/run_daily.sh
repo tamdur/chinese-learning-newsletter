@@ -12,6 +12,12 @@
 set -uo pipefail
 # cron's PATH lacks ~/.local/bin, where `claude` lives
 export PATH="$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
+# commits need an author; don't depend on the clone's git config
+export GIT_AUTHOR_NAME=Claude GIT_AUTHOR_EMAIL=noreply@anthropic.com
+export GIT_COMMITTER_NAME=Claude GIT_COMMITTER_EMAIL=noreply@anthropic.com
+# The run pulls main, which may rewrite this very file mid-run. Wrapping the body
+# in { ...; exit; } makes bash read the whole script before executing any of it.
+{
 REPO="${DUBAO_REPO:-$HOME/work/dubao}"
 BRANCH="${DUBAO_BRANCH:-main}"
 RUN_HOUR="${DUBAO_RUN_HOUR:-5}"
@@ -74,6 +80,8 @@ printf '{"date": "%s", "branch": "%s"}\n' "$today" "$BRANCH" >data/prefetch/runn
 step flags python3 server/study.py export data/prefetch/flags.json || true
 
 push() {  # publish local commits; verify origin matches byte-for-byte
+  # a pipeline that built pages but didn't commit them must fail, not "push nothing"
+  [[ -z "$(git status --porcelain docs/)" ]] || { echo "uncommitted changes in docs/:"; git status --short docs/ | head; return 1; }
   git push -q origin "HEAD:$BRANCH" &&
   git fetch -q origin "$BRANCH" &&
   [[ -z "$(git diff "origin/$BRANCH"..HEAD --name-only)" ]]
@@ -108,3 +116,4 @@ else
   rc=1
 fi
 exit $rc
+}
