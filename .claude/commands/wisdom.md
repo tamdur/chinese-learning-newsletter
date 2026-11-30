@@ -6,6 +6,21 @@ All intermediate results are checkpointed to `data/pipeline/`.
 
 ---
 
+## Runner mode (agentbox)
+
+First check for `data/prefetch/runner.json`. If it exists and its `"date"` is
+today (Eastern), you are running under `server/run_daily.sh` on agentbox, where
+shell commands have **no network access** (sandbox). The runner has already done
+every network step for you, so:
+
+- **Skip the git sync step** (checkout/fetch/pull) — the runner pulled the
+  correct branch just before starting you. Do not change branches.
+- **Never run `git push`, `git fetch` or `git pull`, and never use
+  `mcp__github__push_files`.** At the commit/push step, make the local commit
+  only; the runner pushes after you finish and verifies the push.
+
+Everything else (agents, WebSearch/WebFetch, local scripts) works normally.
+
 ## Step 0a: Sync working tree with origin/main
 
 The cloud Routine's VM may retain working-tree state across runs.
@@ -25,12 +40,12 @@ git pull --rebase origin main
 
 If `git pull` reports conflicts, stop and surface the error.
 
-## Step 0b: Determine today's date in Chicago time
+## Step 0b: Determine today's date in Eastern time (Ann Arbor)
 
-**Do not trust the injected `# currentDate` for `{today}`.** Cloud schedulers may run in UTC, which can put the orchestrator on a different calendar day than Chicago — and Heart Sutra segment selection depends on day-of-week. Compute the authoritative date and weekday once, here, and reuse for every downstream substitution:
+**Do not trust the injected `# currentDate` for `{today}`.** Cloud schedulers may run in UTC, which can put the orchestrator on a different calendar day than Ann Arbor (America/Detroit) — and Heart Sutra segment selection depends on day-of-week. Compute the authoritative date and weekday once, here, and reuse for every downstream substitution:
 
 ```bash
-python3 -c "from datetime import datetime; from zoneinfo import ZoneInfo; n=datetime.now(ZoneInfo('America/Chicago')); print(n.strftime('%Y-%m-%d')); print(n.weekday())"
+python3 -c "from datetime import datetime; from zoneinfo import ZoneInfo; n=datetime.now(ZoneInfo('America/Detroit')); print(n.strftime('%Y-%m-%d')); print(n.weekday())"
 ```
 
 First line is `{today}`. Second line is the day-of-week index (Monday=0, Sunday=6) for Heart Sutra segment selection.
@@ -46,7 +61,7 @@ Read these files:
 
 ## Step 2: Select today's content
 
-Determine today's date in America/Chicago timezone.
+Determine today's date in America/Detroit timezone.
 
 For each enabled section in `config/wisdom.json`:
 
@@ -91,19 +106,30 @@ If no cached translation exists, dispatch a **translator-classical** agent:
 
 Write all translations to `data/pipeline/translations.json`.
 
-## Step 5: Build glossary
+## Step 5: Context-correct readings
 
-Follow the same glossary pipeline as the newsletter:
+Same as the newsletter's Step 5.5 (replaces the old glossary):
 
-**5a. Ensure CEDICT dictionary exists, then run dictionary pre-match:**
+**5a. Prepare** (dictionary pass; builds the MOE index on first run):
 ```bash
-if [ ! -f data/cedict_dictionary.json ]; then
-  python3 scripts/build_dictionary.py
-fi
-python3 scripts/glossary_lookup.py
+python3 scripts/build_moe_index.py
+python3 scripts/annotate.py prepare --articles data/pipeline/articles.json
 ```
 
-**5b-5f.** Follow the same glossary-chars and glossary-words agent dispatch, merge script, and remediation steps as documented in `.claude/commands/newsletter.md` (Steps 5.5b through 5.5f). All agents write their own output files to `data/pipeline/`; the merge script writes `glossary.json`.
+**5b. Dispatch the reading-annotator agent** (Opus). It reads `data/pipeline/annotate_in.json` and writes `data/pipeline/annotate_out.json` itself:
+- Agent prompt: "Annotate today's text. Input: data/pipeline/annotate_in.json. Output: data/pipeline/annotate_out.json. Follow the instructions in your agent definition."
+
+If the page is long (more than ~1,500 characters across blocks), split `annotate_in.json` into two halves by block and dispatch two agents in parallel writing `annotate_out_1.json` / `annotate_out_2.json`, then merge their `blocks` lists into `annotate_out.json` with a short Python one-liner.
+
+**5c. Validate** — checks every reading against the Taiwan MOE dictionaries, repairs any it doesn't allow (logged), and writes `data/pipeline/readings.json`:
+```bash
+python3 scripts/annotate.py validate
+```
+If it exits with code 3, some blocks were missed or garbled by the agent (they now carry dictionary readings flagged "not checked in context"). Re-annotate exactly those, once:
+```bash
+python3 scripts/annotate.py prepare --articles data/pipeline/articles.json --only data/pipeline/annotate_retry.json --out data/pipeline/annotate_in_retry.json
+```
+Dispatch the reading-annotator with input `data/pipeline/annotate_in_retry.json` and output `data/pipeline/annotate_out_retry.json`, then run `python3 scripts/annotate.py validate` again (it merges the retry output over the first). If it still exits 3, continue — those blocks ship with flagged dictionary readings; list them in the run summary. If the agent produced nothing at all, continue anyway: the assembler gives every block dictionary readings flagged as unchecked.
 
 ## Step 6: Assemble and validate
 
@@ -124,9 +150,15 @@ Update `data/wisdom_progress.json`:
 ## Step 8: Commit and push (chunked + verified)
 
 ```bash
-git add docs/wisdom.html docs/archive/wisdom/ docs/shared.css docs/shared.js docs/glossary/ data/wisdom_progress.json
+git add -A docs/ data/wisdom_progress.json
 git commit -m "Daily Wisdom {today}"
 ```
+
+**First, try a real git push** — byte-exact, and what agentbox uses (deploy key):
+```bash
+git push origin HEAD:main
+```
+If it succeeds, run `git fetch origin main && git diff origin/main..HEAD --name-only` (must print nothing), skip the MCP procedure below, and go to the next step. Only if it fails (the cloud routine's git proxy returns HTTP 403) use the MCP procedure, which has the model retype each file — it has corrupted Chinese characters before, so it is the fallback, not the default.
 
 The cloud Routine uses `mcp__github__push_files` (the git proxy
 returns HTTP 403 on push). A single push call has been observed to

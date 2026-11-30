@@ -65,7 +65,7 @@ Instructions:
 2. Use WebFetch on the best source you find.
 3. Write the article from what you learn.
 
-Reading level: Grade 4 Taiwanese elementary school. Common characters, straightforward grammar. Traditional Chinese (繁體中文) only.
+Reading level: Grade 3 Taiwanese elementary school (see config/settings.json). Short sentences, everyday words, common characters. Traditional Chinese (繁體中文) only.
 
 Tone: A knowledgeable friend explaining the news over coffee. Casual but informed.
 
@@ -109,43 +109,18 @@ Format: `["<p>English translation...</p><p>Second paragraph...</p>"]`
 
 IMPORTANT: If the translator returns a JSON object (e.g., `{"body_en": "..."}`) instead of a plain string, extract the string value. The checkpoint MUST be an array of strings, not an array of objects.
 
-## Step 4: Build glossary
+## Step 4: Context-correct readings
 
-**4a. Dictionary pre-match:**
-
+Same as the newsletter's Step 5.5, on the SE article in `data/pipeline/articles.json`:
 ```bash
-python3 scripts/glossary_lookup.py
+python3 scripts/build_moe_index.py
+python3 scripts/annotate.py prepare --articles data/pipeline/articles.json
 ```
-
-**4b. Agent word lookup:**
-
-Strip `<span class="c">` tags from headline and body to get plain text. Dispatch a **glossary-words** agent (Sonnet):
-
-Agent prompt:
-```
-Be aggressive about coverage — include ALL proper nouns (especially transliterated names), ALL compound words, ALL technical terms. More entries is always better than fewer. When in doubt, include it.
-
-TEXT:
-{article_plain_text}
-```
-
-The agent MUST return a JSON **object** (NOT an array) where each key is a Chinese word and each value has "zhuyin" and "english" fields:
-
-```json
-{"台積電": {"zhuyin": "ㄊㄞˊ ㄐㄧ ㄉㄧㄢˋ", "english": "TSMC"}}
-```
-
-Write the agent's response to `data/pipeline/glossary_agent_words.json` using the Write tool.
-
-IMPORTANT: If the agent returns an array like `[{"word": "X", "zhuyin": "Y", "english": "Z"}]`, convert it to dict format before writing: `{"X": {"zhuyin": "Y", "english": "Z"}}`.
-
-**4c. Merge and validate:**
-
+Dispatch the **reading-annotator** agent: "Annotate today's text. Input: data/pipeline/annotate_in.json. Output: data/pipeline/annotate_out.json. Follow the instructions in your agent definition." Then:
 ```bash
-python3 scripts/glossary_merge.py
+python3 scripts/annotate.py validate
 ```
-
-This merges dictionary pre-match + agent entries, validates zhuyin (Bopomofo only), and writes `data/pipeline/glossary.json`.
+(Exit code 3 = some blocks fell back to dictionary readings; re-annotate them once as in the newsletter's Step 5.5c, or continue — they are flagged "not checked in context".)
 
 ## Step 5: Insert into docs/index.html
 
@@ -153,7 +128,7 @@ This merges dictionary pre-match + agent entries, validates zhuyin (Bopomofo onl
 python3 scripts/insert_se.py
 ```
 
-This script reads checkpoint files from `data/pipeline/`, normalizes field names if needed, builds the SE HTML, inserts it into `docs/index.html` (creating the special-editions container if needed), and merges the new glossary into the existing GLOSSARY object.
+This script reads checkpoint files from `data/pipeline/`, normalizes field names if needed, builds the SE HTML, inserts it into `docs/index.html` (creating the special-editions container if needed), and appends the SE's readings to the page's word table (a new content-hashed `docs/readings/` file; legacy pages without readings still get the old glossary merge).
 
 ## Step 6: Validate
 
@@ -166,7 +141,7 @@ python3 scripts/validate.py --page-type newsletter
 Run these as **separate Bash calls** (each must complete before the next):
 
 ```bash
-git add docs/index.html
+git add -A docs/
 ```
 ```bash
 git commit -m "Special Edition: {topic_short}"

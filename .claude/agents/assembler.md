@@ -46,7 +46,7 @@ python3 scripts/validate.py
 ### 4. Commit
 
 ```bash
-git add docs/index.html docs/archive/ docs/shared.css docs/shared.js docs/glossary/ data/newsletter_topic_ledger.json
+git add -A docs/ data/newsletter_topic_ledger.json data/newsroom_log.json
 git commit -m "Newsletter {{date}}"
 ```
 

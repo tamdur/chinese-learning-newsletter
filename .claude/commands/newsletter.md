@@ -6,6 +6,26 @@ All intermediate results are checkpointed to `data/pipeline/`. If a previous run
 
 ---
 
+## Runner mode (agentbox)
+
+First check for `data/prefetch/runner.json`. If it exists and its `"date"` is
+today (Eastern), you are running under `server/run_daily.sh` on agentbox, where
+shell commands have **no network access** (sandbox). The runner has already done
+every network step for you, so:
+
+- **Skip the git sync step** (checkout/fetch/pull) — the runner pulled the
+  correct branch just before starting you. Do not change branches.
+- **Never run `git push`, `git fetch` or `git pull`, and never use
+  `mcp__github__push_files`.** At the commit/push step, make the local commit
+  only; the runner pushes after you finish and verifies the push.
+- **Step 2:** do not run `scripts/fetch_feeds.py` and do not dispatch
+  `news-scout-hn`. Use the runner's files instead:
+  `data/prefetch/candidates_feeds.json` and `data/prefetch/candidates_hn.json`
+  (same JSON shape as the feed fetch and the HN scout). Still dispatch the three
+  web-search scouts.
+
+Everything else (agents, WebSearch/WebFetch, local scripts) works normally.
+
 ## Generation
 
 This phase uses the subagent architecture. Execute these steps in order. After each step, **checkpoint results to `data/pipeline/`** using the Write tool.
@@ -33,18 +53,18 @@ git pull --rebase origin main
 If `git pull` reports merge conflicts, stop the pipeline and surface
 the error.
 
-### Step 0a: Determine today's date in Chicago time
+### Step 0a: Determine today's date in Eastern time (Ann Arbor)
 
-**Do not trust the injected `# currentDate` for `{today}`.** Cloud schedulers may run in UTC, which can put the orchestrator on a different calendar day than Chicago. Compute the authoritative date once, here, and reuse it for every downstream `{today}` substitution (scout prompts, selected.json date field, assemble.py --date, commit messages, archive filenames):
+**Do not trust the injected `# currentDate` for `{today}`.** Cloud schedulers may run in UTC, which can put the orchestrator on a different calendar day than Ann Arbor (America/Detroit). Compute the authoritative date once, here, and reuse it for every downstream `{today}` substitution (scout prompts, selected.json date field, assemble.py --date, commit messages, archive filenames):
 
 ```bash
-python3 -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('America/Chicago')).strftime('%Y-%m-%d'))"
+python3 -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('America/Detroit')).strftime('%Y-%m-%d'))"
 ```
 
 Use the stdout of this command — and only this command — as the value of `{today}` for the rest of the pipeline. Same for `{current_hour}` if needed:
 
 ```bash
-python3 -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('America/Chicago')).strftime('%H'))"
+python3 -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('America/Detroit')).strftime('%H'))"
 ```
 
 ### Step 0b: Check for existing checkpoints (resume support)
@@ -53,11 +73,11 @@ Check if `data/pipeline/` exists and contains checkpoint files. If it does:
 
 1. Read `data/pipeline/selected.json` (if it exists) and check its date field
 2. If the date matches today: resume from the latest checkpoint
-   - If `glossary.json` exists → skip to Step 6
-   - If `translations.json` exists but not `glossary.json` → skip to Step 5.5
+   - If `readings.json` exists → skip to Step 5.7
+   - If `translations.json` exists but not `readings.json` → skip to Step 5.5
    - If `articles.json` exists but not `translations.json` → skip to Step 5
    - If `selected.json` exists but not `articles.json` → skip to Step 4
-   - If `candidates.json` exists but not `selected.json` → skip to Step 3
+   - If `candidates.json` exists but not `selected.json` → skip to Step 2.5
 3. If the date does NOT match today: delete all files in `data/pipeline/` and start fresh
 
 If `data/pipeline/` doesn't exist, create it and start from Step 1.
@@ -68,37 +88,51 @@ Read these files directly in this session:
 - `config/settings.json` — reading level, article count, title
 - `config/interests.json` — topics, source hints, selection guidance
 
-### Step 2: Dispatch five scout agents in parallel
+### Step 2: Gather candidates — feeds + four scout agents in parallel
 
-Launch all five simultaneously using the Agent tool:
+Run the RSS fetch (deterministic, real publisher timestamps) and launch the four scout agents simultaneously:
 
-1. **news-scout-hn** (Haiku): Fetch HN front page via Algolia API. No input needed.
+```bash
+python3 scripts/fetch_feeds.py
+```
+Writes `data/pipeline/candidates_feeds.json` (City of Ann Arbor, MLive, Michigan Daily, Bridge Michigan, Michigan Advance, FT Unhedged/Markets, Marginal Revolution, Cubs, BBC Sport Arsenal, ESPN college football). A failed feed is skipped, never fatal.
+
+1. **news-scout-hn** (Haiku): Fetch HN front page via Algolia API.
    - Agent prompt: "Fetch the Hacker News front page stories via the Algolia API. Follow the instructions in your agent definition."
 
-2. **news-scout-rss** (Haiku): Fetch Marginal Revolution, MLB Cubs, and Arsenal FC RSS feeds. No input needed.
-   - Agent prompt: "Fetch and parse RSS feeds for Marginal Revolution, MLB Cubs, and Arsenal FC. Follow the instructions in your agent definition."
+2. **news-scout-web** (Sonnet): The desk — AI (incl. Earth/climate AI), economics & markets, world, business, climate risk, ideas.
+   - Agent prompt: "Today's date is {today}. Run 4-6 targeted web searches as the desk scout. Lead beat: transformative AI, with one search on AI for Earth and climate. Also cover economics & markets, international affairs, business, climate risk, and science/ideas. Sports and Ann Arbor/Michigan local are covered by other desks. Return results as a JSON array. Follow the instructions in your agent definition."
 
-3. **news-scout-web** (Sonnet): The Economist desk — AI, economics, world, business, ideas. Pass today's date.
-   - Agent prompt: "Today's date is {today}. Run 4-6 targeted web searches as the Economist desk. Lead beat: transformative AI. Also cover global economics/finance, international affairs, business & industry, and science/ideas. Sports and Chicago local are covered by other desks. Return results as a JSON array. Follow the instructions in your agent definition."
+3. **news-scout-national** (Sonnet): US national + Ann Arbor / Michigan local.
+   - Agent prompt: "Today's date is {today}. Run 4-6 web searches for consequential US national news and Ann Arbor / Washtenaw / Michigan local news. Sports are covered by the sports desk. Return results as a JSON array. Follow the instructions in your agent definition."
 
-4. **news-scout-national** (Sonnet): National & Chicago desk — US policy, Chicago/Illinois. Pass today's date.
-   - Agent prompt: "Today's date is {today}. Run 2-3 web searches for US governance/policy and Chicago/Illinois local news. Sports are covered by the sports desk. Return results as a JSON array. Follow the instructions in your agent definition."
+4. **news-scout-sports** (Sonnet): The sports remit — Michigan football, Michigan men's & women's basketball, Cubs, Bears, Bulls, Arsenal.
+   - Agent prompt: "Today's date is {today}. Run 4-5 web searches across the sports remit (Michigan football, Michigan men's and women's basketball, Cubs, Bears, Bulls, Arsenal), focusing on teams in season or with real news. Return results as a JSON array. Follow the instructions in your agent definition."
 
-5. **news-scout-sports** (Sonnet): Sports desk — Cubs/Bulls/Bears, Michigan, Arsenal. Pass today's date.
-   - Agent prompt: "Today's date is {today}. Run 3-4 web searches for Chicago sports (Cubs/Bulls/Bears — whichever in season), Michigan football or basketball, and Arsenal FC. Return results as a JSON array. Follow the instructions in your agent definition."
+Wait for all to return.
 
-Wait for all five to return.
+**Checkpoint:** Write the combined list (feeds + the four scouts) to `data/pipeline/candidates.json`. Write the agents' JSON with a small Python merge if it is large, rather than retyping it.
 
-**Checkpoint:** Write combined candidate list to `data/pipeline/candidates.json`.
+### Step 2.5: Build the reader memory
 
-### Step 3: Combine results and dispatch story-selector
+```bash
+python3 scripts/reader_memory.py --today {today}
+```
 
-Merge results from all five scouts into a single candidate list. Launch the **story-selector** agent (Opus):
-- Pass the full combined candidate list as context, prefixed with today's date and approximate time
-- The agent will read `config/interests.json` and `data/newsletter_topic_ledger.json` (its semantic memory of which topics/angles the paper already covered — used to reject same-story-different-day repeats)
-- Agent prompt: "Today is {today}, approximately {current_hour}:00 Chicago time. Here are the candidate stories from today's news scouts:\n\n{combined_candidates}\n\nSelect 6 stories for today's newsletter. Follow the instructions in your agent definition."
+Writes `data/pipeline/reader_memory.md`: the English text of every article printed in the last 14 days — what the reader already knows. The editor judges newness against this, not against the clock.
 
-**Checkpoint:** Write `data/pipeline/selected.json` — the selector's full output (6 selected stories + rationale), with a `"date": "{today}"` field added at the top level. Each selected story now carries `topic` and `angle` fields (in addition to `summary`/`new_development`); these are logged to the topic ledger in Step 7.
+### Step 3: Dispatch the editor (story-selector)
+
+Launch the **story-selector** agent (Opus). It reads `config/editorial_standards.md`, `data/pipeline/reader_memory.md`, the topic ledger, and the candidates; it may run its own web searches when the pool is thin.
+- Agent prompt: "Today is {today}, approximately {current_hour}:00 Eastern time. The candidate pool is in `data/pipeline/candidates.json` ({n} candidates). Put out today's six-story paper. Follow the instructions in your agent definition and return only the JSON."
+
+**Checkpoint:** Write `data/pipeline/selected.json` — the editor's full output, with `"date": "{today}"` at the top level.
+
+**Check, then send back once if needed:**
+```bash
+python3 scripts/newsroom_check.py --articles none
+```
+If it prints FAIL, re-dispatch the editor once with: "Your paper failed these checks:\n{errors}\nYour previous output is in data/pipeline/selected.json. Fix it — find replacement stories if needed — and return the full corrected JSON." Overwrite `selected.json` and re-run the check. If it still fails, continue anyway and list the errors in the run summary (a thin paper is better than no paper).
 
 ### Step 4: Dispatch article-writer
 
@@ -106,84 +140,47 @@ Dispatch the **article-writer** agent (Opus). The agent reads `data/pipeline/sel
 
 - Agent prompt: "Write today's articles. Selected stories are in `data/pipeline/selected.json`. Follow the instructions in your agent definition."
 
-**Verify checkpoint:** After the agent returns, confirm `data/pipeline/articles.json` exists and contains a JSON array of 6 entries (each with `headline_html`, `body_html`, `headline_plain`, `source_label`). If missing or malformed, re-dispatch once.
+**Verify checkpoint:** confirm `data/pipeline/articles.json` exists and holds one entry per selected story, each with `rank`, `headline_html`, `body_html`, `headline_plain`, `source_label`. Then run `python3 scripts/newsroom_check.py`; if it reports an article error (missing rank echo, missing 兵工廠線 slug), re-dispatch the writer once with the errors. If articles.json is missing or malformed, re-dispatch once.
 
 **Why this pattern:** Large structured artifacts are written by the producing agent and read back by the orchestrator. This avoids streaming a large tool result and a large follow-up `Write` call in the same orchestrator turn — both of which can trip stream idle timeouts on the cloud harness. Apply the same pattern to any future agent whose output exceeds a few KB.
 
-### Step 5: Dispatch 6 translators in parallel
+### Step 5: Dispatch translators in parallel (one per article)
 
-Launch all 6 agents simultaneously:
+Launch all agents simultaneously:
 
-**6 translators** (Haiku): For each of the 6 articles, launch a **translator** agent with the plain Chinese text (headline_plain + body text with span tags stripped):
+**Translators** (Haiku): For each article in `articles.json`, launch a **translator** agent with the plain Chinese text (headline_plain + body text with span tags stripped):
 - Agent prompt: "Translate this Traditional Chinese news article to natural English. Maintain paragraph structure. Output HTML <p> tags only.\n\nHeadline: {headline_plain}\n\n{body_text_plain}"
 
-All 6 run concurrently. Wait for all to return.
+All run concurrently. Wait for all to return.
 
-**Checkpoint:** Write `data/pipeline/translations.json` — array of 6 HTML translation strings.
+**Checkpoint:** Write `data/pipeline/translations.json` — array of HTML translation strings, in `articles.json` order.
 
-### Step 5.5: Build and validate glossary
+### Step 5.5: Context-correct readings (Taiwan MOE zhuyin per character)
 
-This step keeps the orchestrator's tool-call payloads small: every agent writes its own output file, and a Python script does the merge/validation. The orchestrator never holds the merged glossary in-context.
+Replaces the old glossary. Every character gets the reading it has *in its
+sentence*, checked against the Taiwan Ministry of Education dictionaries; the
+page popup (desktop hover, mobile tap) and the audio use exactly these.
 
-**5.5a. Ensure CEDICT dictionary exists, then run dictionary pre-match**
-
+**5.5a. Prepare** (dictionary pass; builds the MOE index on first run):
 ```bash
-if [ ! -f data/cedict_dictionary.json ]; then
-  python3 scripts/build_dictionary.py
-fi
-python3 scripts/glossary_lookup.py
+python3 scripts/build_moe_index.py
+python3 scripts/annotate.py prepare --articles data/pipeline/articles.json
 ```
 
-This writes `data/pipeline/glossary_matched.json` (dictionary-resolved entries) and `data/pipeline/glossary_unresolved.txt` (characters needing agent lookup).
+**5.5b. Dispatch the reading-annotator agent** (Opus). It reads `data/pipeline/annotate_in.json` and writes `data/pipeline/annotate_out.json` itself:
+- Agent prompt: "Annotate today's text. Input: data/pipeline/annotate_in.json. Output: data/pipeline/annotate_out.json. Follow the instructions in your agent definition."
 
-If `build_dictionary.py` fails (network error), fall back: skip 5.5a and treat ALL article characters as unresolved in 5.5b, with an empty `glossary_matched.json`.
+If the page is long (more than ~1,500 characters across blocks), split `annotate_in.json` into two halves by block and dispatch two agents in parallel writing `annotate_out_1.json` / `annotate_out_2.json`, then merge their `blocks` lists into `annotate_out.json` with a short Python one-liner.
 
-**5.5b. Dispatch glossary-chars agents for unresolved characters**
-
-Read `data/pipeline/glossary_unresolved.txt`. If empty, skip to 5.5c.
-
-Chunk into batches of 25 characters. For each batch index `i` (starting at 1), dispatch one `glossary-chars` agent in parallel. Each agent prompt MUST include the OUTPUT_PATH:
-
-> "CHARACTER_LIST:\n{characters}\n\nTEXT:\n{plain_text}\n\nOUTPUT_PATH: data/pipeline/glossary_chars_b{i}.tsv"
-
-The agent writes its TSV directly to that unique path and returns a one-line manifest. The orchestrator does NOT need to capture or parse the TSV — the merge script reads it from disk.
-
-**5.5c. Dispatch glossary-words agents (ALWAYS run, in parallel with 5.5b)**
-
-Even when the dictionary resolves all single characters, CEDICT definitions are often too generic for proper nouns, transliterated names, and context-specific compounds. Always dispatch.
-
-Two parallel agents (or 6 if no CEDICT):
-- Agent 1 → `data/pipeline/glossary_words_b1.json` for articles 1-3 plain text
-- Agent 2 → `data/pipeline/glossary_words_b2.json` for articles 4-6 plain text
-
-Each prompt MUST include the OUTPUT_PATH:
-
-> "Be aggressive about coverage — include ALL proper nouns (especially transliterated names), ALL compound words, ALL technical terms. More entries is always better than fewer. When in doubt, include it.\n\nTEXT:\n{article_plain_text}\n\nOUTPUT_PATH: data/pipeline/glossary_words_b{i}.json"
-
-Each agent writes its JSON directly to that unique path and returns a one-line manifest.
-
-**5.5d. Merge and validate**
-
+**5.5c. Validate** — checks every reading against the Taiwan MOE dictionaries, repairs any it doesn't allow (logged), and writes `data/pipeline/readings.json`:
 ```bash
-python3 scripts/glossary_merge.py
+python3 scripts/annotate.py validate
 ```
-
-This script reads `glossary_matched.json` + every `glossary_chars_*.tsv` + every `glossary_words_*.json`, applies override order (dictionary < chars-agent < words-agent), drops entries with non-Bopomofo zhuyin, checks completeness against `articles.json`, and writes `data/pipeline/glossary.json` plus `data/pipeline/glossary_missing.txt`.
-
-**5.5e. Remediation (up to 3 passes)**
-
-Read `data/pipeline/glossary_missing.txt`. If non-empty:
-
-1. Chunk the missing characters into batches of 25.
-2. Dispatch fresh `glossary-chars` agents, each writing to a NEW unique path (e.g. `glossary_chars_r1_b1.tsv` for the first remediation round, batch 1) so prior batch outputs are preserved.
-3. Re-run `python3 scripts/glossary_merge.py`.
-4. Repeat up to 3 remediation rounds total.
-
-After 3 rounds, accept any remaining missing characters and continue — the script's stdout reports the count.
-
-**5.5f. Verify checkpoint**
-
-Confirm `data/pipeline/glossary.json` exists and contains entries. Note any chars from `glossary_missing.txt` for the run summary.
+If it exits with code 3, some blocks were missed or garbled by the agent (they now carry dictionary readings flagged "not checked in context"). Re-annotate exactly those, once:
+```bash
+python3 scripts/annotate.py prepare --articles data/pipeline/articles.json --only data/pipeline/annotate_retry.json --out data/pipeline/annotate_in_retry.json
+```
+Dispatch the reading-annotator with input `data/pipeline/annotate_in_retry.json` and output `data/pipeline/annotate_out_retry.json`, then run `python3 scripts/annotate.py validate` again (it merges the retry output over the first). If it still exits 3, continue — those blocks ship with flagged dictionary readings; list them in the run summary. If the agent produced nothing at all, continue anyway: the assembler gives every block dictionary readings flagged as unchecked.
 
 ### Step 5.7: Update the topic ledger
 
@@ -195,8 +192,10 @@ python3 scripts/ledger_update.py
 ```
 
 This reads `data/pipeline/selected.json` (topic/angle per story) and
-`data/pipeline/articles.json` (Chinese headlines) and appends to the committed
-`data/newsletter_topic_ledger.json`. It is idempotent per date (safe on re-runs)
+`data/pipeline/articles.json` (Chinese headlines, joined on the `rank` each
+article echoes) and appends the PRINTED stories to the committed
+`data/newsletter_topic_ledger.json`. It also appends the day's audit (pool size,
+picks, printed count, the editor's rationale) to `data/newsroom_log.json`. It is idempotent per date (safe on re-runs)
 and trims to the last ~30 days. The assembler stages this file in Step 6's
 commit, so it lands on origin atomically with the issue in Step 6.5 — if the
 push fails, the ledger isn't published either, keeping ledger and site in sync.
@@ -210,6 +209,12 @@ Launch the **assembler** agent (Sonnet) — this is now a validation agent, not 
 - It commits (but does NOT push — the orchestrator handles that)
 
 ### Step 6.5: Push via MCP (chunked + verified)
+
+**First, try a real git push** — byte-exact, and what agentbox uses (deploy key):
+```bash
+git push origin HEAD:main
+```
+If it succeeds, run `git fetch origin main && git diff origin/main..HEAD --name-only` (must print nothing), skip the MCP procedure below, and go to the next step. Only if it fails (the cloud routine's git proxy returns HTTP 403) use the MCP procedure, which has the model retype each file — it has corrupted Chinese characters before, so it is the fallback, not the default.
 
 The cloud Routine uses `mcp__github__push_files` because the git proxy
 returns HTTP 403 on push. A single push call has been observed to
@@ -275,6 +280,7 @@ rm -f data/pipeline/*.json data/pipeline/*.txt data/pipeline/*.tsv
 
 Print a summary:
 
-- The 6 selected story headlines (in Chinese with English titles)
+- The printed headlines (in Chinese with English titles), each with its `story_type`
+- The editor's `rationale` (and `short_paper_reason` if under 6) and the `newsroom_check.py` result
 - Any warnings from assembly or validation
 - **Link:** https://tamdur.github.io/chinese-learning-newsletter/

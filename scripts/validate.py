@@ -15,6 +15,7 @@ Exit codes:
 """
 
 import argparse
+import json
 import re
 import sys
 from pathlib import Path
@@ -103,7 +104,7 @@ def check_character_wrapping(html: str, result: ValidationResult):
     )
 
     for section in body_sections + headlines:
-        stripped = re.sub(r'<span class="c">[^<]*</span>', "", section)
+        stripped = re.sub(r'<span class="c"[^>]*>[^<]*</span>', "", section)
         stripped = re.sub(r"<[^>]+>", "", stripped)
         unwrapped = cjk_pattern.findall(stripped)
         unwrapped = [c for c in unwrapped if c not in "，。「」！？、：（）—"]
@@ -113,7 +114,10 @@ def check_character_wrapping(html: str, result: ValidationResult):
 
 
 def check_glossary(html: str, result: ValidationResult):
-    """Check that GLOSSARY is available (inline or external reference)."""
+    """Check that GLOSSARY is available (inline or external reference).
+    Pages with per-token readings don't need a glossary."""
+    if re.search(r'READINGS_URL\s*=\s*"[^"]+"', html):
+        return
     has_inline = re.search(r"const GLOSSARY = ({.*?});", html, re.DOTALL)
     has_external = "GLOSSARY_URL" in html
 
@@ -168,24 +172,42 @@ def check_translation_toggles(html: str, result: ValidationResult):
 
 
 def check_mobile_glossary_popup(html: str, result: ValidationResult):
-    """Check that the mobile tap-hold glossary popup infrastructure is intact."""
+    """Check that the pronunciation popup (desktop hover + mobile tap) is intact."""
     if 'id="char-popup"' not in html:
-        result.error("Mobile glossary: char-popup element missing")
-    for elem_id in ("popup-char", "popup-zhuyin", "popup-def", "popup-close"):
+        result.error("Popup: char-popup element missing")
+    for elem_id in ("popup-zhuyin", "popup-def", "popup-close", "popup-play"):
         if f'id="{elem_id}"' not in html:
-            result.error(f"Mobile glossary: {elem_id} element missing")
+            result.error(f"Popup: {elem_id} element missing")
+    if "shared.js" not in html:
+        result.error("Popup: shared.js not referenced")
+    if "READINGS_URL" not in html and "GLOSSARY" not in html:
+        result.error("Popup: neither READINGS_URL nor GLOSSARY found")
 
-    if "GLOSSARY" not in html:
-        result.error("Mobile glossary: GLOSSARY variable not found")
 
-    has_external_js = "shared.js" in html
-    has_inline_js = "findLongestMatch" in html
-
-    if not has_external_js and not has_inline_js:
-        result.error("Mobile glossary: JS not found (neither inline nor shared.js)")
-
-    if 'id="lookup-toggle"' not in html:
-        result.error("Mobile glossary: lookup-toggle button missing")
+def check_readings(html: str, result: ValidationResult):
+    """New pages: readings JSON exists and every character span points at a word."""
+    m = re.search(r'READINGS_URL\s*=\s*"([^"]*)"', html)
+    if not m:
+        return                      # legacy page (pre-2026-12): glossary lookup
+    if not m.group(1):
+        result.error("READINGS: new page has no readings file (pronunciations missing)")
+        return
+    path = DOCS / m.group(1)
+    if not path.exists():
+        result.error(f"READINGS: file not found: {m.group(1)}")
+        return
+    words = json.loads(path.read_text(encoding="utf-8")).get("words", [])
+    ids = [int(x) for x in re.findall(r'<span class="c" data-w="(\d+)">', html)]
+    if not ids:
+        result.error("READINGS: no character span carries data-w")
+    elif max(ids) >= len(words):
+        result.error(f"READINGS: data-w {max(ids)} out of range ({len(words)} words)")
+    cjk_spans = len(re.findall(r'<span class="c"[^>]*>[\u4e00-\u9fff]</span>', html))
+    if ids and len(ids) < cjk_spans:
+        result.error(f"READINGS: {cjk_spans - len(ids)} character spans have no reading")
+    unchecked = sum(1 for w in words if w.get("u"))
+    if unchecked:
+        result.warn(f"READINGS: {unchecked} words carry dictionary readings not checked in context")
 
 
 def check_essential_css(html: str, result: ValidationResult):
@@ -279,6 +301,7 @@ def main():
     check_navigation(html, page_type, result)
     check_translation_toggles(html, result)
     check_mobile_glossary_popup(html, result)
+    check_readings(html, result)
     check_essential_css(html, result)
 
     # Page-type-specific checks

@@ -17,7 +17,7 @@ Read `config/obsessions.json` for the `editorial_voice`. This is your writing pe
 
 ### 1. Read context files
 
-- `config/settings.json` — reading level (grade 4 Taiwanese elementary), article length (~100-200 characters)
+- `config/settings.json` — reading level (grade 3 Taiwanese elementary), article length (~100-200 characters)
 - `config/obsessions.json` — editorial voice
 - `data/pipeline/candidates.json` — the scouted stories. Each entry has the obsession label, story details, and an `obsession_id`.
 
@@ -31,7 +31,7 @@ For each scouted story, produce:
 
 ### 3. Follow the reading level exactly
 
-- Grade 5 Taiwanese elementary school equivalent
+- Grade 3 Taiwanese elementary school equivalent (per config/settings.json): short sentences, everyday words
 - Common characters, straightforward grammar
 - When a harder character is unavoidable, embed a brief natural-language gloss in parentheses on first use
 

@@ -109,10 +109,37 @@ def find_glossary_json(html: str):
     raise ValueError("Could not find closing brace for GLOSSARY")
 
 
+def merge_readings(html: str, art: dict) -> tuple[str, dict, str]:
+    """Annotated SE: rebuild its blocks from data/pipeline/readings.json (or
+    dictionary readings, flagged unchecked), append its words to the page's word
+    table under a new content-hashed file, and return (html, art, note)."""
+    import hashlib
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import readings_html
+    from annotate import options, segment
+    m = re.search(r'READINGS_URL\s*=\s*"([^"]+)"', html)
+    page_doc = json.loads((Path("docs") / m.group(1)).read_text(encoding="utf-8"))
+    rpath = PIPELINE / "readings.json"
+    rdata = load_json(rpath) if rpath.exists() else {"blocks": []}
+    units, doc, stats = readings_html.apply([art], rdata, options, segment)
+    se = dict(units[0])
+    off = len(page_doc["words"])
+    for k in ("headline_html", "body_html"):
+        se[k] = re.sub(r'data-w="(\d+)"', lambda mm: f'data-w="{int(mm.group(1)) + off}"', se[k])
+    page_doc["words"].extend(doc["words"])
+    page_doc.setdefault("paras", {}).update({f"se-{hashlib.sha1(k.encode()).hexdigest()[:6]}-{k}": v
+                                             for k, v in doc["paras"].items()})
+    body = json.dumps(page_doc, ensure_ascii=False, separators=(",", ":"))
+    new_name = re.sub(r"(-[0-9a-f]{8})?\.json$", f"-{hashlib.sha1(body.encode()).hexdigest()[:8]}.json", m.group(1))
+    (Path("docs") / new_name).write_text(body, encoding="utf-8")
+    html = html.replace(f'READINGS_URL = "{m.group(1)}"', f'READINGS_URL = "{new_name}"')
+    note = f"readings: +{len(doc['words'])} words" + (f" (unchecked blocks: {stats['fallback']})" if stats["fallback"] else "")
+    return html, se, note
+
+
 def main():
     articles = load_json(PIPELINE / "articles.json")
     translations = load_json(PIPELINE / "translations.json")
-    new_glossary = load_json(PIPELINE / "glossary.json")
 
     art = normalize_article(articles[0])
     trans = translations[0]
@@ -121,54 +148,57 @@ def main():
         trans = trans.get("body_en", "")
 
     html = INDEX.read_text(encoding="utf-8")
+    has_readings = bool(re.search(r'READINGS_URL\s*=\s*"[^"]+"', html))
+    note = ""
+    if has_readings:
+        # Readings pages: spans come from validated tokens, not wrap_cjk_chars.
+        html, art, note = merge_readings(html, art)
 
     # Determine SE id
     existing_ids = [int(x) for x in re.findall(r'data-se-id="(\d+)"', html)]
     next_id = max(existing_ids, default=0) + 1
 
-    se_article = build_se_html(art, trans, next_id)
+    se_article = (build_se_html_prewrapped(art, trans, next_id) if has_readings
+                  else build_se_html(art, trans, next_id))
 
-    # Insert into page
+    # Insert into page: append to the SE container, or create it right after </main>
     if '<div id="special-editions">' in html:
-        # Find the closing </div> of the SE container and insert before it
-        # The SE container ends with </article>\n</div>
-        se_end = html.index('<div id="special-editions">')
-        # Find the matching closing </div> by scanning for </article> blocks
-        # Simple approach: find last </article> in SE section, then next </div>
-        container_start = se_end
-        # Find all se-article closings after the container start
-        pos = container_start
-        last_article_end = pos
-        while True:
-            idx = html.find("</article>", last_article_end + 1)
-            if idx == -1 or idx > html.find('<div class="toolbar"', container_start):
-                break
-            last_article_end = idx + len("</article>")
-        # Insert new article before the closing </div> of the container
-        close_div = html.find("</div>", last_article_end)
-        html = html[:close_div] + se_article + "\n" + html[close_div:]
+        start = html.index('<div id="special-editions">')
+        end = html.find("<!-- /special-editions -->", start)
+        if end == -1:   # container from an older run: insert after its header
+            hdr = html.index("</h2>", start) + len("</h2>")
+            end = hdr
+        html = html[:end] + "\n" + se_article + "\n" + html[end:]
     else:
-        # Create new SE container
         se_block = f"""<div id="special-editions">
   <h2 class="se-header">特別報導 Special Edition</h2>
 {se_article}
-</div>"""
-        html = html.replace(
-            "</main>\n\n<div class=\"toolbar\"",
-            f"</main>\n\n{se_block}\n\n<div class=\"toolbar\""
-        )
+<!-- /special-editions --></div>"""
+        if "</main>" not in html:
+            sys.exit("insert_se: no </main> in docs/index.html; not inserting")
+        html = html.replace("</main>", f"</main>\n\n{se_block}", 1)
 
-    # Merge glossary
-    json_start, json_end = find_glossary_json(html)
-    existing = json.loads(html[json_start:json_end])
-    merged = {**existing, **new_glossary}
-    merged_json = json.dumps(merged, ensure_ascii=False, separators=(",", ":"))
-    html = html[:json_start] + merged_json + html[json_end:]
+    if not has_readings and "const GLOSSARY = " in html:   # legacy pages only
+        new_glossary = load_json(PIPELINE / "glossary.json")
+        json_start, json_end = find_glossary_json(html)
+        existing = json.loads(html[json_start:json_end])
+        merged = {**existing, **new_glossary}
+        html = html[:json_start] + json.dumps(merged, ensure_ascii=False, separators=(",", ":")) + html[json_end:]
+        note = f"glossary: {len(merged)} entries"
 
     INDEX.write_text(html, encoding="utf-8")
+    print(f"SE #{next_id} inserted: {art.get('headline_plain', '')}  [{note}]")
 
-    print(f"SE #{next_id} inserted: {art['headline_plain']}")
-    print(f"Glossary: {len(existing)} existing + {len(new_glossary)} new = {len(merged)} merged")
+
+def build_se_html_prewrapped(article: dict, translation: str, se_id: int) -> str:
+    source = re.sub(r"<[^>]+>", "", article.get("source_label", ""))   # plain text, like main articles
+    return f"""<article class="article se-article" data-se-id="{se_id}">
+  <h2 class="article-headline">{article['headline_html']}</h2>
+  <p class="article-source">{source}</p>
+  <div class="article-body-zh">{article['body_html']}</div>
+  <button class="translation-toggle" type="button">顯示翻譯 Show Translation</button>
+  <div class="article-body-en" hidden>{translation}</div>
+</article>"""
 
 
 if __name__ == "__main__":

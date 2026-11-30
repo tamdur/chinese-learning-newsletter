@@ -7,10 +7,11 @@ issue and patching navigation links.
 
 Usage:
     python3 scripts/assemble.py [--page-type newsletter|wisdom|obsessions] [--date YYYY-MM-DD]
-    Defaults to --page-type newsletter and today in America/Chicago.
+    Defaults to --page-type newsletter and today in America/Detroit.
 """
 
 import argparse
+import html as htmllib
 import json
 import re
 import sys
@@ -22,6 +23,7 @@ from zoneinfo import ZoneInfo
 # Paths (relative to repo root)
 # ---------------------------------------------------------------------------
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 REPO = Path(__file__).resolve().parent.parent
 TEMPLATES = REPO / "templates"
 SHARED_CSS = TEMPLATES / "_shared.css"
@@ -57,14 +59,17 @@ PAGE_CONFIG = {
 CHECKPOINT_FILES = {
     "articles": PIPELINE / "articles.json",
     "translations": PIPELINE / "translations.json",
-    "glossary": PIPELINE / "glossary.json",
 }
+# Optional: per-token readings (new pipeline) and/or the legacy glossary.
+READINGS_FILE = PIPELINE / "readings.json"
+GLOSSARY_FILE = PIPELINE / "glossary.json"
 
 # Site navigation pages (order matters for display)
 SITE_NAV_PAGES = [
     ("newsletter", "index.html", "今日讀報"),
     ("wisdom", "wisdom.html", "每日智慧"),
     ("obsessions", "obsessions.html", "深度專題"),
+    ("review", "review.html", "複習"),        # flashcards, served by the agentbox app
 ]
 
 
@@ -107,6 +112,19 @@ def write_glossary_file(page_type: str, date: str, glossary: dict) -> str:
         encoding="utf-8",
     )
     return f"glossary/{filename}"
+
+
+def write_readings_file(page_type: str, date: str, doc: dict) -> str:
+    """Write per-page readings JSON to docs/readings/ and return its path from docs/."""
+    d = DOCS / "readings"
+    d.mkdir(exist_ok=True)
+    body = json.dumps(doc, ensure_ascii=False, separators=(",", ":"))
+    # Content-hashed name: a same-day re-run must not overwrite the file the
+    # archived earlier edition still points at (its data-w indices would break).
+    import hashlib
+    name = f"{page_type}-{date}-{hashlib.sha1(body.encode('utf-8')).hexdigest()[:8]}.json"
+    (d / name).write_text(body, encoding="utf-8")
+    return f"readings/{name}"
 
 
 def read_page_css(page_type: str) -> str:
@@ -202,6 +220,8 @@ def fix_paths_for_archive(html: str, page_type: str) -> str:
     html = html.replace('href="shared.css"', f'href="{prefix}shared.css"')
     html = html.replace('src="shared.js"', f'src="{prefix}shared.js"')
     html = html.replace('GLOSSARY_URL = "glossary/', f'GLOSSARY_URL = "{prefix}glossary/')
+    html = html.replace('READINGS_URL = "readings/', f'READINGS_URL = "{prefix}readings/')
+    html = html.replace('var SITE_ROOT = "";', f'var SITE_ROOT = "{prefix}";')
     return html
 
 
@@ -317,13 +337,23 @@ def build_content_unit_html(unit: dict, translation: str, unit_id: int) -> str:
     if unit.get("source_label"):
         source_line = f'\n  <p class="article-source">{unit["source_label"]}</p>'
 
-    return f"""<article class="article" data-article-id="{unit_id}">
+    questions = ""
+    qs = unit.get("questions_html") or [htmllib.escape(str(q)) for q in (unit.get("questions") or [])]
+    if qs:
+        items = "".join(
+            f'<div class="comp" data-qid="{unit_id}-{k}"><p class="comp-q">{q}</p>'
+            f'<textarea class="comp-a" rows="2" lang="zh-Hant" placeholder="用中文回答…"></textarea>'
+            f'<button class="comp-send" type="button">送出</button><div class="comp-fb"></div></div>'
+            for k, q in enumerate(qs))
+        questions = f'\n  <div class="comp-block">{items}</div>\n'
+    kind = ' article-review' if unit.get("kind") == "review" else ""
+    return f"""<article class="article{kind}" data-article-id="{unit_id}">
   <h2 class="article-headline">{unit['headline_html']}</h2>{source_line}
 
   <div class="article-body-zh">
     {unit['body_html']}
   </div>
-
+{questions}
   <button class="translation-toggle" type="button">顯示翻譯 Show Translation</button>
 
   <div class="article-body-en" hidden>
@@ -338,7 +368,7 @@ def build_content_unit_html(unit: dict, translation: str, unit_id: int) -> str:
 
 def build_page_shell(today: str, page_type: str, site_nav: str, issue_nav: str,
                      main_content: str, glossary_path: str,
-                     page_css: str) -> str:
+                     page_css: str, readings_path: str = "") -> str:
     """Build the complete HTML page shell shared by all page types."""
     config = PAGE_CONFIG[page_type]
 
@@ -371,10 +401,6 @@ def build_page_shell(today: str, page_type: str, site_nav: str, issue_nav: str,
 
 </main>
 
-<div class="toolbar" id="toolbar">
-  <button id="lookup-toggle" class="lookup-toggle" type="button">查詢模式 OFF</button>
-</div>
-
 <footer>
   <p>{config['footer']}</p>
 </footer>
@@ -384,9 +410,11 @@ def build_page_shell(today: str, page_type: str, site_nav: str, issue_nav: str,
   <div class="char-popup-char" id="popup-char"></div>
   <div class="char-popup-zhuyin" id="popup-zhuyin"></div>
   <div class="char-popup-def" id="popup-def"></div>
+  <button class="char-popup-play" id="popup-play" type="button" aria-label="Play pronunciation">▶</button>
+  <div class="char-popup-note" id="popup-note"></div>
 </div>
 
-<script>var GLOSSARY_URL = "{glossary_path}";</script>
+<script>var SITE_ROOT = ""; var READINGS_URL = "{readings_path}"; var GLOSSARY_URL = "{glossary_path}";</script>
 <script src="shared.js"></script>
 
 </body>
@@ -471,7 +499,7 @@ def main():
     parser = argparse.ArgumentParser(description="Assemble page HTML")
     parser.add_argument("--page-type", choices=PAGE_CONFIG.keys(), default="newsletter",
                         help="Page type to assemble (default: newsletter)")
-    parser.add_argument("--date", help="Issue date (YYYY-MM-DD), defaults to today in America/Chicago")
+    parser.add_argument("--date", help="Issue date (YYYY-MM-DD), defaults to today in America/Detroit")
     args = parser.parse_args()
 
     page_type = args.page_type
@@ -480,7 +508,7 @@ def main():
     if args.date:
         today = args.date
     else:
-        tz = ZoneInfo("America/Chicago")
+        tz = ZoneInfo("America/Detroit")
         today = datetime.now(tz).strftime("%Y-%m-%d")
 
     # Validate checkpoint files exist
@@ -495,7 +523,21 @@ def main():
     # Load checkpoint data
     articles = load_json(CHECKPOINT_FILES["articles"])
     translations = load_json(CHECKPOINT_FILES["translations"])
-    glossary = load_json(CHECKPOINT_FILES["glossary"])
+    glossary = load_json(GLOSSARY_FILE) if GLOSSARY_FILE.exists() else {}
+
+    # Context-correct readings: rebuild content from validated tokens so every
+    # character span points at its word (data-w) and paragraphs at their audio.
+    readings_doc = None
+    from build_moe_index import OUT as MOE_INDEX
+    if READINGS_FILE.exists() or MOE_INDEX.exists():
+        # Even with no annotation at all, every block gets dictionary readings
+        # (flagged unchecked) so no new page ships without pronunciations.
+        import readings_html
+        from annotate import options, segment
+        rdata = load_json(READINGS_FILE) if READINGS_FILE.exists() else {"blocks": []}
+        articles, readings_doc, rstats = readings_html.apply(articles, rdata, options, segment)
+        print(f"  Readings: {rstats['rebuilt']}/{rstats['blocks']} blocks"
+              + (f"; dictionary-only (unchecked) for {rstats['fallback']}" if rstats["fallback"] else ""))
 
     # Validate content unit count
     if len(articles) == 0:
@@ -508,8 +550,9 @@ def main():
     write_shared_assets()
     page_css = read_page_css(page_type)
 
-    # Write glossary as external JSON file
-    glossary_path = write_glossary_file(page_type, today, glossary)
+    # Write readings (new) and/or glossary (legacy fallback) as external JSON
+    readings_path = write_readings_file(page_type, today, readings_doc) if readings_doc else ""
+    glossary_path = write_glossary_file(page_type, today, glossary) if glossary else ""
 
     # Archive the old issue
     archive_old_issue(page_type, today)
@@ -533,7 +576,7 @@ def main():
 
     # Assemble complete page
     html = build_page_shell(today, page_type, site_nav, issue_nav,
-                            main_content, glossary_path, page_css)
+                            main_content, glossary_path, page_css, readings_path)
 
     # Write output
     index_path = config["index"]
@@ -543,7 +586,8 @@ def main():
     # Print summary
     print(f"{config['title']} assembled for {today}")
     print(f"  Content units: {len(articles)}")
-    print(f"  Glossary entries: {len(glossary)}")
+    print(f"  Words with readings: {len(readings_doc['words']) if readings_doc else 0}"
+          f"; legacy glossary entries: {len(glossary)}")
     print(f"  Written to: {index_path}")
 
 

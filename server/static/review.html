@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>複習 Flashcards</title>
+<style>
+  :root { --bg:#1a1a2e; --fg:#e0dcd4; --muted:#8f8a84; --card:#252538; --line:#444458; --gold:#c9b98f; --btn:#34344c; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px -apple-system, "Helvetica Neue", "Noto Sans TC", sans-serif; }
+  main { max-width:560px; margin:0 auto; padding:20px 16px 60px; }
+  nav a { color:var(--muted); margin-right:14px; text-decoration:none; font-size:15px; }
+  h1 { font-size:22px; margin:18px 0 4px; }
+  .sub { color:var(--muted); font-size:14px; margin-bottom:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:26px 18px; text-align:center; }
+  .word { font:700 54px "Noto Serif TC", "PMingLiU", serif; letter-spacing:4px; }
+  .ex { color:var(--muted); margin-top:14px; font-size:18px; line-height:1.6; font-family:"Noto Serif TC", serif; }
+  .ex b { color:var(--fg); }
+  .back { margin-top:18px; display:none; }
+  .py { color:var(--gold); font-size:24px; margin-bottom:6px; }
+  .gl { font-size:17px; }
+  button { font:inherit; font-size:16px; padding:10px 16px; border-radius:999px; border:1px solid #4a4a64; background:var(--btn); color:var(--fg); cursor:pointer; }
+  .reveal { margin-top:20px; width:100%; }
+  .grades { display:none; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:16px; }
+  .grades button { padding:10px 0; font-size:15px; }
+  .again { border-color:#7a4f4f; } .easy { border-color:#4f7a58; }
+  .done { text-align:center; color:var(--muted); padding:30px 0; }
+  details { margin-top:34px; } summary { cursor:pointer; color:var(--muted); }
+  .row { display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid #2e2e44; gap:10px; }
+  .row .w { font-size:22px; font-family:"Noto Serif TC", serif; } .row .m { color:var(--muted); font-size:14px; flex:1; }
+  .row button { padding:4px 10px; font-size:13px; }
+  .credit { color:#6f6a64; font-size:12px; margin-top:30px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="./">今日讀報</a><a href="wisdom.html">每日智慧</a><a href="obsessions.html">深度專題</a></nav>
+  <h1>複習 · Flashcards</h1>
+  <div class="sub" id="sub">Loading…</div>
+  <div id="stage"></div>
+  <details><summary id="allsum">All flagged words</summary><div id="all"></div></details>
+  <div class="credit">Audio: 教育部《國語辭典簡編本》, CC BY-ND 3.0 TW.</div>
+</main>
+<script>
+(function () {
+  'use strict';
+  var player = new Audio(), queue = [], cur = null;
+  function api(path, body) {
+    return fetch(path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {})
+      .then(function (r) { return r.json(); });
+  }
+  function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function highlight(ex, w) { var e = esc(ex), ww = esc(w); return ww ? e.split(ww).join('<b>' + ww + '</b>') : e; }
+  function play(c) {
+    var src = c.a ? 'audio/' + c.a + '.wav' : 'say?t=' + encodeURIComponent(c.t) + '&z=' + encodeURIComponent((c.z || []).join(' '));
+    player.src = src; player.play().catch(function () {});
+  }
+  function show() {
+    var st = document.getElementById('stage');
+    document.getElementById('sub').textContent = queue.length ? queue.length + ' due now' : '';
+    cur = queue.shift();
+    if (!cur) { st.innerHTML = '<div class="done">Nothing due. ⚑ hard words while reading and they’ll show up here.</div>'; return; }
+    var ex = (cur.examples || []).slice(-1)[0] || '';
+    st.innerHTML = '<div class="card"><div class="word">' + esc(cur.t) + '</div>' +
+      (ex ? '<div class="ex">' + highlight(ex, cur.t) + '</div>' : '') +
+      '<div class="back" id="back"><div class="py">' + esc((cur.p || []).join(' ')) + '</div><div class="gl">' + esc(cur.g) + '</div>' +
+      '<p><button id="play">▶</button></p></div>' +
+      '<button class="reveal" id="reveal">Show answer</button>' +
+      '<div class="grades" id="grades"><button class="again" data-g="again">Again</button><button data-g="hard">Hard</button>' +
+      '<button data-g="good">Good</button><button class="easy" data-g="easy">Easy</button></div></div>';
+    document.getElementById('reveal').onclick = function () {
+      document.getElementById('back').style.display = 'block';
+      document.getElementById('grades').style.display = 'grid';
+      this.style.display = 'none';
+      play(cur);
+    };
+    document.getElementById('play').onclick = function () { play(cur); };
+    [].forEach.call(document.querySelectorAll('#grades button'), function (b) {
+      b.onclick = function () { api('api/review', { t: cur.t, z: cur.z, grade: b.dataset.g }).then(function () {
+        if (b.dataset.g === 'again') queue.push(cur);
+        show();
+      }); };
+    });
+  }
+  function listAll() {
+    api('api/cards').then(function (d) {
+      var cs = (d.cards || []).sort(function (a, b) { return (b.last_flagged || '').localeCompare(a.last_flagged || ''); });
+      document.getElementById('allsum').textContent = 'All flagged words (' + cs.length + ')';
+      document.getElementById('all').innerHTML = cs.map(function (c, i) {
+        return '<div class="row"><span class="w">' + esc(c.t) + '</span><span class="m">' + esc((c.p || []).join(' ')) + ' · ' + esc(c.g) +
+               '<br>next: ' + esc((c.due || '').slice(0, 10)) + ' · flagged ' + c.flags + '×</span><button data-i="' + i + '">remove</button></div>';
+      }).join('');
+      [].forEach.call(document.querySelectorAll('#all button'), function (b) {
+        b.onclick = function () { var c = cs[+b.dataset.i]; api('api/unflag', { t: c.t, z: c.z }).then(listAll); };
+      });
+    });
+  }
+  api('api/due').then(function (d) { queue = d.cards || []; show(); })
+    .catch(function () { document.getElementById('sub').textContent = 'Flashcards need the agentbox app.'; });
+  listAll();
+})();
+</script>
+</body>
+</html>
