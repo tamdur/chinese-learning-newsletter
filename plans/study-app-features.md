@@ -16,7 +16,10 @@ keyboard), feedback from Claude on agentbox. Paragraph audio dropped.
       answer box; POST /api/answer -> `claude -p` (Sonnet, no tools) -> feedback shown + stored
 - [x] Pipeline: runner exports flags to data/prefetch/flags.json; writer weaves flagged
       words in; newsletter ends with a 複習 block (3–5 flagged words in new sentences)
-- [ ] Switchover (merge, cloud routine off, supervised first run, cron) — with Ted
+- [x] Switchover 2026-11-30: merged (squashed), agentbox on main + cron, supervised first run
+      (newsletter + obsessions second issues pushed; wisdom tested in a throwaway clone)
+- [ ] Ted disables cloud routine "Generate chinese newsletter" (trig_011BAkNpykDtCTNtvEHeewNa)
+- [ ] Sports feeds: ESPN/CBS/Tribune block the Hetzner IP — editor relies on web search + BBC/MLive/Cubs
 - [ ] Lifelist brief: read newsletter + obsessions.json locally (Ted's OK) before repo goes private
 
 ## Notes
