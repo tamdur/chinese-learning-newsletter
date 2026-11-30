@@ -82,6 +82,7 @@ step flags python3 server/study.py export data/prefetch/flags.json || true
 push() {  # publish local commits; verify origin matches byte-for-byte
   # a pipeline that built pages but didn't commit them must fail, not "push nothing"
   [[ -z "$(git status --porcelain docs/)" ]] || { echo "uncommitted changes in docs/:"; git status --short docs/ | head; return 1; }
+  git pull -q --rebase origin "$BRANCH" &&   # origin may have moved during the run
   git push -q origin "HEAD:$BRANCH" &&
   git fetch -q origin "$BRANCH" &&
   [[ -z "$(git diff "origin/$BRANCH"..HEAD --name-only)" ]]
