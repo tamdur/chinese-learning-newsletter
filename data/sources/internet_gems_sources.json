@@ -750,6 +750,16 @@
       "url": "https://curlie.org/en/Recreation/Radio/Amateur/VHF/Moonbounce",
       "type": "aggregator",
       "notes": "Human-edited Curlie (ex-DMOZ) directory category collecting personal EME/moonbounce station pages (Alaska, Greenland expeditions, conference notes) — a good hunting ground for future amateur-radio/passive-reflector gems distinct from today's VA7MM pick."
+    },
+    {
+      "url": "https://events.umich.edu",
+      "type": "aggregator",
+      "notes": "U-M events calendar; day/week and JSON/iCal views for future dates (e.g. events.umich.edu/day/2026-12-09/json). Public exhibits, lectures, library events; useful for the Ann Arbor experiences obsession."
+    },
+    {
+      "url": "https://conrad-mac.github.io/d3/cricket-grounds",
+      "type": "aggregator",
+      "notes": "Hobbyist D3 visualization drawing cricket ground outlines to scale, hand-measured in Google Maps; sibling to cricketboundary.com (featured 2026-12-01)."
     }
   ]
 }
