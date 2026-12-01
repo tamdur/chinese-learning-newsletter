@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>想法 Ideas</title>
+<style>
+  body { margin:0; background:#1a1a2e; color:#e0dcd4; font:16px/1.5 -apple-system, "Helvetica Neue", "Noto Sans TC", sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:20px 16px 90px; }
+  h1 { font-size:22px; margin:12px 0 4px; }
+  h2 { font-size:15px; color:#8f8a84; font-weight:600; margin:30px 0 8px; text-transform:uppercase; letter-spacing:1px; }
+  .sub { color:#8f8a84; font-size:14px; margin-bottom:16px; }
+  .idea { background:#252538; border:1px solid #444458; border-radius:12px; padding:14px 16px; margin:10px 0; }
+  .idea .txt { white-space:pre-wrap; }
+  .ctx { margin-top:8px; font-size:13px; color:#b0aaa4; }
+  .ctx a { color:#c9b98f; }
+  .ctx .hl { font-family:"Noto Serif TC", serif; color:#e0dcd4; }
+  .quote { margin:8px 0 0; padding:2px 10px; border-left:3px solid #4a4a64; color:#a8a29a; font:14px/1.6 "Noto Serif TC", serif; }
+  .quote.sel { border-left-color:#c9b98f; color:#c8c2ba; }
+  .meta { margin-top:8px; font-size:12px; color:#7a7570; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .pill { font-size:11px; padding:1px 8px; border-radius:999px; border:1px solid #4a4a64; text-transform:uppercase; letter-spacing:0.5px; }
+  .pill.doing { border-color:#c9b98f; color:#c9b98f; } .pill.done { border-color:#4f7a58; color:#8fc99a; }
+  .hist { margin-top:6px; font-size:13px; color:#a8a29a; }
+  .hist div { margin-top:4px; }
+  .linkbtn { background:none; border:none; color:#7a7570; text-decoration:underline; cursor:pointer; font-size:12px; padding:0; }
+  .closed .idea { opacity:0.75; }
+  .empty { color:#8f8a84; padding:12px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>想法 · Ideas</h1>
+  <div class="sub">Ideas for improving the app. Use ＋想法 on any page and the idea is saved with what you were reading. Claude reads this list before it works on the app, and notes here what it did.</div>
+  <div class="ideas-new">
+    <textarea id="new" aria-label="New idea" placeholder="An idea about the app in general…"></textarea>
+    <div class="shell-row"><button class="shell-btn primary" id="add" type="button">Add idea</button><span class="shell-note" id="err"></span></div>
+  </div>
+  <h2 id="openh">Open</h2><div id="open"></div>
+  <details class="closed"><summary><h2 style="display:inline" id="closedh">Done &amp; closed</h2></summary><div id="closed"></div></details>
+</main>
+<script>
+(function () {
+  'use strict';
+  var LABEL = { newsletter: '今日讀報', wisdom: '每日智慧', obsessions: '深度專題', review: '複習' };
+  function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function day(iso) { var d = new Date(iso); return isNaN(d) ? String(iso || '').slice(0, 10) : d.toLocaleDateString('en-CA'); }
+  function post(path, body) {
+    return fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  function card(i) {
+    var c = i.context || {}, h = '<div class="idea"><div class="txt">' + esc(i.text) + '</div>';
+    if (c.page_type || c.url) {
+      var label = (LABEL[c.page_type] || c.title || c.url) + (c.issue_date ? ' ' + c.issue_date : '');
+      h += '<div class="ctx">on <a href="' + esc(i.link || c.url) + '">' + esc(label) + '</a>' +
+           (c.headline ? ' · <span class="hl">' + esc(c.headline) + '</span>' : '') + '</div>';
+      if (c.selection) h += '<p class="quote sel">' + esc(c.selection) + '</p>';
+      else if (c.excerpt) h += '<p class="quote">' + esc(c.excerpt) + '</p>';
+    }
+    var hist = (i.history || []).filter(function (x) { return x.note || x.by !== 'ted'; });
+    if (hist.length) h += '<div class="hist">' + hist.map(function (x) {
+      return '<div>' + esc(day(x.at)) + ' · ' + esc(x.by === 'claude' ? 'Claude' : x.by) + ' · ' + esc(x.status) + (x.note ? ': ' + esc(x.note) : '') + '</div>';
+    }).join('') + '</div>';
+    h += '<div class="meta"><span class="pill ' + esc(i.status) + '">' + esc(i.status) + '</span><span>' + esc(day(i.at)) + '</span>' +
+         (i.status === 'open' ? '<button class="linkbtn" data-id="' + esc(i.id) + '" data-to="withdrawn">withdraw</button>' : '') +
+         (i.status === 'withdrawn' ? '<button class="linkbtn" data-id="' + esc(i.id) + '" data-to="open">reopen</button>' : '') +
+         '</div></div>';
+    return h;
+  }
+  function load() {
+    fetch('/api/ideas').then(function (r) { return r.json(); }).then(function (d) {
+      var all = (d.ideas || []).slice().reverse();
+      var open = all.filter(function (i) { return i.status === 'open' || i.status === 'doing'; });
+      var closed = all.filter(function (i) { return !(i.status === 'open' || i.status === 'doing'); });
+      document.getElementById('openh').textContent = 'Open (' + open.length + ')';
+      document.getElementById('closedh').textContent = 'Done & closed (' + closed.length + ')';
+      document.getElementById('open').innerHTML = open.length ? open.map(card).join('') : '<div class="empty">No open ideas.</div>';
+      document.getElementById('closed').innerHTML = closed.map(card).join('');
+    }).catch(function () { document.getElementById('err').textContent = 'Ideas need the agentbox app.'; });
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target;
+    if (b.dataset && b.dataset.to) post('/api/ideas/status', { id: b.dataset.id, status: b.dataset.to }).then(load);
+  });
+  document.getElementById('add').onclick = function () {
+    var ta = document.getElementById('new'), err = document.getElementById('err');
+    if (!ta.value.trim()) return ta.focus();
+    post('/api/ideas', { text: ta.value, context: {} }).then(function () { ta.value = ''; err.textContent = ''; load(); })
+      .catch(function () { err.textContent = 'Not saved — try again.'; });
+  };
+  load();
+})();
+</script>
+</body>
+</html>

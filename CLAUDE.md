@@ -57,7 +57,7 @@ docs/
 - `scripts/readings_html.py` — rebuilds content from validated tokens (data-w spans, data-pa paragraphs) for `assemble.py`
 - `scripts/eval_readings.py` + `data/eval/gold_readings.jsonl` — 390-item gold set (MOE readings in context); 2026-11-30: annotator 99.2% (held-out 98.8%) vs old glossary 85.4%
 - Word audio — human recordings from the MOE 國語辭典簡編本 (one per character per reading, CC BY-ND 3.0 TW). `scripts/build_syllables.py` cuts each to its first utterance on agentbox (`~/dubao-syllables`, ~6.4K clips); `scripts/syllable_audio.py` plays a word in the exact reading the popup shows (`/audio/<id>.wav`, `/say?t=&z=`): a natural whole-word recording when the dictionary has one (`scripts/build_word_audio.py`, ~27K words in `~/dubao-words`, real neutral tones and sandhi), otherwise stitched from syllables. No paragraph audio. `scripts/listen_page.py` builds Ted's by-ear check. (Azure was dropped 2026-11-30: account sign-up failed.)
-- `server/` — agentbox web app (`dubao_server.py`: site, audio, study API), study state (`study.py`), flashcards page (`static/review.html`), cron watchdog, daily runner (`run_daily.sh`)
+- `server/` — agentbox web app (`dubao_server.py`: site, audio, study API, ideas API), study state (`study.py`), ideas log (`ideas.py`), flashcards page (`static/review.html`), ideas page (`static/ideas.html`), the app shell (`static/app/shell.{js,css}`), cron watchdog, daily runner (`run_daily.sh`); `test_app.py` checks the shell and ideas end to end
 - Study features (agentbox only): ⚑ in the popup flags a hard word → flashcards at `/review.html` (spaced repetition) and woven into upcoming articles plus a 複習 block (`data/prefetch/flags.json`); 1–2 comprehension questions per article, answered in characters, feedback from Claude (Sonnet) on agentbox
 - `scripts/glossary_lookup.py` — LEGACY (old pages only): CEDICT glossary pre-match
 - `scripts/build_dictionary.py` — build CEDICT dictionary (gitignored) + emit committed `data/polyphonic_chars.json`
@@ -66,6 +66,13 @@ docs/
 - `scripts/fetch_feeds.py` — deterministic RSS fetch with real publisher timestamps (City of Ann Arbor, MLive, Michigan Daily, Bridge Michigan, Michigan Advance, FT, Marginal Revolution, Cubs, BBC Sport Arsenal, ESPN CFB)
 - `scripts/newsroom_check.py` — checks the editor's output shape (6 stories or a stated reason, exactly 2 sports in remit, no Chicago local, reader-memory fields); `scripts/test_newsroom.py` tests it and the ledger
 - `scripts/build_wisdom_sources.py` — fetch and cache Heart Sutra + Mengzi texts
+
+## One App, and the Ideas Log
+Everything is one app on agentbox: the server injects `server/static/app/shell.{js,css}` into every HTML page it serves (today's pages, archives, flashcards, ideas), giving one set of tabs (今日讀報 · 每日智慧 · 深度專題 · 複習 · 想法; top bar on desktop, bottom tab bar on phones) and a ＋想法 button. Change navigation and app-wide behavior there, not in `assemble.py` (generated pages keep their old `.site-nav` only for the GitHub Pages fallback; the shell hides it).
+
+**Read the ideas log before working on the app.** Ted writes ideas for improving it from any page; each is saved with the context that prompted it (page, issue date, the article and paragraph in view, any selected text). Start an improvement session with:
+`ssh -o BatchMode=yes claude@agentbox 'cd ~/work/dubao && python3 server/ideas.py list'`
+When you act on one, close it with a note saying what changed (and the commit): `python3 server/ideas.py set ID done "…"`; use `doing` while in progress and `declined` with a reason rather than leaving it open. Ted sees these notes on /ideas.html. The log lives in `~/.local/state/dubao/ideas.json` on agentbox, never in git.
 
 ## Commands
 - `/go` — daily orchestrator: runs `/newsletter` → `/wisdom` → `/obsessions` sequentially

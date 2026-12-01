@@ -1,0 +1,77 @@
+/* 今日讀報 app shell — injected by dubao_server.py into every page it serves,
+   so the newsletter, wisdom, culture desk, flashcards and ideas read as one app.
+   Desktop: a bar along the top. Phone (720px and below): a tab bar at the bottom. */
+
+.site-nav { display: none !important; }   /* the generated pages' own nav; the shell replaces it */
+
+.shell-bar {
+  position: sticky; top: 0; z-index: 900;
+  background: rgba(26, 26, 46, 0.96); border-bottom: 1px solid #2e2e44;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.shell-bar-in { max-width: 760px; margin: 0 auto; padding: 0 16px; display: flex; gap: 4px; align-items: stretch; }
+.shell-tab {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 12px 12px 10px; color: #8f8a84; text-decoration: none; font-size: 15px; letter-spacing: 1px;
+  font-family: "Noto Serif TC", "PMingLiU", serif; border-bottom: 2px solid transparent;
+}
+.shell-tab:hover { color: #c8c2ba; }
+.shell-tab.on { color: #e0dcd4; border-bottom-color: #c9b98f; }
+.shell-tab .short { display: none; }
+.shell-badge {
+  position: absolute; top: 6px; right: -2px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 8px;
+  background: #7a4f4f; color: #f2e6e6; font: 600 11px/16px -apple-system, system-ui, sans-serif; letter-spacing: 0; text-align: center;
+}
+.shell-spacer { flex: 1; }
+
+.shell-idea-btn {
+  position: fixed; right: 18px; bottom: 22px; z-index: 901;
+  font: 15px -apple-system, system-ui, sans-serif; padding: 10px 16px; border-radius: 999px; cursor: pointer;
+  background: #34344c; color: #e0dcd4; border: 1px solid #4a4a64; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+}
+.shell-idea-btn:hover { border-color: #c9b98f; }
+
+.shell-sheet-bg { position: fixed; inset: 0; z-index: 1100; background: rgba(0, 0, 0, 0.45); display: none; }
+.shell-sheet-bg.open { display: block; }
+.shell-sheet {
+  position: fixed; z-index: 1101; left: 50%; bottom: 24px; transform: translateX(-50%);
+  width: min(560px, calc(100vw - 32px)); max-height: calc(100vh - 48px); overflow: auto; box-sizing: border-box;
+  background: #252538; border: 1px solid #444458; border-radius: 12px; padding: 16px;
+  font: 15px/1.5 -apple-system, system-ui, sans-serif; color: #e0dcd4; display: none;
+}
+.shell-sheet.open { display: block; }
+.shell-sheet h3 { margin: 0 0 8px; font-size: 16px; }
+.shell-ctx { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; color: #b0aaa4; background: #1f1f33;
+  border-radius: 8px; padding: 8px 10px; margin-bottom: 8px; }
+.shell-ctx .t { flex: 1; }
+.shell-ctx b { color: #e0dcd4; font-family: "Noto Serif TC", serif; font-weight: 600; }
+.shell-ctx button, .shell-link { background: none; border: none; color: #8f8a84; text-decoration: underline; cursor: pointer; font-size: 12px; padding: 0; white-space: nowrap; }
+.shell-sel { margin: 0 0 8px; padding: 4px 10px; border-left: 3px solid #c9b98f; color: #c8c2ba; font-family: "Noto Serif TC", serif; font-size: 14px; }
+.shell-sheet textarea, .ideas-new textarea {
+  width: 100%; box-sizing: border-box; min-height: 96px; resize: vertical; border-radius: 8px; padding: 10px;
+  background: #1a1a2e; color: #e0dcd4; border: 1px solid #444458; font: 16px/1.5 -apple-system, system-ui, sans-serif;
+}
+.shell-row { display: flex; gap: 8px; align-items: center; margin-top: 10px; flex-wrap: wrap; }
+.shell-btn { font: 15px -apple-system, system-ui, sans-serif; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+  background: #34344c; color: #e0dcd4; border: 1px solid #4a4a64; }
+.shell-btn.primary { border-color: #c9b98f; }
+.shell-btn:disabled { opacity: 0.5; cursor: default; }
+.shell-note { color: #8f8a84; font-size: 12px; }
+.shell-toast { position: fixed; left: 50%; bottom: 84px; transform: translateX(-50%); z-index: 1200; background: #2f4a37;
+  color: #e6f2e8; border-radius: 999px; padding: 8px 16px; font: 14px -apple-system, system-ui, sans-serif; display: none; }
+.shell-toast.show { display: block; }
+
+@media (max-width: 720px) {
+  body { padding-bottom: calc(62px + env(safe-area-inset-bottom)) !important; }
+  .shell-bar { position: fixed; top: auto; bottom: 0; left: 0; right: 0; border-bottom: none; border-top: 1px solid #2e2e44; }
+  .shell-bar-in { padding: 0 4px env(safe-area-inset-bottom); gap: 0; }
+  .shell-tab { flex: 1; padding: 10px 0 9px; font-size: 16px; border-bottom: none; border-top: 2px solid transparent; }
+  .shell-tab.on { border-top-color: #c9b98f; }
+  .shell-tab .full { display: none; }
+  .shell-tab .short { display: inline; }
+  .shell-badge { right: 50%; margin-right: -26px; top: 4px; }
+  .shell-spacer { display: none; }
+  .shell-idea-btn { bottom: calc(74px + env(safe-area-inset-bottom)); right: 12px; padding: 8px 13px; font-size: 14px; }
+  .shell-sheet { bottom: calc(70px + env(safe-area-inset-bottom)); }
+  .shell-toast { bottom: calc(124px + env(safe-area-inset-bottom)); }
+}
