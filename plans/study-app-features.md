@@ -18,7 +18,7 @@ keyboard), feedback from Claude on agentbox. Paragraph audio dropped.
       words in; newsletter ends with a 複習 block (3–5 flagged words in new sentences)
 - [x] Switchover 2026-11-30: merged (squashed), agentbox on main + cron, supervised first run
       (newsletter + obsessions second issues pushed; wisdom tested in a throwaway clone)
-- [ ] Ted disables cloud routine "Generate chinese newsletter" (trig_011BAkNpykDtCTNtvEHeewNa)
+- [x] Ted disabled cloud routine "Generate chinese newsletter" (trig_011BAkNpykDtCTNtvEHeewNa), 2026-11-30; agentbox is the only publisher (5am ET)
 - [ ] Sports feeds: ESPN/CBS/Tribune block the Hetzner IP — editor relies on web search + BBC/MLive/Cubs
 - [ ] Lifelist brief: read newsletter + obsessions.json locally (Ted's OK) before repo goes private
 
