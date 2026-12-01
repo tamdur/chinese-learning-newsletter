@@ -16,6 +16,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "The lead is AI safety: Amodei's 'Pace the Frontier, Part 2' (with a concrete speed-limit law proposal) and OpenAI's 'People must remain in control' came out on the same day; both primary texts fetched to confirm details. Spain runs second as the payoff of the 27 Nov preview: PP won, Sánchez conceded and today resigned as party leader, PP–Vox coalition next. Nvidia runs third as a real turn: the reader last read the board refused to bring Huang back; an SEC 8-K shows he was reinstated on Nov 23 and he faces Congress this week. BAAJA permitting reform fills the US national slot as an overlooked move with lasting effects, relevant to energy and data-centre buildout; vote tallies conflict, so passage is attributed to NPR without a date.\n\nDropped: Anthropic ML-KEM cryptanalysis claim (Guardian/MR/HN) — unverifiable today, held for tomorrow if Anthropic confirms. Dec 11 shutdown deadline (already known, nothing decided). Proposal E (failed Nov 3, four weeks stale); Benson transition grumbling (horse-race); U-M athletics culture review (July). End of hurricane season and PERILS Raphaela loss estimate (routine for a cat modeler). Sarkozy appeal and New Mexico inmate escape (water-cooler).\n\nSports: Michigan basketball weekend results not findable; Bears had no game since Thursday. Slots went to an Arsenal follow-up (Kroenke at a transfer summit, City's formal letter to PGMOL) and a Michigan football what-next piece (bowl bid, firing calls, buyout, portal), with football facts flagged for attribution."
+    },
+    {
+      "date": "2026-12-01",
+      "candidates": 156,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "follow-up",
+        "news",
+        "local-service",
+        "news",
+        "preview"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "Today's lead is Anthropic's pause, the clearest AI-safety news in weeks: a newly public lab delaying its own next model and asking for a legal 'speed limit'. The essay itself confirms the details. Spain earns a follow-up because the reader saw only the preview. The result is a decision (PP+Vox about 184 seats, Sánchez concedes), and CNBC and Wikipedia confirm the seat counts. Huang runs because it is almost exactly the reader's own example of an important story. It also links two threads he already has (the Nov 12 resignation and the Nov 22 Megaspeed case), and today's testimony is the hook. Local returns to the paper with the Panattoni data-centre lead near Milan; the paper has run only Chicago local items for two weeks. Dropped: Anthropic's lattice-cryptography finding. It is strong, and the CIRG review confirms it is real but 'galactic' in cost with no practical threat. But running it would mean three AI stories and two about Anthropic in one issue, so it is a good explainer for a day or two from now. Also dropped: the Man City letter to PGMOL as a standalone (he already knows Maresca wants an apology; it is folded into the Arsenal preview), the Michigan football 45-0 recaps (already read), Bears items (he has the Lions result, and Jacksonville is Sunday), the Senate Democratic leader vote (it happens today; better to run the result), and water-cooler items (Fort Hood execution, Australian fugitive, Sydney deaths, Ngata). I searched seven times. Spain was confirmed only by the extended search (CNBC). The Arsenal at Brentford date (Dec 2) and team news come from the SI preview. The Amodei essay was fetched directly and CIRG assessed the crypto finding. No 2026 Michigan men's basketball results turned up, and searches for Huang's current title conflict, so the writer should call him Nvidia's founder. The unverified AI Weekly aggregator and the undated Interfax item were not used."
     }
   ]
 }
