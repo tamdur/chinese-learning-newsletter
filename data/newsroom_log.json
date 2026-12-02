@@ -33,6 +33,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "Today's lead is Anthropic's pause, the clearest AI-safety news in weeks: a newly public lab delaying its own next model and asking for a legal 'speed limit'. The essay itself confirms the details. Spain earns a follow-up because the reader saw only the preview. The result is a decision (PP+Vox about 184 seats, Sánchez concedes), and CNBC and Wikipedia confirm the seat counts. Huang runs because it is almost exactly the reader's own example of an important story. It also links two threads he already has (the Nov 12 resignation and the Nov 22 Megaspeed case), and today's testimony is the hook. Local returns to the paper with the Panattoni data-centre lead near Milan; the paper has run only Chicago local items for two weeks. Dropped: Anthropic's lattice-cryptography finding. It is strong, and the CIRG review confirms it is real but 'galactic' in cost with no practical threat. But running it would mean three AI stories and two about Anthropic in one issue, so it is a good explainer for a day or two from now. Also dropped: the Man City letter to PGMOL as a standalone (he already knows Maresca wants an apology; it is folded into the Arsenal preview), the Michigan football 45-0 recaps (already read), Bears items (he has the Lions result, and Jacksonville is Sunday), the Senate Democratic leader vote (it happens today; better to run the result), and water-cooler items (Fort Hood execution, Australian fugitive, Sydney deaths, Ngata). I searched seven times. Spain was confirmed only by the extended search (CNBC). The Arsenal at Brentford date (Dec 2) and team news come from the SI preview. The Amodei essay was fetched directly and CIRG assessed the crypto finding. No 2026 Michigan men's basketball results turned up, and searches for Huang's current title conflict, so the writer should call him Nvidia's founder. The unverified AI Weekly aggregator and the undated Interfax item were not used."
+    },
+    {
+      "date": "2026-12-02",
+      "candidates": 164,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "news",
+        "follow-up",
+        "local-service",
+        "news",
+        "follow-up"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "AI led with the encryption scare. It is new to the reader, it is a real capability and safety story, and a top bank regulator calling frontier AI a codebreaking risk is the kind of under-covered consequence the standards ask for. Buffett's death is the day's big markets story. The permitting bill is a true follow-up: on Nov 30 he read that it was going to the House, and now it has passed and goes to Trump. Dam safety holds the local slot because it is a decided state law, it affects 100,000+ Michigan residents in dam flood paths, and it is squarely in his catastrophe-risk field. I dropped the Huang testimony: he read yesterday that the closed-door hearings were happening, and the result (lawmakers calling him evasive, futures dipping) is reaction rather than a decision. It can return if Congress acts. I also dropped Dingell's data-center bill (only introduced, a day after our data-center piece), the Schumer leadership vote, the IRGC claim of mined tankers near Hormuz (a strong candidate but Iranian-sourced and unconfirmed; worth watching), and the LA flooding. In sports, Arsenal plays Brentford tonight, but he already got the preview yesterday, and the Arteta touchline ban is too thin for its own slot. The Bears' next game is Sunday. I sent reporters out on Michigan basketball and found two blowout losses that turn the 'deep, high-scoring champion' story he last read. The MLB lockout was confirmed by NPR's dated feed. The web search index looked stale on Huang and the lockout, so I relied on the dated RSS items for timing."
     }
   ]
 }

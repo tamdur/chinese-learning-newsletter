@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-01",
-      "rank": 1,
-      "topic_id": "ai",
-      "topic": "AI reasoning and epistemics",
-      "angle": "A new AI thread, away from the paper's month of AI-money stories (the Anthropic IPO, the IMF bubble warning, Google Cloud revenue): whether AI models actually reason well, shown by a specific case where a model treats a counterargument as support for the claim it was meant to challenge.",
-      "headline": "AI聽到反對理由，反而更相信原本的答案"
-    },
-    {
-      "date": "2026-11-01",
-      "rank": 2,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan football",
-      "angle": "The answer to the 30 Oct bounce-back preview: the freshman quarterback the paper first named on 21 Oct wins a tight game with his own legs late on, so the story is about Carr himself, not the turnover problems or the betting line.",
-      "headline": "新人四分衛跑出致勝分，密西根28比21贏羅格斯"
-    },
-    {
-      "date": "2026-11-01",
-      "rank": 3,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "Match-day stakes and history rather than squad news: this is framed as a possible early title decider against a rival who must win, with Arsenal's 14-year wait for a league win at Anfield as the hurdle. This differs from 29 Oct's 'where do the goals come from without Saka' preview and 28 Oct's cup-exit result.",
-      "headline": "兵工廠今天客場挑戰利物浦，冠軍之戰提早開打"
-    },
-    {
       "date": "2026-11-02",
       "rank": 1,
       "topic_id": "policy",
@@ -821,6 +797,60 @@
       "story_type": "preview",
       "angle": "A busy-schedule lens: three days after the City draw, the leaders go to an in-form Brentford still short of attacking players. Brentford was once Saka's target return date, and he will now miss it.",
       "headline": "兵工廠明天客場打布倫特福德"
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 1,
+      "topic_id": "ai",
+      "topic": "AI and cybersecurity",
+      "story_type": "news",
+      "angle": "AI as a security risk to the financial system: a false 'encryption is broken' panic gives way to a real, smaller result, and regulators start asking banks for contingency plans against AI-driven codebreaking.",
+      "headline": "AI破解密碼是假消息，銀行還是很擔心"
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 2,
+      "topic_id": "economics",
+      "topic": "Warren Buffett / Berkshire Hathaway",
+      "story_type": "news",
+      "angle": "The end of an era for American investing: the man who made patient, long-term stock-picking famous dies, a year after handing Berkshire to his successor.",
+      "headline": "股神巴菲特過世，96歲"
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 3,
+      "topic_id": "policy",
+      "topic": "US permitting reform",
+      "story_type": "follow-up",
+      "angle": "The answer to the Nov 30 'now it goes to the House' story: the permitting overhaul clears Congress, and the trade-off between faster building and weaker environmental protection becomes law.",
+      "headline": "加快蓋電線的法案過關，送到川普手上"
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 4,
+      "topic_id": "local",
+      "topic": "Michigan dam safety",
+      "story_type": "local-service",
+      "angle": "Flood risk as a Michigan law: after years of stalling, and after this spring's floods, the state moves to raise its weak dam standards and inspections.",
+      "headline": "密西根水壩安全新法，等州長簽名"
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 5,
+      "topic_id": "sports-chicago",
+      "topic": "Chicago Cubs",
+      "story_type": "news",
+      "angle": "A new Cubs thread: the offseason stops before it starts, because owners lock out players over a first-ever salary cap and the union vows to fight.",
+      "headline": "大聯盟停工，小熊隊的冬天卡住了"
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 6,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan basketball",
+      "story_type": "follow-up",
+      "angle": "The 123-point team of mid-November has stumbled: two big losses in a week and a scare against a winless opponent show how fast a rebuilt champion can slip under first-year coach Boynton.",
+      "headline": "密西根男籃大輸兩場後，又差點出事"
     }
   ]
 }
