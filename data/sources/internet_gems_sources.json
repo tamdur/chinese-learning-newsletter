@@ -760,6 +760,11 @@
       "url": "https://conrad-mac.github.io/d3/cricket-grounds",
       "type": "aggregator",
       "notes": "Hobbyist D3 visualization drawing cricket ground outlines to scale, hand-measured in Google Maps; sibling to cricketboundary.com (featured 2026-12-01)."
+    },
+    {
+      "url": "https://kalerne.bandcamp.com",
+      "type": "aggregator",
+      "notes": "Kalerne — Yannick Dauby's Bandcamp; Taiwan field-recording and experimental releases including the Penghu series (Dauby's 一流水 already covered 2026-10-01). Hunting ground for Taiwan sound-art/ecoacoustics."
     }
   ]
 }
