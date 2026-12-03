@@ -1,38 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-02",
-      "rank": 1,
-      "topic_id": "policy",
-      "topic": "US midterm elections",
-      "angle": "Election eve at national scale: what is mathematically needed to flip each chamber and what divided government would mean for the second half of the term. The 28 Oct entry looked at the reader's own Illinois ballot and the mail-ballot deadline; the 8 Oct entry covered the Medicare-cheque eligibility rules.",
-      "headline": "美國期中選舉明天登場，國會控制權成焦點"
-    },
-    {
-      "date": "2026-11-02",
-      "rank": 2,
-      "topic_id": "ai",
-      "topic": "AI investment boom",
-      "angle": "The AI-money story turns to the private-funding side: OpenAI's private round is shrinking just as Anthropic goes public. First sign of investor pushback at a frontier lab.",
-      "headline": "OpenAI找錢目標縮小，投資人變冷淡"
-    },
-    {
-      "date": "2026-11-02",
-      "rank": 3,
-      "topic_id": "chicago",
-      "topic": "Illinois politics",
-      "angle": "A new thread for the paper: the governor's race, seen as a historic third term and a launch pad for national ambitions.",
-      "headline": "伊州明天投票，普立茲克拚第三任"
-    },
-    {
-      "date": "2026-11-02",
-      "rank": 4,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "Day-one result of the title-decider preview. Also answers where the goals come from without Saka: Havertz ends the 14-year Anfield wait and opens a 9-point gap a week after the Fleetwood embarrassment.",
-      "headline": "兵工廠1比0贏利物浦，14年來第一次"
-    },
-    {
       "date": "2026-11-03",
       "rank": 1,
       "topic_id": "policy",
@@ -851,6 +819,60 @@
       "story_type": "follow-up",
       "angle": "The 123-point team of mid-November has stumbled: two big losses in a week and a scare against a winless opponent show how fast a rebuilt champion can slip under first-year coach Boynton.",
       "headline": "密西根男籃大輸兩場後，又差點出事"
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 1,
+      "topic_id": "ai",
+      "topic": "AI and encryption",
+      "story_type": "news",
+      "angle": "The AI-cryptanalysis scare moves from one regulator's worry to an official US order: the NSA says switch now, and Big Tech signs on.",
+      "headline": "美國國安局：馬上換新密碼"
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 2,
+      "topic_id": "climate",
+      "topic": "Global temperature records",
+      "story_type": "news",
+      "angle": "A threshold crossed: the first 2°C month, driven by a record El Niño, arriving years ahead of model expectations.",
+      "headline": "地球第一次整月熱了2度"
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 3,
+      "topic_id": "ai",
+      "topic": "Nvidia / Jensen Huang and chips to China",
+      "story_type": "news",
+      "angle": "From closed doors to the cameras: Huang's admission of 'serious mistakes', lawmakers unsatisfied, and the public Senate hearing today.",
+      "headline": "黃仁勳今天公開面對參議院"
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 4,
+      "topic_id": "local",
+      "topic": "Ann Arbor housing and zoning",
+      "story_type": "local-service",
+      "angle": "The city's density plan turns into real zoning: up to three homes on a lot, with City Council deciding next.",
+      "headline": "安娜堡：一塊地可蓋三間房"
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 5,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "news",
+      "angle": "The referees admit City were wronged, and Arsenal's draw run reaches four as the lead shrinks.",
+      "headline": "兵工廠又平手 裁判認錯"
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 6,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan women's basketball",
+      "story_type": "feature",
+      "angle": "Inside the unbeaten No. 2 team: the sticker system behind Michigan's defensive identity.",
+      "headline": "密大女籃：用貼紙練防守"
     }
   ]
 }
