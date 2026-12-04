@@ -67,6 +67,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "I led with the encryption story because it changed category overnight. A week ago it was a rumour and one UK regulator's worry; now the NSA has ordered an immediate switch and eight tech giants back it. Climate is second: the first 2°C month and a record El Niño sit right in the reader's field. Huang is third because today's public hearing and his 'serious mistakes' admission move forward a story he is already following. Ann Arbor housing fills local: the Planning Commission voted for up to three homes per lot. I dropped these as already-known or not worth his time: Buffett's death (the FT Unhedged obituary adds nothing new), the dam bill, the BAAJA bill, the MLB lockout, Michigan men's basketball ('20-minute team' repeats yesterday's story), the Epstein bill and the Murdoch nephew story (water-cooler), and SCOTUS on AR-15s (argued, no ruling yet). No economy story: the scouts' ECB/Fed-hike items date from November, and Semafor's FTSE piece had no numbers. Tomorrow's paper should consider the 'AI trade turmoil' markets angle and the outcome of Huang's hearing. Bears-Jaguars (Sunday) and Michigan men's basketball vs Louisville (Saturday, Detroit) are better as previews on Friday or Saturday. I ran about 7 searches and 8 fetches. The search index barely covers this week: the NSA, Copernicus, Brentford and planning-commission searches all came back with old results. Filippo Valsorda's post confirmed the NSA advisory's substance; WEMU confirmed the planning-commission facts. BBC and The Verge were blocked, so I could not confirm the Brentford score: the writer must check it or leave it out."
+    },
+    {
+      "date": "2026-12-04",
+      "candidates": 158,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "news",
+        "news",
+        "local-service",
+        "preview",
+        "preview"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "Lead: the result of the Huang Senate hearing. Yesterday's paper told him it was coming, and the outcome is a real turn: Huang admitted for the first time that Nvidia chips were smuggled into China. Second is the AI task force's first hard safety deadlines for frontier labs, which matters to an AI-safety reader and isn't already covered elsewhere in the paper. Third is Canada dropping its 2030 climate target while fast-tracking big projects. It was the strongest world/climate item and connects to the BAAJA and +2°C stories he has already read. Details come only from the BBC feed summary because BBC pages couldn't be fetched, so the writer should stick to those facts. The local slot goes to the state wastewater permit for the Saline Township 'Barn' data center (WEMU, confirmed by fetch), a new project and a new consequence beyond the Augusta Township item from Dec 1. Dropped as already known: the encryption/post-quantum story for a third day (NSA, Cloudflare, Tailscale, FINMA, Marginal Revolution), Huang background pieces, Buffett commentary, Pro Ref/Arsenal VAR (printed yesterday), and Michigan men's basketball defense (covered Dec 2). Considered but not run: the market fallout from the encryption fears (bitcoin at a two-year low, Wall Street set to open lower, SoftBank falling). It is a real consequence, but the facts were thin and couldn't be confirmed, and it would have been a third AI-driven story. It's a candidate for tomorrow if the selloff continues. Also passed over: Venezuela's González returning from exile, the Nobel committee chair's ouster, and the Russian nuclear centre incident at Sarov. Excluded under the standards: the Abby Choi murder, the Chappelle story, and MLive's political-outrage items. Reporters sent out: searches on Carney and on the bitcoin selloff returned no 2026 coverage, and a search on Michigan football's bowl or coaching news returned nothing new, so football doesn't run. Fetches confirmed the AI task force and Saline stories, while NPR, Politico, Verge and BBC pages timed out or were blocked. Sports: the Bears haven't run since Nov 27 and have a big game Sunday. Michigan women's basketball gets the second slot over another Arsenal item because Saturday's game against Oklahoma is genuinely new (its first ranked opponent), while Arsenal has run in almost every issue and its weekend preview fits better tomorrow."
     }
   ]
 }
