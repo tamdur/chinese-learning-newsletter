@@ -84,6 +84,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "Lead: the result of the Huang Senate hearing. Yesterday's paper told him it was coming, and the outcome is a real turn: Huang admitted for the first time that Nvidia chips were smuggled into China. Second is the AI task force's first hard safety deadlines for frontier labs, which matters to an AI-safety reader and isn't already covered elsewhere in the paper. Third is Canada dropping its 2030 climate target while fast-tracking big projects. It was the strongest world/climate item and connects to the BAAJA and +2°C stories he has already read. Details come only from the BBC feed summary because BBC pages couldn't be fetched, so the writer should stick to those facts. The local slot goes to the state wastewater permit for the Saline Township 'Barn' data center (WEMU, confirmed by fetch), a new project and a new consequence beyond the Augusta Township item from Dec 1. Dropped as already known: the encryption/post-quantum story for a third day (NSA, Cloudflare, Tailscale, FINMA, Marginal Revolution), Huang background pieces, Buffett commentary, Pro Ref/Arsenal VAR (printed yesterday), and Michigan men's basketball defense (covered Dec 2). Considered but not run: the market fallout from the encryption fears (bitcoin at a two-year low, Wall Street set to open lower, SoftBank falling). It is a real consequence, but the facts were thin and couldn't be confirmed, and it would have been a third AI-driven story. It's a candidate for tomorrow if the selloff continues. Also passed over: Venezuela's González returning from exile, the Nobel committee chair's ouster, and the Russian nuclear centre incident at Sarov. Excluded under the standards: the Abby Choi murder, the Chappelle story, and MLive's political-outrage items. Reporters sent out: searches on Carney and on the bitcoin selloff returned no 2026 coverage, and a search on Michigan football's bowl or coaching news returned nothing new, so football doesn't run. Fetches confirmed the AI task force and Saline stories, while NPR, Politico, Verge and BBC pages timed out or were blocked. Sports: the Bears haven't run since Nov 27 and have a big game Sunday. Michigan women's basketball gets the second slot over another Arsenal item because Saturday's game against Oklahoma is genuinely new (its first ranked opponent), while Arsenal has run in almost every issue and its weekend preview fits better tomorrow."
+    },
+    {
+      "date": "2026-12-05",
+      "candidates": 159,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "follow-up",
+        "news",
+        "news",
+        "preview",
+        "preview"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "The jobs report leads: the scouts missed it, so I checked BLS directly. November came in at -6,000 with 78,000 in downward revisions, and Friday's Nvidia and Treasury moves fit into the same story. The AI slot is the Bitcoin drop below $50,000. It is a third day on the encryption theme, but the reader has so far seen only warnings from regulators and the NSA; a major asset repricing is a real consequence, and the P-256 rumour is clearly labelled as unconfirmed. Dropped as already known: five more Jensen Huang items (the 'I do not recall' transcript, Trump defending him, the Van Hollen/Lutnick angle). The only real new turn, Nvidia's missed SEC filing, is folded into the markets story. Also dropped: the WMO El Niño extension (he read on Dec 3 that this El Niño is the strongest on record), the Bears-Jaguars and women's-basketball-vs-Oklahoma previews (both ran yesterday), and the Pro Ref VAR item (ran Dec 3). Held: the OpenAI 'smooth 4D Poincaré conjecture disproved' preprint is potentially huge, but I could not open the PDF and found no independent confirmation, only an HN thread, so it should not run until it is checked. The US jet downed near Hormuz was too thin: Trump himself said 'nobody knows exactly what happened' and the BBC page was unreachable. I chose Bolton for US national over Waltz's appointment as press secretary as the more consequential action. Not run as water-cooler or crime-case items: the Hasan execution and the limoncello poisoning. Reporters sent out: BLS (jobs figures confirmed), the Louisville game time (confirmed, noon today), the derby date (Sunday Dec 6), the Bolton plea background (June 2026 guilty plea, $2.25M fine), and the WEMU housing piece. Gaps: exact Nvidia, index and Bitcoin percentages are unverified (FT, BBC and Verge could not be fetched), and the derby preview source's standings may be stale."
     }
   ]
 }

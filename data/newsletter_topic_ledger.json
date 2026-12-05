@@ -1,46 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-04",
-      "rank": 1,
-      "topic_id": "policy",
-      "topic": "US midterm elections",
-      "angle": "The 2 Nov seat-maths preview gets its answer for the House: Democrats flip about 29 seats and take the majority, and the story is what divided government means in practice (oversight, spending fights, a stalled agenda) for the rest of Trump's term.",
-      "headline": "民主黨拿下美國眾議院"
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 2,
-      "topic_id": "policy",
-      "topic": "US midterm elections",
-      "angle": "The Senate seen through one upset: the defeat of Susan Collins, a long-serving Republican moderate, shows how far the wave reached and decides who controls the chamber that confirms judges and cabinet officials. This is separate from the House result and the 3 Nov Texas-race preview.",
-      "headline": "緬因州爆冷門，柯林斯落選"
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 3,
-      "topic_id": "chicago",
-      "topic": "Chicago schools governance",
-      "angle": "The 3 Nov governance piece gets its answer: the first elected board president is a labor- and Preckwinkle-backed incumbent, which says who now controls the country's fourth-largest school district and how it is likely to handle the budget hole.",
-      "headline": "芝加哥首次選出教育委員會主席"
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 4,
-      "topic_id": "chicago",
-      "topic": "Illinois politics",
-      "angle": "The reader's own ballot, decided: the 28 Oct Illinois-ballot entry gets its results (Stratton to the Senate, Miller in IL-2), with Chicago's ballot shortages and strong turnout as a short local note on how the vote actually went.",
-      "headline": "史特拉頓可望當選伊州參議員"
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan basketball",
-      "angle": "The title defence begins: after the 26 Oct exhibition loss to Houston, a first look at the new rotation (Gayle, McKenny and freshman Costello) that must face No. 2 UConn on Friday in a rematch of the championship game.",
-      "headline": "密西根開季獲勝，星期五再戰康大"
-    },
-    {
       "date": "2026-11-05",
       "rank": 1,
       "topic_id": "ai",
@@ -879,6 +839,60 @@
       "story_type": "preview",
       "angle": "Preview: unbeaten No. 2 Michigan faces No. 14 Oklahoma, a team it has never beaten.",
       "headline": "密大女籃明天碰上奧克拉荷馬"
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 1,
+      "topic_id": "economics",
+      "topic": "US economy and markets",
+      "story_type": "news",
+      "angle": "The first US jobs report since the midterms shows hiring has stalled, and the same day AI worries, led by a delayed Nvidia filing, pulled stocks down while bond traders bet on rate cuts.",
+      "headline": "美國十一月工作沒有增加"
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 2,
+      "topic_id": "ai",
+      "topic": "AI and encryption",
+      "story_type": "follow-up",
+      "angle": "The AI-codebreaking scare moves from regulators' warnings to a market price: Bitcoin breaks below $50,000 as investors bet it is the system least able to upgrade its locks in time.",
+      "headline": "怕AI破解密碼，比特幣跌破5萬美元"
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 3,
+      "topic_id": "policy",
+      "topic": "Trump administration and its critics",
+      "story_type": "news",
+      "angle": "A rare prison term for a former national security adviser: Bolton, who became a Trump critic, gets six months for mishandling classified material, a ruling that sets the price of keeping a diary in the White House.",
+      "headline": "前國安顧問波頓被判坐牢半年"
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 4,
+      "topic_id": "local",
+      "topic": "Housing in Ann Arbor and Michigan",
+      "story_type": "news",
+      "angle": "The statewide side of the housing fight he saw in Ann Arbor: the bipartisan zoning package stalls in the lame-duck House, while the first big mobile-home tenant protections in 40 years advance.",
+      "headline": "密州蓋房法案沒過，行動屋住戶得到保障"
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 5,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan basketball",
+      "story_type": "preview",
+      "angle": "After the blowout losses and a scare against a winless team, a top-10 opponent in Detroit tests whether last season's champions can still beat good teams.",
+      "headline": "密大男籃今天挑戰第七名路易維爾"
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 6,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "preview",
+      "angle": "Four draws in a row, then the North London derby away at Spurs: the first chance to end the slide comes against the rival fans most want to beat.",
+      "headline": "連四場平手，兵工廠明天打熱刺"
     }
   ]
 }
