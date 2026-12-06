@@ -1,46 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-05",
-      "rank": 1,
-      "topic_id": "ai",
-      "topic": "AI investment boom",
-      "angle": "The $1.5tn-versus-$2tn debate the paper set out on 17 Oct is now being settled by the buyers themselves: in the run-up to the roadshow, investors are using the Q3 slowdown to force the price down, the schedule has slipped a week, and this is the first real-money test of the IMF's 14 Oct overvaluation warning.",
-      "headline": "Anthropic上市估值可能降到1.5兆美元"
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 2,
-      "topic_id": "economics",
-      "topic": "Global monetary tightening",
-      "angle": "The tightening wave reaches a fourth major central bank. London has a divided committee and a fragile fiscal position, so its choice between holding and hiking shows how hard the war-driven inflation trade-off is for a mid-sized open economy.",
-      "headline": "英國央行今天決定利率，市場預料升息"
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 3,
-      "topic_id": "world",
-      "topic": "European cost-of-living protests",
-      "angle": "The European unrest the paper first saw as street protests in Milan (19 Oct) now takes an organised, institutional form in France: a coordinated union strike against a government budget.",
-      "headline": "法國五大工會今天全國大罷工"
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan basketball",
-      "angle": "A 'rematch in name only' lens: with a new head coach and only 3 of 10 starters left from April's final, the piece is about how quickly a college champion is taken apart and rebuilt in the transfer-portal era.",
-      "headline": "兵工廠客場2比1險勝布拉格斯拉維亞"
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 6,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "The 3 Nov 'what comes next without Saka' preview gets its answer: the Premier League lead survives its first midweek Champions League test, and once again a midfielder (Merino) provides the goals.",
-      "headline": "Arsenal thrash Slavia Prague 3-0 in Champions League, Merino scores twice"
-    },
-    {
       "date": "2026-11-06",
       "rank": 1,
       "topic_id": "economics",
@@ -893,6 +853,60 @@
       "story_type": "preview",
       "angle": "Four draws in a row, then the North London derby away at Spurs: the first chance to end the slide comes against the rival fans most want to beat.",
       "headline": "連四場平手，兵工廠明天打熱刺"
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 1,
+      "topic_id": "ai",
+      "topic": "AI and encryption",
+      "story_type": "news",
+      "angle": "The rumor becomes official: Anthropic and OpenAI confirm their models found weaknesses in current cryptography, and bitcoin slides below $42,000.",
+      "headline": "AI公司證實：模型找到加密漏洞"
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 2,
+      "topic_id": "policy",
+      "topic": "US government funding / shutdown",
+      "story_type": "explainer",
+      "angle": "Five days to a shutdown deadline: the sticking point is whether Congress uses the spending bill to limit the Iran war.",
+      "headline": "美國政府週五可能關門"
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 3,
+      "topic_id": "local",
+      "topic": "AI data centers near Ann Arbor",
+      "story_type": "news",
+      "angle": "Washtenaw County turns down OpenAI's $500,000, the latest break between The Barn data center and its neighbors.",
+      "headline": "Washtenaw郡不要OpenAI的錢"
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 4,
+      "topic_id": "world",
+      "topic": "North Korea–China",
+      "story_type": "news",
+      "angle": "Kim's first state visit to Beijing since 1982: North Korea leans toward China ahead of the G20 in Miami.",
+      "headline": "金正恩到北京見習近平"
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 5,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan men's basketball",
+      "story_type": "news",
+      "angle": "The defense works: Michigan upsets No. 7 Louisville 91-74 after a week spent drilling defense.",
+      "headline": "密西根男籃大勝第七名路易維爾"
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 6,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan women's basketball",
+      "story_type": "news",
+      "angle": "Michigan women pass their first ranked test, beating No. 14 Oklahoma by 35 to stay unbeaten.",
+      "headline": "密西根女籃大勝奧克拉荷馬"
     }
   ]
 }

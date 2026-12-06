@@ -101,6 +101,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "The jobs report leads: the scouts missed it, so I checked BLS directly. November came in at -6,000 with 78,000 in downward revisions, and Friday's Nvidia and Treasury moves fit into the same story. The AI slot is the Bitcoin drop below $50,000. It is a third day on the encryption theme, but the reader has so far seen only warnings from regulators and the NSA; a major asset repricing is a real consequence, and the P-256 rumour is clearly labelled as unconfirmed. Dropped as already known: five more Jensen Huang items (the 'I do not recall' transcript, Trump defending him, the Van Hollen/Lutnick angle). The only real new turn, Nvidia's missed SEC filing, is folded into the markets story. Also dropped: the WMO El Niño extension (he read on Dec 3 that this El Niño is the strongest on record), the Bears-Jaguars and women's-basketball-vs-Oklahoma previews (both ran yesterday), and the Pro Ref VAR item (ran Dec 3). Held: the OpenAI 'smooth 4D Poincaré conjecture disproved' preprint is potentially huge, but I could not open the PDF and found no independent confirmation, only an HN thread, so it should not run until it is checked. The US jet downed near Hormuz was too thin: Trump himself said 'nobody knows exactly what happened' and the BBC page was unreachable. I chose Bolton for US national over Waltz's appointment as press secretary as the more consequential action. Not run as water-cooler or crime-case items: the Hasan execution and the limoncello poisoning. Reporters sent out: BLS (jobs figures confirmed), the Louisville game time (confirmed, noon today), the derby date (Sunday Dec 6), the Bolton plea background (June 2026 guilty plea, $2.25M fine), and the WEMU housing piece. Gaps: exact Nvidia, index and Bitcoin percentages are unverified (FT, BBC and Verge could not be fetched), and the derby preview source's standings may be stale."
+    },
+    {
+      "date": "2026-12-06",
+      "candidates": 162,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "explainer",
+        "news",
+        "news",
+        "news",
+        "news"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "The paper leads with the crypto story because it took a real turn: for four days he has read rumors, denials and warnings, and on Saturday Anthropic and OpenAI confirmed on the record that their models found weaknesses in current cryptography. They also set a 2027 migration date, and bitcoin fell again to below $42K. That is new to him, not a repeat. The bitcoin drop is folded in as the markets part of the story, so the paper does not run a separate economy story. I dropped as already known: the Nvidia and Huang follow-ups ('I do not recall' 138 times, the delayed SEC filing, Trump's comments); the jobs report; the WMO saying El Niño will last into 2027 (he read 'strongest since 1950' on Dec 3); the Michigan housing and mobile-home bills; and Arsenal at Tottenham, which he got as a preview yesterday. The result is the news, and it comes tomorrow. I sent a reporter out on the funding deadline, which the scouts flagged as unconfirmed. Funding lapses after Dec 11, and the sticking point is Democrats' push to limit money for offensive operations against Iran, which makes it a strong US national explainer. I also checked the F-16 downed near Hormuz, but reports were thin and unconfirmed, so the Iran war appears through the shutdown story instead. I confirmed the date of the Kim-Xi state visit (Dec 1) and run it honestly as last Tuesday's news; the paper had never covered it. The local story is Washtenaw County turning down OpenAI's $500K, a real next step after the Saline Barn permit story. For sports, both Michigan basketball teams beat ranked opponents on Saturday, and he read previews of both games, so the results close those stories. I chose them over a second Arsenal preview and the Bears' game tonight, which he has already had previewed. Skipped as water-cooler: Mangione, the Fort Hood execution, Trump's pardons and renamings. Skipped as minor: the Mike Waltz appointment."
     }
   ]
 }
