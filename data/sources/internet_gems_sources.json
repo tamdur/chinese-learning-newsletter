@@ -775,6 +775,16 @@
       "url": "https://tingshuo.bandcamp.com/album/listening-to-the-water",
       "type": "aggregator",
       "notes": "Tingshuo, a Tainan sound organisation founded 2016; its album listening to the water is built from field recordings of rivers, fish markets and Southern Taiwan Science Park water towers. Entry point to the Taiwan sound-art scene (see also Kalerne Editions)."
+    },
+    {
+      "url": "https://www.whitefungus.com/wasteland-utopia-history-taiwanese-noise",
+      "type": "aggregator",
+      "notes": "White Fungus long-form pieces on Taiwanese noise and experimental art (Lin Chi-wei, Wang Fujui, 'Wasteland Utopia'). Good for the 1990s underground. Pair with the Z.S.L.O. archive site and soundtraces.tw."
+    },
+    {
+      "url": "https://umsrewind.org",
+      "type": "aggregator",
+      "notes": "UMS Rewind: searchable archive of every past UMS performance and artist, useful for giving historical context to upcoming UMS events."
     }
   ]
 }
