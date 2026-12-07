@@ -118,6 +118,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "The paper leads with the crypto story because it took a real turn: for four days he has read rumors, denials and warnings, and on Saturday Anthropic and OpenAI confirmed on the record that their models found weaknesses in current cryptography. They also set a 2027 migration date, and bitcoin fell again to below $42K. That is new to him, not a repeat. The bitcoin drop is folded in as the markets part of the story, so the paper does not run a separate economy story. I dropped as already known: the Nvidia and Huang follow-ups ('I do not recall' 138 times, the delayed SEC filing, Trump's comments); the jobs report; the WMO saying El Niño will last into 2027 (he read 'strongest since 1950' on Dec 3); the Michigan housing and mobile-home bills; and Arsenal at Tottenham, which he got as a preview yesterday. The result is the news, and it comes tomorrow. I sent a reporter out on the funding deadline, which the scouts flagged as unconfirmed. Funding lapses after Dec 11, and the sticking point is Democrats' push to limit money for offensive operations against Iran, which makes it a strong US national explainer. I also checked the F-16 downed near Hormuz, but reports were thin and unconfirmed, so the Iran war appears through the shutdown story instead. I confirmed the date of the Kim-Xi state visit (Dec 1) and run it honestly as last Tuesday's news; the paper had never covered it. The local story is Washtenaw County turning down OpenAI's $500K, a real next step after the Saline Barn permit story. For sports, both Michigan basketball teams beat ranked opponents on Saturday, and he read previews of both games, so the results close those stories. I chose them over a second Arsenal preview and the Bears' game tonight, which he has already had previewed. Skipped as water-cooler: Mangione, the Fort Hood execution, Trump's pardons and renamings. Skipped as minor: the Mike Waltz appointment."
+    },
+    {
+      "date": "2026-12-07",
+      "candidates": 152,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "news",
+        "news",
+        "news",
+        "news",
+        "news"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "Today's lead is the NSA's reported move to control AI cryptography research. It is a real turn in the encryption story he has followed all week: from warnings and joint statements to the government controlling the research itself. Israel's change of government is the big world story and is completely new to him. Schumer's retirement is the consequential national story, and 23-hour trading is a concrete markets change. For sports, Michigan firing Whittingham is the outcome to the Nov 30 story he read. Arsenal's derby draw answers Saturday's preview. Dropped as already known: the Huang/Nvidia House hearing and the Lutnick report (Huang has run four times; this is another installment without a decision), the shutdown deadline (ran Saturday with no new turn), the Washtenaw OpenAI grant and the Michigan housing bills (both printed), and the Verge encryption pieces. Dropped on taste or doubt: the Buffalo death-penalty trial and the NYC subway attack (crime). The NPR California AI bill item has an old-looking URL ID and may be a recycled 2024 story, so I didn't run it. I also skipped the cat-bond deal items, which were routine; local pedestrian safety was the runner-up. Reporters: I looked for the Bears–Jaguars result (Sunday at Soldier Field) in three searches and found no confirmed score, so Arsenal took the second sports slot. I confirmed Whittingham's firing details from WEMU and the NSA details from Marginal Revolution's summary of Reuters. A search turned up the Eisenkot background (67 vs 46 recommendations, Dec 6 deadline), and another confirmed the 23-hour trading hours and exchanges."
     }
   ]
 }

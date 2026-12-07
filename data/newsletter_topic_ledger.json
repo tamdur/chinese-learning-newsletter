@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-06",
-      "rank": 1,
-      "topic_id": "economics",
-      "topic": "Global monetary tightening",
-      "angle": "Yesterday's preview (5 Nov) said markets expected London to hike; today's answer is that the tightening wave pauses at its fourth major central bank, with a divided committee choosing to wait for the Chancellor's Budget, which makes this a story about monetary policy deferring to fiscal policy.",
-      "headline": "英國央行升息到4%"
-    },
-    {
-      "date": "2026-11-06",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan football",
-      "angle": "A rivalry lens the beat hasn't used: the in-state game for the Paul Bunyan Trophy, where Michigan is a heavy favourite for once after weeks of underdog and bounce-back framing, so the question is whether a year-one rebuild can win the game that matters most to its own fans.",
-      "headline": "Game of the week: 5 things to know about Michigan-Michigan State"
-    },
-    {
-      "date": "2026-11-06",
-      "rank": 6,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "An opponent-and-trap lens after the big wins: the first league match since the Anfield win, at home to a Hull side that should be beaten, framed as the kind of fixture where title leads get dropped, with Rice against a leaky defence as the tactical key.",
-      "headline": "Arsenal vs Hull City Preview: Team news, injury updates and prediction"
-    },
-    {
       "date": "2026-11-07",
       "rank": 1,
       "topic_id": "policy",
@@ -907,6 +883,60 @@
       "story_type": "news",
       "angle": "Michigan women pass their first ranked test, beating No. 14 Oklahoma by 35 to stay unbeaten.",
       "headline": "密西根女籃大勝奧克拉荷馬"
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 1,
+      "topic_id": "ai",
+      "topic": "AI and encryption",
+      "story_type": "news",
+      "angle": "The government moves from warning about AI code-breaking to controlling the research itself.",
+      "headline": "美國國安局想管AI密碼研究"
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 2,
+      "topic_id": "world",
+      "topic": "Israel politics",
+      "story_type": "news",
+      "angle": "Netanyahu is about to lose power as Eisenkot forms a government after the October election.",
+      "headline": "以色列可能要換總理了"
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 3,
+      "topic_id": "policy",
+      "topic": "US Congress",
+      "story_type": "news",
+      "angle": "The incoming Senate majority leader announces he will retire, making his two years leading the Senate his last.",
+      "headline": "舒默：這是我的最後一任"
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 4,
+      "topic_id": "economics",
+      "topic": "Markets",
+      "story_type": "news",
+      "angle": "US stock trading goes to 23 hours a day, five days a week.",
+      "headline": "美股一天可以買賣23小時"
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 5,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan football",
+      "story_type": "news",
+      "angle": "Michigan fires Whittingham after one 6-6 season and skips a bowl game.",
+      "headline": "密大開除美式足球總教練"
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 6,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "news",
+      "angle": "Five draws in a row, but the chasers keep stumbling, so the title is still Arsenal's to lose.",
+      "headline": "北倫敦大戰，兵工廠又平手"
     }
   ]
 }
