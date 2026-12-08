@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-07",
-      "rank": 1,
-      "topic_id": "policy",
-      "topic": "US midterm elections",
-      "angle": "Why the result happened, seen through one mechanism: a strategy to secure the House by redrawing maps backfired in the courts, at the ballot box and through California's counter-move. This differs from the 4 Nov House-result and Collins entries, 3 Nov's Texas preview, 2 Nov's seat-maths preview, 28 Oct's Illinois-ballot entry and 8 Oct's Medicare-cheque entry.",
-      "headline": "共和黨重畫選區，結果沒有幫上忙"
-    },
-    {
-      "date": "2026-11-07",
-      "rank": 6,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "Saliba's comeback moves from forecasts (the 13 Oct diagnosis with two possible return dates, then the 23 Oct 'return is 48 hours away' preview, which did not happen) to concrete milestones: full training, a first matchday-squad place and a scheduled MRI. Today's Hull match is the first chance for him to actually play. This differs from 6 Nov's Hull opponent-and-trap preview and 5 Nov's Slavia result.",
-      "headline": "Saliba back in Arsenal first-team training and matchday squad after back injury; Arteta hopeful of return within weeks"
-    },
-    {
       "date": "2026-11-08",
       "rank": 1,
       "topic_id": "ai",
@@ -937,6 +921,60 @@
       "story_type": "news",
       "angle": "Five draws in a row, but the chasers keep stumbling, so the title is still Arsenal's to lose.",
       "headline": "北倫敦大戰，兵工廠又平手"
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 1,
+      "topic_id": "policy",
+      "topic": "US government funding / shutdown",
+      "story_type": "follow-up",
+      "angle": "The shutdown fight moves from Iran to Europe: the Pentagon uses Ukraine aid and NATO troop levels as leverage before Friday's deadline.",
+      "headline": "政府如果關門，美國要停止幫烏克蘭"
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 2,
+      "topic_id": "economics",
+      "topic": "US economy and markets",
+      "story_type": "explainer",
+      "angle": "Why the Fed is expected to raise rates the week after a jobs report showing no job growth: inflation from oil, tariffs and data centers outweighs the weak labor market.",
+      "headline": "美國央行明天可能升息"
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 3,
+      "topic_id": "world",
+      "topic": "German politics / AfD",
+      "story_type": "news",
+      "angle": "A new world thread: for the first time since the Nazi era, a far-right party may lead a German state government, testing the 'firewall' the other parties have kept around it.",
+      "headline": "德國極右派今天可能拿下一個州"
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 4,
+      "topic_id": "ai",
+      "topic": "Earth and climate AI",
+      "story_type": "feature",
+      "angle": "AI that builds the climate model, not just the forecast: AI coding agents write a complete, differentiable Earth system model from a contract written by scientists.",
+      "headline": "AI寫出一整個地球氣候模型"
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 5,
+      "topic_id": "sports-chicago",
+      "topic": "Chicago Bears",
+      "story_type": "news",
+      "angle": "Day-one answer to the Dec 4 preview: the NFC North leaders beat a strong team, the test the preview set.",
+      "headline": "熊隊雨中逆轉，七連勝"
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 6,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "news",
+      "angle": "Off the pitch, in the middle of a run of draws: the leaders lock in their key midfielder for the long term.",
+      "headline": "賴斯簽下新合約，留在兵工廠到2031年"
     }
   ]
 }

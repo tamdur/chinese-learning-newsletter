@@ -135,6 +135,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "Today's lead is the NSA's reported move to control AI cryptography research. It is a real turn in the encryption story he has followed all week: from warnings and joint statements to the government controlling the research itself. Israel's change of government is the big world story and is completely new to him. Schumer's retirement is the consequential national story, and 23-hour trading is a concrete markets change. For sports, Michigan firing Whittingham is the outcome to the Nov 30 story he read. Arsenal's derby draw answers Saturday's preview. Dropped as already known: the Huang/Nvidia House hearing and the Lutnick report (Huang has run four times; this is another installment without a decision), the shutdown deadline (ran Saturday with no new turn), the Washtenaw OpenAI grant and the Michigan housing bills (both printed), and the Verge encryption pieces. Dropped on taste or doubt: the Buffalo death-penalty trial and the NYC subway attack (crime). The NPR California AI bill item has an old-looking URL ID and may be a recycled 2024 story, so I didn't run it. I also skipped the cat-bond deal items, which were routine; local pedestrian safety was the runner-up. Reporters: I looked for the Bears–Jaguars result (Sunday at Soldier Field) in three searches and found no confirmed score, so Arsenal took the second sports slot. I confirmed Whittingham's firing details from WEMU and the NSA details from Marginal Revolution's summary of Reuters. A search turned up the Eisenkot background (67 vs 46 recommendations, Dec 6 deadline), and another confirmed the 23-hour trading hours and exchanges."
+    },
+    {
+      "date": "2026-12-08",
+      "candidates": 159,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "follow-up",
+        "explainer",
+        "news",
+        "feature",
+        "news",
+        "news"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "Led with the shutdown, because the Friday deadline has a new edge: a Pentagon memo ties it to Ukraine aid and US troops in NATO. The Fed went second because the reader's Dec 5 piece suggested a rate cut. Previews from Monday (Yahoo Finance/CNBC, CME FedWatch about 95%) agree the Fed will raise rates by a quarter point tomorrow to 4.00–4.25%, so the scout's doubt about the direction is settled and the piece corrects what he was told. The AfD's bid for its first state premier is a vote today, and I confirmed the date via Reuters/Times of Israel. For AI, I passed over the sixth straight installment of the AI-encryption story (NATO's Rutte and the ECB adding warnings is the same story) and more Nvidia (material weakness, delayed filing, Teter testimony), because he has read Nvidia six times. Instead I went looking for Earth-AI at AGU and found Columbia's legoESM, a climate model built by AI coding agents. That is squarely his field, so it runs as a feature, framed honestly as a presentation on Thursday. I ran no local story today: the new council's 7-3 vote on mayor pro tem, the Ann Arbor News ending print, and U-M's transit-center proposal were all weaker than the four above, and local has run every day for a week. On sports: I confirmed by search that the Bears won 27-9 on Sunday (he read only the preview), and Rice's contract to 2031 is new this morning. Michigan women's 109-33 win over Kent State is just another lopsided score, and Boynton's comments only repeat the Louisville win. I checked but dropped Tesla–SpaceX, the cat-bond tax bill and the Kenya court ruling. I left out the Buffalo trial and the Bolloré slap as water-cooler stories."
     }
   ]
 }
