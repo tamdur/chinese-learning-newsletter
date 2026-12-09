@@ -1,46 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-08",
-      "rank": 1,
-      "topic_id": "ai",
-      "topic": "AI investment boom",
-      "angle": "The overvaluation the IMF warned about on 14 Oct shows up in actual prices: after a month of entries on single companies (the Anthropic IPO, Google Cloud revenue, OpenAI's shrinking round), the whole AI trade is repriced at once, with about $1tn wiped off in a week.",
-      "headline": "AI股大跌，市值一週少了2.5兆美元"
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 2,
-      "topic_id": "economics",
-      "topic": "US–China tech trade",
-      "angle": "A new thread for the paper: the US-China chip truce reaches its one-year expiry, which shows how much of the AI hardware supply chain rests on a temporary political deal.",
-      "headline": "美國延長對中國晶片管制的暫停期"
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 3,
-      "topic_id": "world",
-      "topic": "South African politics",
-      "angle": "A new world thread for the paper: South Africa's governing party keeps falling at the local level, so the country's largest cities now face coalition rule instead of one-party rule.",
-      "headline": "南非地方選舉，執政黨票數再大跌"
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 4,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Bears",
-      "angle": "A home-and-national-spotlight lens: after proving themselves against the champion on the road, the first-place Bears must win the kind of home prime-time game good teams are expected to win, against a losing team whose defence just pitched a shutout.",
-      "headline": "熊隊今晚主場迎戰海盜隊"
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 5,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "Day-one answer to the 6 Nov trap-game preview and the 7 Nov Saliba-return entry: whether the leaders avoided the dropped points that end title runs, and whether Saliba actually made his comeback.",
-      "headline": "兵工廠1比0小勝赫爾城"
-    },
-    {
       "date": "2026-11-09",
       "rank": 1,
       "topic_id": "economics",
@@ -975,6 +935,60 @@
       "story_type": "news",
       "angle": "Off the pitch, in the middle of a run of draws: the leaders lock in their key midfielder for the long term.",
       "headline": "賴斯簽下新合約，留在兵工廠到2031年"
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 1,
+      "topic_id": "world",
+      "topic": "German politics / AfD",
+      "story_type": "follow-up",
+      "angle": "The answer to yesterday's preview: the 'firewall' breaks. Siegmund wins with more votes than his party holds, and the question becomes who crossed over.",
+      "headline": "德國極右政黨第一次帶領一個州"
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 2,
+      "topic_id": "ai",
+      "topic": "AI safety and regulation",
+      "story_type": "news",
+      "angle": "AI regulation moves from the companies and the White House to Congress, through Michigan's own senator, just before Democrats take control in January.",
+      "headline": "密州參議員要AI先停一停"
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 3,
+      "topic_id": "policy",
+      "topic": "Federal civil rights enforcement",
+      "story_type": "news",
+      "angle": "An easily overlooked procedural vote with lasting effects: a federal agency gives up the main data it used to spot discrimination at work.",
+      "headline": "美國不再收集員工種族和性別資料"
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 4,
+      "topic_id": "local",
+      "topic": "Ann Arbor city government",
+      "story_type": "local-service",
+      "angle": "A new era at City Hall: the mayor and council who will decide the three-homes-per-lot plan hold their first meeting and start with labor, hotels and affordable housing.",
+      "headline": "安娜堡新市長第一次開會"
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 5,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "preview",
+      "angle": "From the league slump to Europe: a run of five draws meets an unbeaten, Mourinho-led Real Madrid, while a referees' panel says even the 2-2 against City should have been a loss.",
+      "headline": "阿森納今晚迎戰皇馬"
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 6,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan women's basketball",
+      "story_type": "preview",
+      "angle": "The unbeaten No. 2 team starts its conference season with a ranked road game, its first real away test.",
+      "headline": "密大女籃週五客場挑戰馬里蘭"
     }
   ]
 }

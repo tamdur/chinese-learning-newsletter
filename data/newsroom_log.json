@@ -152,6 +152,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "Led with the shutdown, because the Friday deadline has a new edge: a Pentagon memo ties it to Ukraine aid and US troops in NATO. The Fed went second because the reader's Dec 5 piece suggested a rate cut. Previews from Monday (Yahoo Finance/CNBC, CME FedWatch about 95%) agree the Fed will raise rates by a quarter point tomorrow to 4.00–4.25%, so the scout's doubt about the direction is settled and the piece corrects what he was told. The AfD's bid for its first state premier is a vote today, and I confirmed the date via Reuters/Times of Israel. For AI, I passed over the sixth straight installment of the AI-encryption story (NATO's Rutte and the ECB adding warnings is the same story) and more Nvidia (material weakness, delayed filing, Teter testimony), because he has read Nvidia six times. Instead I went looking for Earth-AI at AGU and found Columbia's legoESM, a climate model built by AI coding agents. That is squarely his field, so it runs as a feature, framed honestly as a presentation on Thursday. I ran no local story today: the new council's 7-3 vote on mayor pro tem, the Ann Arbor News ending print, and U-M's transit-center proposal were all weaker than the four above, and local has run every day for a week. On sports: I confirmed by search that the Bears won 27-9 on Sunday (he read only the preview), and Rice's contract to 2031 is new this morning. Michigan women's 109-33 win over Kent State is just another lopsided score, and Boynton's comments only repeat the Louisville win. I checked but dropped Tesla–SpaceX, the cat-bond tax bill and the Kenya court ruling. I left out the Buffalo trial and the Bolloré slap as water-cooler stories."
+    },
+    {
+      "date": "2026-12-09",
+      "candidates": 163,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "follow-up",
+        "news",
+        "news",
+        "local-service",
+        "preview",
+        "preview"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "I led with the AfD result. Yesterday's paper said the Saxony-Anhalt vote was happening, and the answer is a real turn: Siegmund won 44 votes, more than his party's 39 seats, and became the first far-right head of a German state since the war. I sent a reporter out because the scouts didn't have the result. The AI slot goes to Sen. Slotkin's call for a moratorium, the scouts' Michigan Public lead (Dec 7, never run). I fetched the article to confirm the details. I chose it over Brad Smith's 'humanity has lost control' speech, which I couldn't fetch to verify, and over the NDAA chip-export provision. The EEOC vote fills the US-national slot as an under-covered procedural move with lasting effects. Rabhi's first council meeting is the local pick: the reader moved here in July and has not read about the new mayor. Dropped as already known or too thin: Anthropic's new cryptanalysis usage policy and the U-M essay against it (the reader has had five encryption stories in eight days); the DOJ Megaspeed indictment and Nvidia's 10-Q deadline (heavily covered Nvidia thread, and the filing status is unconfirmed); the Fed (he read the preview yesterday and the decision comes at 2 p.m., after he reads); the shutdown (no confirmed new facts since Monday's piece); AOC's Senate run (horse race); the NYC subway killing (crime). I also considered the Houthi strike on Riyadh, the SCOTUS voting-registration case (only argued, decision in June), the Gelman dioxane EPA meeting and cat-bond pricing. On sports, searches showed Arsenal host Real Madrid tonight, and a BBC feed item adds the KMI ruling against Arsenal's City equaliser. For the second slot I chose the Michigan women's Big Ten opener at No. 16 Maryland over the football coaching search: the coaching reporting I found (DeBoer said to be the focus again, Heupel and Stein among ESPN's nine candidates) is rumor from the week of the firing. Unverified: the BBC Arsenal article could not be fetched, so the KMI detail rests on the RSS summary. The AfD vote date is inferred from the Dec 8 schedule and a Dec 9 article."
     }
   ]
 }
