@@ -785,6 +785,16 @@
       "url": "https://umsrewind.org",
       "type": "aggregator",
       "notes": "UMS Rewind: searchable archive of every past UMS performance and artist, useful for giving historical context to upcoming UMS events."
+    },
+    {
+      "url": "https://stereogum.com/2036725/a-guide-to-guruguru-brain-the-gate-to-the-best-of-the-asian-underground/columns/sounding-board",
+      "type": "aggregator",
+      "notes": "Stereogum guide to Guruguru Brain, the Amsterdam label for Asian underground/psych incl. Taiwanese acts — roster is a good hunting ground for new artists."
+    },
+    {
+      "url": "https://mbgna.umich.edu/events",
+      "type": "aggregator",
+      "notes": "Matthaei Botanical Gardens & Nichols Arboretum events page — workshops, exhibits and talks open to the public (blocks automated fetch; use search snippets)."
     }
   ]
 }
