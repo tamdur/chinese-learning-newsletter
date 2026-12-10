@@ -1,38 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-09",
-      "rank": 1,
-      "topic_id": "economics",
-      "topic": "Global monetary tightening",
-      "angle": "Frankfurt's own outlook and next move, distinct from the Fed (Oct 29) and Bank of England (Nov 6) decisions already covered.",
-      "headline": "歐洲央行：物價還會高一陣子"
-    },
-    {
-      "date": "2026-11-09",
-      "rank": 2,
-      "topic_id": "world",
-      "topic": "Pope Leo XIV / Vatican diplomacy",
-      "angle": "The first American pope makes the visit to Argentina his Argentine predecessor never made, challenging Milei's austerity economics to his face.",
-      "headline": "教宗到阿根廷：人比經濟重要"
-    },
-    {
-      "date": "2026-11-09",
-      "rank": 3,
-      "topic_id": "economics",
-      "topic": "US-China trade",
-      "angle": "China formalizes the September truce extension — pausing the extra 24% tariff on US goods until Jan 10, 2027, effective Nov 10 — distinct from the earlier (incorrect) 'deadline tomorrow' framing that was dropped after verification.",
-      "headline": "中國再停對美加稅兩個月"
-    },
-    {
-      "date": "2026-11-09",
-      "rank": 4,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Bears",
-      "angle": "The answer to the Nov 8 preview: the first-place Bears survive a 4-turnover game to beat a team they were expected to beat, extending their win streak to four and improving to 7-2.",
-      "headline": "熊隊最後一秒險勝海盜"
-    },
-    {
       "date": "2026-11-10",
       "rank": 1,
       "topic_id": "world",
@@ -989,6 +957,60 @@
       "story_type": "preview",
       "angle": "The unbeaten No. 2 team starts its conference season with a ranked road game, its first real away test.",
       "headline": "密大女籃週五客場挑戰馬里蘭"
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 1,
+      "topic_id": "economics",
+      "topic": "Federal Reserve interest rates",
+      "story_type": "follow-up",
+      "angle": "The hike happened, over Trump's objection, and the Fed signals more to come; markets fall.",
+      "headline": "聯準會不理川普，再次升息"
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 2,
+      "topic_id": "ai",
+      "topic": "AI regulation in Congress",
+      "story_type": "follow-up",
+      "angle": "From speeches to bill text: a bipartisan House draft would force independent testing and liability on frontier AI labs when the new Congress sits.",
+      "headline": "兩黨議員寫出AI安全法草稿"
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 3,
+      "topic_id": "climate",
+      "topic": "Great Lakes science and monitoring",
+      "story_type": "news",
+      "angle": "A U-M Water Center report counts the damage: a quarter of Great Lakes science jobs gone, Ann Arbor's NOAA lab hit hardest.",
+      "headline": "五大湖科學人員少了四分之一"
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 4,
+      "topic_id": "policy",
+      "topic": "Congressional stock trading ban",
+      "story_type": "news",
+      "angle": "House votes to bar lawmakers, the president, VP and justices from buying stocks; Senate next.",
+      "headline": "眾議院通過：議員不能買股票"
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 5,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "news",
+      "angle": "Real Madrid end their Arsenal hoodoo 4-2; Arsenal's winless run reaches six and the January-signing pressure grows.",
+      "headline": "皇馬4比2打敗兵工廠"
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 6,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan men's basketball",
+      "story_type": "news",
+      "angle": "Louisville bounce doesn't last: Michigan loses Big Ten opener at Rutgers without Thiam despite McKenney's 30.",
+      "headline": "密西根男籃輸給羅格斯"
     }
   ]
 }
