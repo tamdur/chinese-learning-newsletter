@@ -2,6 +2,16 @@
   "description": "Aggregator sources for the Best of the Internet obsession. The scout reads this file to find hunting grounds for hidden gems, and may append new sources it discovers. Each source is a URL or search pattern that tends to surface passionate, depth-first websites.",
   "sources": [
     {
+      "url": "https://finland.fi",
+      "type": "aggregator",
+      "notes": "Finland's official promotion site (Ministry for Foreign Affairs) with feature stories on society, islands and everyday winter life; good for specific, less-touristy angles."
+    },
+    {
+      "url": "https://annarborwithkids.com",
+      "type": "aggregator",
+      "notes": "Ann Arbor With Kids event calendar: community-level events with dates, venues and ticket prices (incl. Ypsilanti ensembles the big venues' calendars miss); past events are marked 'ALREADY OCCURRED'."
+    },
+    {
       "url": "https://detroitobservatory.umich.edu/visit/",
       "type": "aggregator",
       "notes": "Detroit Observatory month-by-month visit calendar (URLs like /visit/month/2026-12/) listing public telescope nights, tours and closures in Ann Arbor."
