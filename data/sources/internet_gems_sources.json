@@ -805,6 +805,16 @@
       "url": "https://mbgna.umich.edu/events",
       "type": "aggregator",
       "notes": "Matthaei Botanical Gardens & Nichols Arboretum events page — workshops, exhibits and talks open to the public (blocks automated fetch; use search snippets)."
+    },
+    {
+      "url": "https://www.michigandaily.com/news/ann-arbor/things-to-do-around-ann-arbor-in-december-2026/",
+      "type": "aggregator",
+      "notes": "The Michigan Daily's monthly 'Things to do around Ann Arbor' list with dates, venues and prices; surfaces quirky small events (e.g. Funhouse Krampus show, Art Hop! Holiday Shop)."
+    },
+    {
+      "url": "https://www.ibiblio.org/folkindex/webbib.htm",
+      "type": "aggregator",
+      "notes": "Directory of folk music indexes on ibiblio — a starting point for single-subject music reference sites (Roud Index, Mainly Norfolk, Folklorist)."
     }
   ]
 }
