@@ -186,6 +186,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "Led with the Fed: the hike he read a preview of on Dec 8 happened, against Trump's wishes, with projections of more hikes and futures down this morning. The NPR, BBC and FT feeds agree on this, though web search couldn't yet surface wire detail, so the writer is told not to state the rate range or vote. The AI slot went to the bipartisan SAFE AI Act draft (Nextgov, Dec 4; the PDF trended on HN overnight) plus Brad Smith's 'humanity has lost control' speech. Together they move his AI-policy thread from Slotkin's video and the lab essays to actual bill text. The Great Lakes science-cuts report (U-M Water Center; Ann Arbor's NOAA lab down 35%) fills both local and climate. The House stock-trading ban covering the president and justices is a new US-national topic. Dropped as already known or too incremental: Israel's Eisenkot confidence vote (it's today, with no result yet, so it runs tomorrow); the shutdown fight (House passed a stopgap to March, Senate stuck; the Friday deadline outcome is the next real installment); Nvidia's delayed 10-Q, $1 salary and subpoena (his sixth Huang story in ten days; I judged it incremental); Anthropic's crypto-research block and the Verge PQC explainer (his crypto thread is saturated); the AfD 'what next' explainer; the BBC super-El Niño explainer and MLive's SE Michigan storm-track piece (MLive couldn't be fetched to confirm specifics, so it's a good candidate for a later local-service slot). Reporters sent out: the a2gov Dec 7 council recap adds only a construction-vehicle signage rule and a 2027 sweatfree-purchasing ordinance on top of what he read yesterday, so it was not worth a slot. The search for the SAFE AI Act confirmed its status and date. Fed and Arsenal searches returned only stale 2025 and earlier-2026 results, so I relied on the dated RSS items. Sports: Arsenal's 4-2 loss to Real Madrid and Michigan men's 83-73 loss at Rutgers are both real results following previews or wins he read. Women's basketball (Maryland on Friday) was previewed yesterday, and there is no fresh Bears or Cubs news in the pool."
+    },
+    {
+      "date": "2026-12-11",
+      "candidates": 166,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "follow-up",
+        "follow-up",
+        "follow-up",
+        "local-service",
+        "news",
+        "preview"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "The paper leads with deadline day for the government shutdown: the House passed a stopgap through March 19, and the Senate votes today. Israel is second because the Netanyahu-to-Eisenkot handover he was set up for on Dec 7 has now happened. For AI, the Nvidia story has a real turn this time, a changed business model (keeping ownership of the systems it supplies) plus the 'counterintelligence catastrophe' language. Local is Rep. Dingell's Data Center Bill of Rights, which takes the data-center thread he has followed since Dec 1 into federal legislation. Sports: Michigan's reported hire of Jake Dickert answers the Dec 7 firing, and the Bears preview fills a quiet day. Dropped as already known: the Arsenal post-mortems on the Madrid loss, the Great Lakes science-cuts report (ran Dec 10), a second Michigan women's basketball preview for tonight at Maryland (previewed Dec 9), and the Louisville recaps. Dropped as unverifiable: Time's Person of the Year being Dario Amodei. The only source was a BBC RSS headline I couldn't fetch, and searches returned only the 2025 'Architects of AI' pick. Dropped for thin detail: the FT story on rice prices rising after extreme weather. It is a good economics-and-climate story, but I couldn't open the FT and my searches mixed in 2023 figures, so it's the first reserve. Also passed on the DeepSeek IPO report, the Australian cyberattacks and the THC ban. Reporters: I checked the shutdown and Dickert stories (the WEMU page confirms the AP-sourced report and Wake Forest's No. 4 playoff spot), got the Bears' next opponent from the team's schedule page and the preview facts from a search, and read the Dingell interview. NPR pages timed out, so the shutdown facts come from the NPR feed summary plus the AP and Deseret reports in the pool. Gap: no markets or economy story today."
     }
   ]
 }

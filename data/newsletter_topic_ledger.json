@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-10",
-      "rank": 1,
-      "topic_id": "world",
-      "topic": "UN climate negotiations (COP31)",
-      "angle": "A new thread for the paper: the world's climate summit opens with its organisers saying openly that it is about paying for and carrying out old promises, not making new ones, under an unusual split arrangement where one country hosts and another chairs.",
-      "headline": "聯合國氣候大會在土耳其開幕"
-    },
-    {
-      "date": "2026-11-10",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan football",
-      "angle": "The quarterback experiment the paper has followed since 21 October (Carr's promotion, then his game-winning run at Rutgers on 1 November) may be reversed: after a 15-6 rivalry loss in which the offence managed no touchdown, Whittingham weighs going back to Underwood ahead of a trip to Oregon as underdogs.",
-      "headline": "密西根輸掉州內大戰，四分衛可能換人"
-    },
-    {
-      "date": "2026-11-10",
-      "rank": 6,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "Saliba's comeback, until now told through forecasts and training reports (13 Oct, 23 Oct, 7 Nov), reaches its first real match minutes in an U21 game, and the international break turns the 21 November Newcastle game into the realistic date for the defence to be whole again.",
-      "headline": "薩利巴傷後第一次上場比賽"
-    },
-    {
       "date": "2026-11-11",
       "rank": 1,
       "topic_id": "world",
@@ -1011,6 +987,60 @@
       "story_type": "news",
       "angle": "Louisville bounce doesn't last: Michigan loses Big Ten opener at Rutgers without Thiam despite McKenney's 30.",
       "headline": "密西根男籃輸給羅格斯"
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 1,
+      "topic_id": "policy",
+      "topic": "US government funding / shutdown",
+      "story_type": "follow-up",
+      "angle": "Deadline day: the House has passed a stopgap into March, and the shutdown now depends on one Senate vote today while Republican leaders in the two chambers disagree about how to fund the government.",
+      "headline": "政府會不會關門？今天看參議院"
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 2,
+      "topic_id": "world",
+      "topic": "Israel politics",
+      "story_type": "follow-up",
+      "angle": "The answer to the Dec 7 story: Netanyahu's long rule ends, and a former army chief takes over a country at war with Iran and with Gaza unresolved.",
+      "headline": "艾森柯特當上以色列新總理"
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 3,
+      "topic_id": "ai",
+      "topic": "Nvidia / Jensen Huang China chip scandal",
+      "story_type": "follow-up",
+      "angle": "The chip scandal changes Nvidia's business model: the company that powers nearly all AI will keep ownership of the systems it supplies so it can track where they go, while the House intelligence panel escalates its language.",
+      "headline": "輝達改賣法：系統自己留著"
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 4,
+      "topic_id": "local",
+      "topic": "AI data centers near Ann Arbor",
+      "story_type": "local-service",
+      "angle": "The local data-center fight goes to Washington: Rep. Dingell's bill would give neighbors of projects like Saline's Barn federal protections on water, power bills, noise and transparency.",
+      "headline": "丁格爾要替資料中心訂規則"
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 5,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan football",
+      "story_type": "news",
+      "angle": "Five days after the firing, Michigan lands the coach of a top-four playoff team, though the deal is not yet final.",
+      "headline": "密西根找到新教練迪克特"
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 6,
+      "topic_id": "sports-chicago",
+      "topic": "Chicago Bears",
+      "story_type": "preview",
+      "angle": "A trap-game lens: the 10-2 NFC North leaders visit the league's worst offense as heavy favorites, with Williams still playing through a finger injury.",
+      "headline": "熊隊週日打海豚：強隊也要小心"
     }
   ]
 }
