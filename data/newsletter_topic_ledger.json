@@ -1,38 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-11",
-      "rank": 1,
-      "topic_id": "world",
-      "topic": "UN climate negotiations (COP31)",
-      "angle": "Yesterday's opening piece said the summit was about delivering old promises; today the leaders arrive and the host puts a concrete, measurable new target on the table (electrify more than a third of the global economy by 2035, up from about a fifth), while money and fossil-fuel wording stay the sticking points.",
-      "headline": "聯合國氣候大會：土耳其喊出「用電」新目標"
-    },
-    {
-      "date": "2026-11-11",
-      "rank": 2,
-      "topic_id": "policy",
-      "topic": "US midterm elections",
-      "angle": "The midterm story moves from results and causes to what comes next: a defeated majority still holds power for eight weeks and faces an 11 December shutdown deadline.",
-      "headline": "選後舊國會開工，年底前要過三關"
-    },
-    {
-      "date": "2026-11-11",
-      "rank": 3,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Bulls",
-      "angle": "The new coach's rebuild, last seen as a bounce-back test after two losses, has turned into the league's worst record. The question is now whether this is a deliberate tank or a failure, and which young players (Giddey, Buzelis) are worth building around.",
-      "headline": "公牛隊七連敗，戰績聯盟最差"
-    },
-    {
-      "date": "2026-11-11",
-      "rank": 4,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "International-break lens: Arsenal teammates as opponents (Rice/Eze for England v Raya/Zubimendi/Merino for Spain on 15 Nov; Havertz v Timber on 16 Nov), with 19 players away. Differs from the 8 Nov Hull result and the 10 Nov Saliba U21-return/Newcastle entry.",
-      "headline": "英西大戰，兵工廠隊友變對手"
-    },
-    {
       "date": "2026-11-12",
       "rank": 5,
       "topic_id": "sports-chicago",
@@ -1041,6 +1009,60 @@
       "story_type": "preview",
       "angle": "A trap-game lens: the 10-2 NFC North leaders visit the league's worst offense as heavy favorites, with Williams still playing through a finger injury.",
       "headline": "熊隊週日打海豚：強隊也要小心"
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 1,
+      "topic_id": "ai",
+      "topic": "Frontier AI models",
+      "story_type": "news",
+      "angle": "A major frontier release lands in the middle of the industry's safety slowdown: near-top capability at much lower cost, still rated 'Critical' for cyber risk by its own maker.",
+      "headline": "OpenAI新模型能看影片聽聲音"
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 2,
+      "topic_id": "economics",
+      "topic": "US–Iran war",
+      "story_type": "news",
+      "angle": "The first market consequence of Israel's change of leader: traders bet on de-escalation, and oil, the inflation driver behind the Fed's hike, falls hard.",
+      "headline": "油價大跌，四個月最低"
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 3,
+      "topic_id": "world",
+      "topic": "Russia–Ukraine war",
+      "story_type": "news",
+      "angle": "After weeks of the paper covering threats to cut US aid to Ukraine, the diplomacy turns: both sides back a holiday truce and a prisoner swap brokered through Trump.",
+      "headline": "俄烏都支持聖誕節停火"
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 4,
+      "topic_id": "policy",
+      "topic": "US government funding / shutdown",
+      "story_type": "follow-up",
+      "angle": "Closing the loop on yesterday's cliffhanger: the shutdown is averted, and the fights over Iran and Ukraine move to March under a Democratic Congress.",
+      "headline": "參議院過關，政府不關門"
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 5,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan women's basketball",
+      "story_type": "news",
+      "angle": "The test the paper previewed is passed: a 42-point road win over a ranked Big Ten team, with new names beyond Olson and Swords carrying the load.",
+      "headline": "密大女籃客場大勝馬里蘭42分"
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 6,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan football",
+      "story_type": "follow-up",
+      "angle": "From 'agreed' to 'signed but waiting': a six-year deal, with Michigan's new coach staying at Wake Forest through its playoff run before he is introduced in Ann Arbor.",
+      "headline": "新教練Dickert簽六年合約"
     }
   ]
 }
