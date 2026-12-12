@@ -815,6 +815,11 @@
       "url": "https://www.ibiblio.org/folkindex/webbib.htm",
       "type": "aggregator",
       "notes": "Directory of folk music indexes on ibiblio — a starting point for single-subject music reference sites (Roud Index, Mainly Norfolk, Folklorist)."
+    },
+    {
+      "url": "https://typecast.munk.org/category/the-typewriter-database",
+      "type": "aggregator",
+      "notes": "Reverend Munk's Typecast blog covering the Typewriter Database and the wider typewriter-collecting community; lead to other small collector sites."
     }
   ]
 }
