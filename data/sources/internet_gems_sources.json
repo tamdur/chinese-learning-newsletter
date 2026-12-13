@@ -820,6 +820,11 @@
       "url": "https://typecast.munk.org/category/the-typewriter-database",
       "type": "aggregator",
       "notes": "Reverend Munk's Typecast blog covering the Typewriter Database and the wider typewriter-collecting community; lead to other small collector sites."
+    },
+    {
+      "url": "https://www.michiganpublic.org/community",
+      "type": "aggregator",
+      "notes": "Michigan Public publishes weekly 'things to do in Michigan this weekend' roundups (e.g. /community/2026-12-10/here-are-28-things-to-do-in-michigan-this-weekend-december-11-13) with Ann Arbor, Dexter and Detroit-area events; community calendar has per-event pages."
     }
   ]
 }
