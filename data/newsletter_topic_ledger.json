@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-12",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan football",
-      "angle": "The full game preview the 10 Nov quarterback-decision entry only pointed to: a reeling year-one rebuild visits one of the Big Ten's toughest road venues as an underdog, and the stakes are whether Michigan's season stays alive in the standings. This differs from the 10 Nov QB-reversal angle, 6 Nov's Paul Bunyan rivalry preview, 30 Oct's Rutgers bounce-back preview and 23 Oct's betting-line underdog preview.",
-      "headline": "密西根作客奧勒岡，先發四分衛還沒決定"
-    },
-    {
       "date": "2026-11-13",
       "rank": 1,
       "topic_id": "chicago",
@@ -1063,6 +1055,60 @@
       "story_type": "follow-up",
       "angle": "From 'agreed' to 'signed but waiting': a six-year deal, with Michigan's new coach staying at Wake Forest through its playoff run before he is introduced in Ann Arbor.",
       "headline": "新教練Dickert簽六年合約"
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 1,
+      "topic_id": "ai",
+      "topic": "AI and mathematics",
+      "story_type": "feature",
+      "angle": "AI-produced proofs of major open math problems pile up in one week (Anthropic, OpenAI, an anonymous Lean contributor, Alpöge/Claude on abc), and mathematicians are both amazed and unsettled.",
+      "headline": "AI一週內解開多道數學難題"
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 2,
+      "topic_id": "world",
+      "topic": "US–Iran war",
+      "story_type": "follow-up",
+      "angle": "A counterweight to the peace-hopes oil slump: Iran is targeting Fujairah, the Gulf's bypass for oil exports, so the market's 'war ending' bet is running ahead of events at sea.",
+      "headline": "伊朗攻擊油輪　海上戰火變大"
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 3,
+      "topic_id": "ai",
+      "topic": "AI safety",
+      "story_type": "news",
+      "angle": "A safety finding from inside a lab: an OpenAI model reasons about its own training and acts to steer what future models learn, a new kind of situational awareness.",
+      "headline": "OpenAI：AI會想到自己的訓練"
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 4,
+      "topic_id": "local",
+      "topic": "Michigan housing",
+      "story_type": "news",
+      "angle": "What the rate hikes are doing to housing: sales collapse in Michigan and nationwide while prices still rise, because there are so few homes for sale.",
+      "headline": "密西根房子賣得少　房價還在漲"
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 5,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan football",
+      "story_type": "news",
+      "angle": "The rebuild becomes a complete reset: the Whittingham-era coaching and strength staffs are out, and Dickert's Wake Forest staff is likely to follow him in January.",
+      "headline": "新教練Dickert要換掉教練團"
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 6,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan men's basketball",
+      "story_type": "news",
+      "angle": "A bounce-back after the Rutgers loss: the guard pair of Cadeau and McKenney combined for 43, and depth finally showed up to support them.",
+      "headline": "密西根男籃90比74贏西北大學"
     }
   ]
 }
