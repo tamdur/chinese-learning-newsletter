@@ -237,6 +237,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "The paper leads with AI doing frontier mathematics, a capability story the reader hasn't seen and the most important AI development of the week. Quanta's Dec 11 roundup is the reliable source. The abc-conjecture claims (Alpöge/Claude, plus an OpenAI preprint in its GitHub repo) are unverified, so they run with explicit caveats. Second is the Iran tanker attacks at Fujairah, a real turn against yesterday's peace-hopes oil story. Third is OpenAI's 'update-aware reasoning' alignment finding, a direct AI-safety item. Michigan home sales fills the local/economy slot and ties back to the Fed hike he read about. Dropped as already known: the Senate stopgap (printed Dec 12), the Eisenkot government, GPT-6.3 Astra, the Arsenal–Real Madrid fallout and Arteta's 'monster' comments, the Bears–Dolphins preview (printed Dec 11; the game is today), and Huang's House hearing. Dropped on merit: the Dec 7 council ordinances (construction-vehicle lettering, sweatfree purchasing; minor), the West Park bandshell demolition (small, though a fine backup), Belgium's PM resigning (good, but the Iran story is more consequential for him), the Serbia blast, the Japan succession law, and the Milwaukee shooting and Liang rallies (crime/water-cooler). Reporters sent out: an Arsenal–Bournemouth search found no December result or confirmed fixture date, so Arsenal sits out rather than run an unconfirmed preview. Searches and fetches confirmed the AI-math story (Quanta, HN, OpenAI repo), the Iran attacks (gCaptain), the council ordinances, and the facts for both Michigan sports stories. Both sports slots go to Michigan on merit; Bulls and Cubs had nothing new (MLB is in a lockout)."
+    },
+    {
+      "date": "2026-12-14",
+      "candidates": 154,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "news",
+        "news",
+        "news",
+        "news",
+        "news"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "The lead is AI policy. The Banks–Kim Senate bill is the first proposal from both parties that would let a federal department pause a frontier model's release — a real step beyond the House SAFE AI Act draft he read on Dec 10. Second is the cyberattacks that took unemployment and payroll sites offline in 17 states and led to the first cyber state of emergency, tying AI-security and catastrophe-risk interests to everyday services (writer told not to say AI was confirmed). Third is today's White House 'hearing' on firing Fed Governor Lisa Cook, the next turn in the Fed-independence story after the Dec 9 rate hike. Fourth is the G20 at Doral and the Trump–Xi meeting, with the White House playing down hopes of extending the trade truce.\n\nDropped as already known: the Senate stopgap, Eisenkot and Israel protests, more Dickert staffing coverage, Michigan men's basketball win over Northwestern, Michigan home sales, OpenAI's Astra, Amodei's interview.\n\nPassed over on merit: the Gansu earthquake (61 dead), the Serbian munitions blast, BP leaving the North Sea, El Niño's California cost, routine cat bonds. Lutnick impeachment talk too speculative. Local was thin: West Park bandshell demolition and a snow advisory don't beat the four desk stories; the Michigan lame-duck final week has no dated outcome yet — candidate for tomorrow.\n\nCould not find the Bears' Dec 13 score, the Bulls' Dec 13 score, the Arsenal–Bournemouth score (BBC not fetchable; win clear from three BBC feed headlines), or Michigan women's basketball's next game. The Bears slot carries a hard instruction to verify the score, with a fallback angle that doesn't invent one. No climate-AI release turned up for Dec 12-14."
     }
   ]
 }

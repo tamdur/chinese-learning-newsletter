@@ -1,38 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-13",
-      "rank": 1,
-      "topic_id": "chicago",
-      "topic": "Illinois hemp and cannabis regulation",
-      "angle": "A new Chicago/Illinois thread for the paper: the day a whole retail category (intoxicating hemp sold outside dispensaries) becomes illegal across the state, a regulation story about closing a loophole and moving sales into the licensed, taxed cannabis market.",
-      "headline": "伊利諾州開始管THC軟糖和飲料"
-    },
-    {
-      "date": "2026-11-13",
-      "rank": 2,
-      "topic_id": "world",
-      "topic": "Russia–Ukraine war",
-      "angle": "The diplomacy track restarts: the first direct Moscow–Kyiv talks in nine months, with Washington as mediator, produce a humanitarian swap but no political movement. This differs from the 21 Oct entry (Trump blaming Zelensky, the Russian satellite manoeuvre) and the September refinery-strike and UN-coalition entries.",
-      "headline": "俄烏九個月來首次見面，只談成換俘"
-    },
-    {
-      "date": "2026-11-13",
-      "rank": 3,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Cubs",
-      "angle": "The Cubs return to the sports desk for the first time in the ledger window, through an individual honour: a homegrown center fielder named the league's best player, set against the first offseason loss (Suzuki likely leaving).",
-      "headline": "小熊隊克勞阿姆斯壯拿下國聯MVP"
-    },
-    {
-      "date": "2026-11-13",
-      "rank": 4,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "A season-arc and timeline lens: the first concrete return target for Saka (Brentford, 2 Dec) mapped against the run of fixtures after the break (Newcastle 21 Nov, Dortmund 24 Nov), showing how long the leaders must protect their lead without their top scorer.",
-      "headline": "兵工廠盼薩卡12月初回歸"
-    },
-    {
       "date": "2026-11-14",
       "rank": 1,
       "topic_id": "ai",
@@ -1109,6 +1077,60 @@
       "story_type": "news",
       "angle": "A bounce-back after the Rutgers loss: the guard pair of Cadeau and McKenney combined for 43, and depth finally showed up to support them.",
       "headline": "密西根男籃90比74贏西北大學"
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 1,
+      "topic_id": "ai",
+      "topic": "AI regulation in Congress",
+      "story_type": "news",
+      "angle": "A Senate bill from both parties would give one federal department the power to pause a frontier model's release. That makes it the first proposal with a real 'off switch', which the SAFE AI Act draft and the pause calls did not have.",
+      "headline": "兩黨提案：政府可以叫停AI"
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 2,
+      "topic_id": "policy",
+      "topic": "AI and cybersecurity",
+      "story_type": "news",
+      "angle": "The worry about AI-enabled hacking moves from labs and banks to services ordinary people depend on: unemployment sites go dark in 17 states and the first cyber state of emergency is declared.",
+      "headline": "17州政府網站被攻擊"
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 3,
+      "topic_id": "economics",
+      "topic": "Federal Reserve",
+      "story_type": "news",
+      "angle": "Trump's pressure on the Fed takes a new form: right after the Fed raised rates, the White House runs its own hearing aimed at removing a governor.",
+      "headline": "白宮開會，想開除聯準會理事"
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 4,
+      "topic_id": "world",
+      "topic": "US–China relations",
+      "story_type": "news",
+      "angle": "The G20 opens in Florida with Trump and Xi meeting again, but Washington is lowering expectations for extending the trade truce, and Britain's PM plans to confront Putin if he joins by video.",
+      "headline": "G20開幕，川習會不看好"
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 5,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "news",
+      "angle": "The winless run ends: a home win over Bournemouth, Ødegaard back to his best, and the BBC asking why the title already feels decided for a side that hasn't hit top gear.",
+      "headline": "阿森納4比1大勝，終於再贏球"
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 6,
+      "topic_id": "sports-chicago",
+      "topic": "Chicago Bears",
+      "story_type": "news",
+      "angle": "The result in Miami and what it means for the 10-2 Bears' push for a top playoff seed, with Buffalo next and Green Bay on Christmas.",
+      "headline": "熊隊打敗海豚，連贏八場"
     }
   ]
 }
