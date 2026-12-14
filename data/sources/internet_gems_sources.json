@@ -825,6 +825,11 @@
       "url": "https://www.michiganpublic.org/community",
       "type": "aggregator",
       "notes": "Michigan Public publishes weekly 'things to do in Michigan this weekend' roundups (e.g. /community/2026-12-10/here-are-28-things-to-do-in-michigan-this-weekend-december-11-13) with Ann Arbor, Dexter and Detroit-area events; community calendar has per-event pages."
+    },
+    {
+      "url": "https://www.aachm.org/tours",
+      "type": "aggregator",
+      "notes": "Tours page of the African American Cultural & Historical Museum of Washtenaw County: bus tours, walking tours and custom tour requests; good for under-publicized local history events."
     }
   ]
 }
