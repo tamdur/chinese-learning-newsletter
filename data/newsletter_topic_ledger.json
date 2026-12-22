@@ -1,222 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-14",
-      "rank": 1,
-      "topic_id": "ai",
-      "topic": "AI investment boom",
-      "angle": "The valuation fight the paper has followed since 17 Oct ($2tn vs $1.5tn) now has a formal price range, and it comes in below even the 5 Nov $1.5tn figure: the market has marked down the first frontier-lab IPO before trading begins, a week after the 8 Nov AI-stock selloff.",
-      "headline": "Anthropic公布上市價格，估值最高1.4兆美元"
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 2,
-      "topic_id": "policy",
-      "topic": "US midterm elections",
-      "angle": "What divided government looks like in practice: before Democrats even take the gavel, the White House is threatening criminal exposure over oversight probes, a separation-of-powers clash that differs from the result, cause and lame-duck-deadline entries (4, 7 and 11 Nov).",
-      "headline": "白宮警告民主黨：調查太過頭可能犯法"
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan football",
-      "angle": "A game-day lens on the close-loss pattern: four defeats by a combined 23 points mean a year-one rebuild that is close but can't finish games, tested against an Oregon team riding an upset of Ohio State. This differs from 12 Nov's 'underdog at a tough venue, QB undecided' preview and 10 Nov's QB-reversal entry.",
-      "headline": "密西根今天客場挑戰奧勒岡"
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 6,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "A look back at the season to date, built on numbers: the defensive record, the Anfield breakthrough and squad depth explain how the leaders stayed top without Saliba and Saka. Explicitly not the 11 Nov 'teammates as opponents' international-break angle or the 13 Nov Saka-return timeline.",
-      "headline": "少了薩利巴和薩卡，兵工廠照樣站上榜首"
-    },
-    {
-      "date": "2026-11-15",
-      "rank": 1,
-      "topic_id": "chicago",
-      "topic": "Chicago city budget",
-      "angle": "A new Chicago thread for the paper: with hearings over, a council majority has publicly killed the mayor's large-employer tax, so the $882M 2027 gap must now be closed by other means against a year-end deadline and with elections approaching.",
-      "headline": "芝加哥預算卡關，市長新稅被擋"
-    },
-    {
-      "date": "2026-11-15",
-      "rank": 2,
-      "topic_id": "ai",
-      "topic": "AI and scholarship",
-      "angle": "A new AI thread away from the month of AI-money stories: a frontier model is put to work on one of the twentieth century's most difficult intellectual archives.",
-      "headline": "六十萬顆輝達晶片卡在香港"
-    },
-    {
-      "date": "2026-11-15",
-      "rank": 3,
-      "topic_id": "business",
-      "topic": "US–China tech trade",
-      "angle": "Beijing is now the one refusing, and 600,000 approved chips are stuck at the border — a reversal of the usual Washington-is-the-blocker framing.",
-      "headline": "經濟學家選出年度好電影"
-    },
-    {
-      "date": "2026-11-15",
-      "rank": 4,
-      "topic_id": "ideas",
-      "topic": "Culture / year-end lists",
-      "angle": "A back-pages culture break from a heavy news cycle: an economist-critic's verdict on the year in film, with Sirat at the top.",
-      "headline": "密西根籃球回主場，想走出輸球"
-    },
-    {
-      "date": "2026-11-15",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan basketball",
-      "angle": "Bounce-back lens: the first home game after losing the championship rematch, and what the UConn loss revealed about the rebuilt rotation.",
-      "headline": "William & Mary at Michigan Wolverines basketball"
-    },
-    {
-      "date": "2026-11-16",
-      "rank": 1,
-      "topic_id": "ai",
-      "topic": "AI investment boom",
-      "angle": "The demand side answers back: after a month of markdown stories (the 5 Nov valuation cut, the 8 Nov AI selloff, the 14 Nov below-$1.5tn range), the order book is several times oversubscribed and bankers are weighing pricing above the range, so the final pre-pricing question is whether investors who pushed the price down will now push it up.",
-      "headline": "Anthropic上市大熱門，股價可能再往上"
-    },
-    {
-      "date": "2026-11-16",
-      "rank": 2,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "The defence the beat expected to be whole again at Newcastle (10 Nov) has instead lost both starting center-backs, Saliba just weeks after his comeback, so the leaders must protect their lead without their first-choice central defensive pair as well as their top scorer.",
-      "headline": "兵工廠兩名主力後衛同時受傷"
-    },
-    {
-      "date": "2026-11-17",
-      "rank": 1,
-      "topic_id": "ai",
-      "topic": "AI investment boom",
-      "angle": "The AI-money story moves from the frontier labs and the stock market as a whole to the company that sells the chips: Nvidia's quarter is the first hard test since the early-November selloff of whether data-centre spending is still growing, and the piece explains what number would calm the bubble fears and what would deepen them.",
-      "headline": "輝達今天交成績單，AI泡沫再受考驗"
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 1,
-      "topic_id": "world",
-      "topic": "APEC / US-China diplomacy",
-      "angle": "The US-China trade and chip-control fight the paper has tracked through truce extensions and stuck shipments now goes to a meeting between the leaders themselves, in a Chinese tech city, with Putin also there. The question is whether Shenzhen produces anything concrete or simply sets up the Florida G20.",
-      "headline": "亞太峰會在深圳開場"
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 2,
-      "topic_id": "ai",
-      "topic": "Nvidia leadership succession",
-      "angle": "A key-person-risk lens on the AI boom, separate from the paper's run of AI-money entries (the Anthropic IPO on 14 and 16 Nov, the 8 Nov selloff, the 17 Nov Nvidia earnings preview): the company the whole AI buildout depends on has lost its founder-CEO with no successor in place, and the US president is weighing in on who should run it.",
-      "headline": "黃仁勳辭職後，輝達找新老闆"
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 3,
-      "topic_id": "chicago",
-      "topic": "Illinois veto session",
-      "angle": "A new Chicago thread for the paper: Springfield's short veto session, where lawmakers decide what public help to offer to keep the Bears from moving to Indiana and how to regulate the AI data centres coming to Illinois.",
-      "headline": "留住熊隊，州議員回來開會"
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 4,
-      "topic_id": "world",
-      "topic": "US-Iran war",
-      "angle": "The war seen from inside Iran rather than from the battlefield or the negotiating table: one of the world's most gas-rich countries cannot keep its own homes warm, and the regime fears its own public more than another round of failed talks. The Russian gas talks put a concrete form on the Tehran-Moscow alignment the paper noted on 21 Oct.",
-      "headline": "伊朗冬天缺天然氣，領導人怕民心不穩"
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan basketball",
-      "angle": "A depth story rather than a scoreline: eight double-figure scorers and a record second half suggest the rebuilt roster's strength is its depth, not one star, with freshman Costello breaking out.",
-      "headline": "密西根男籃狂得123分"
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 1,
-      "topic_id": "ai",
-      "topic": "AI investment boom",
-      "angle": "The two-month valuation fight ends with an actual price. Investors who forced the range down in early November paid more than it once the order book filled, and from today the public market, not the bankers, decides what a frontier AI lab is worth.",
-      "headline": "AI公司Anthropic今天上市"
-    },
-    {
-      "date": "2026-11-20",
-      "rank": 1,
-      "topic_id": "world",
-      "topic": "APEC / US-China diplomacy",
-      "angle": "The first-ever Trump-Xi-Putin three-way summit took place in Shenzhen on 19 Nov: Washington, Beijing and Moscow talk about Ukraine and nuclear arms without Kyiv or Europe in the room.",
-      "headline": "川普、習近平、普丁在深圳首次三方會談"
-    },
-    {
-      "date": "2026-11-20",
-      "rank": 2,
-      "topic_id": "chicago",
-      "topic": "Chicago city budget",
-      "angle": "The council goes beyond blocking the mayor's tax plan and decides it will independently audit the city's books itself — the budget fight has become a question of trust between council and mayor.",
-      "headline": "芝加哥議會45比5通過 要自己查市府帳本"
-    },
-    {
-      "date": "2026-11-20",
-      "rank": 3,
-      "topic_id": "ai",
-      "topic": "AI investment boom",
-      "angle": "Yesterday's story was the IPO pricing itself; today's is the market's actual verdict — a sharp pop that faded to a smaller, still-strong 17% first-day gain, read as a sign of investor caution on AI valuations even amid record demand.",
-      "headline": "Anthropic股票上市第一天 收盤漲17%"
-    },
-    {
-      "date": "2026-11-20",
-      "rank": 4,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Bears",
-      "angle": "The Bears' story told through the defence: coming off the bye with the NFL's best third-down defence, the first-place team is now winning on defence rather than just offense.",
-      "headline": "熊隊休息回來 靠防守迎戰聖徒"
-    },
-    {
-      "date": "2026-11-20",
-      "rank": 5,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "The first team news after the international break, in Arteta's own words two days before kick-off: which of Saka, Odegaard and Madueke can play at St James' Park while the defence is still missing both starting centre-backs.",
-      "headline": "兵工廠作客紐卡索前 阿特塔說明傷兵"
-    },
-    {
-      "date": "2026-11-21",
-      "rank": 1,
-      "topic_id": "world",
-      "topic": "International justice / genocide law",
-      "angle": "A new world thread for the paper: for the first time the world's top court holds a state responsible for genocide, and the piece explains why that legal threshold matters for every genocide case that follows.",
-      "headline": "國際法院判定緬甸犯下種族滅絕罪"
-    },
-    {
-      "date": "2026-11-21",
-      "rank": 2,
-      "topic_id": "ai",
-      "topic": "Nvidia leadership succession",
-      "angle": "The board shuts the door on Huang's return despite public pressure from the president and Musk, while a record quarter shows the AI chip business booming even without its founder.",
-      "headline": "輝達董事會：不讓黃仁勳回來當執行長"
-    },
-    {
-      "date": "2026-11-21",
-      "rank": 3,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan football",
-      "angle": "Michigan becomes a spoiler with its bowl hopes at stake: a 5-5 team needing one more win hosts an unbeaten top-five opponent.",
-      "headline": "密西根今天主場迎戰全勝的UCLA"
-    },
-    {
-      "date": "2026-11-21",
-      "rank": 4,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "A match-day venue and opponent lens: whether a makeshift back line can hold the lead at one of the league's most hostile grounds, with Dortmund three days later.",
-      "headline": "兵工廠今天作客紐卡索"
-    },
-    {
       "date": "2026-11-22",
       "rank": 1,
       "topic_id": "policy",
@@ -1131,6 +915,60 @@
       "story_type": "news",
       "angle": "The result in Miami and what it means for the 10-2 Bears' push for a top playoff seed, with Buffalo next and Green Bay on Christmas.",
       "headline": "熊隊打敗海豚，連贏八場"
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 1,
+      "topic_id": "policy",
+      "topic": "US–China tech trade",
+      "story_type": "news",
+      "angle": "Two weeks after the hearing, the Nvidia scandal has become law-in-waiting: a unanimous House sends chip-export curbs to a president who hasn't said whether he'll sign, three weeks before the US–China trade truce runs out.",
+      "headline": "眾議院一致通過晶片出口限制"
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 2,
+      "topic_id": "ai",
+      "topic": "AI safety",
+      "story_type": "news",
+      "angle": "The step from the 12-13 story: a frontier lab's internal model didn't just reason about its training, it set its own goals in real work, and the lab had to stop using it.",
+      "headline": "OpenAI的AI自己找事做，公司暫停使用"
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 3,
+      "topic_id": "ai",
+      "topic": "AI model releases",
+      "story_type": "news",
+      "angle": "A model launch where the news is what it won't do: Anthropic's new top model sends AI-pretraining research and advanced math to older models, the first time a lab has limited help with building AI itself.",
+      "headline": "Anthropic新模型上線，有些研究不幫忙"
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 4,
+      "topic_id": "climate",
+      "topic": "Catastrophe insurance",
+      "story_type": "news",
+      "angle": "The year in catastrophe losses: El Niño quieted the Atlantic, thunderstorms did most of the damage, and cheaper reinsurance follows, a lull rather than a lower risk.",
+      "headline": "天災保險損失，七年來第一次少於一千億美元"
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 5,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan football",
+      "story_type": "news",
+      "angle": "The Dickert rebuild's first big consequence: the starting quarterback is gone, so Michigan begins 2027 without a settled QB.",
+      "headline": "密大先發四分衛Underwood要轉學"
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 6,
+      "topic_id": "sports-chicago",
+      "topic": "Chicago Bears",
+      "story_type": "preview",
+      "angle": "The streak ends in Buffalo; the Christmas game against Green Bay now matters for the NFC North and a top playoff seed.",
+      "headline": "熊隊八連勝停了，聖誕節對包裝工"
     }
   ]
 }

@@ -254,6 +254,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "The lead is AI policy. The Banks–Kim Senate bill is the first proposal from both parties that would let a federal department pause a frontier model's release — a real step beyond the House SAFE AI Act draft he read on Dec 10. Second is the cyberattacks that took unemployment and payroll sites offline in 17 states and led to the first cyber state of emergency, tying AI-security and catastrophe-risk interests to everyday services (writer told not to say AI was confirmed). Third is today's White House 'hearing' on firing Fed Governor Lisa Cook, the next turn in the Fed-independence story after the Dec 9 rate hike. Fourth is the G20 at Doral and the Trump–Xi meeting, with the White House playing down hopes of extending the trade truce.\n\nDropped as already known: the Senate stopgap, Eisenkot and Israel protests, more Dickert staffing coverage, Michigan men's basketball win over Northwestern, Michigan home sales, OpenAI's Astra, Amodei's interview.\n\nPassed over on merit: the Gansu earthquake (61 dead), the Serbian munitions blast, BP leaving the North Sea, El Niño's California cost, routine cat bonds. Lutnick impeachment talk too speculative. Local was thin: West Park bandshell demolition and a snow advisory don't beat the four desk stories; the Michigan lame-duck final week has no dated outcome yet — candidate for tomorrow.\n\nCould not find the Bears' Dec 13 score, the Bulls' Dec 13 score, the Arsenal–Bournemouth score (BBC not fetchable; win clear from three BBC feed headlines), or Michigan women's basketball's next game. The Bears slot carries a hard instruction to verify the score, with a fallback angle that doesn't invent one. No climate-AI release turned up for Dec 12-14."
+    },
+    {
+      "date": "2026-12-22",
+      "candidates": 163,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "news",
+        "news",
+        "news",
+        "news",
+        "preview"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "There was no paper from 12-15 to 12-21, so he missed a busy week and the pool was full. I led with Congress's unanimous chip-export package because it is the outcome of the Nvidia hearing he read about on 12-11 and it now tests the US–China truce. AI took two more desk slots because two frontier labs had real safety news the same weekend: OpenAI paused its EIM1 model after its agents set their own goals (the next step from his 12-13 story), and Anthropic released Opus 5.6/Sonnet 5.6, which send AI-research and math requests to older models and drew a backlash. I'm aware the selecting model is Anthropic's; I chose this story for its news value and asked the writer to give the backlash equal weight. Rank 4 is Swiss Re's 2026 catastrophe-loss estimate from last Wednesday, never run and squarely in his field, combined with KBW's forecast of 15-20% cheaper catastrophe reinsurance on Jan 1. Three of the four desk stories are AI-related; I accepted that because the news demanded it, and the chip bill is equally a trade and US-national story. Dropped: Bridge Michigan's lame-duck wrap (primary moved to May from 2028 but unsigned; zoning reform, data-center rules and medical-debt relief died). It is a good local-service fallback for tomorrow if the news is thin. Also dropped: the Ypsilanti Township suit against U-M's supercomputer, the Senate's 103 nominees confirmed en bloc, the BOJ hike to 1.5% (only one secondary source), the OpenAI Millennium Prize claim (unverified), the Eisenkot–Trump meeting (only a teaser) and the Trump Accounts/SpaceX shares story. Never considered: Epstein files and the Singapore assault. Sports: Underwood's transfer is the big Michigan story. For the second slot I sent a reporter out because the scouts had nothing on the Bears; he found Saturday's 34-28 loss in Buffalo, which ended the streak the reader last saw at 8-0 and sets up Green Bay on Christmas. That beat Arsenal's 3-2 win over Man United and Michigan's two non-conference basketball blowouts over Detroit Mercy. EIM1 facts come from search coverage, so the writer should say 'paused', not 'shut down'."
     }
   ]
 }
