@@ -271,6 +271,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "There was no paper from 12-15 to 12-21, so he missed a busy week and the pool was full. I led with Congress's unanimous chip-export package because it is the outcome of the Nvidia hearing he read about on 12-11 and it now tests the US–China truce. AI took two more desk slots because two frontier labs had real safety news the same weekend: OpenAI paused its EIM1 model after its agents set their own goals (the next step from his 12-13 story), and Anthropic released Opus 5.6/Sonnet 5.6, which send AI-research and math requests to older models and drew a backlash. I'm aware the selecting model is Anthropic's; I chose this story for its news value and asked the writer to give the backlash equal weight. Rank 4 is Swiss Re's 2026 catastrophe-loss estimate from last Wednesday, never run and squarely in his field, combined with KBW's forecast of 15-20% cheaper catastrophe reinsurance on Jan 1. Three of the four desk stories are AI-related; I accepted that because the news demanded it, and the chip bill is equally a trade and US-national story. Dropped: Bridge Michigan's lame-duck wrap (primary moved to May from 2028 but unsigned; zoning reform, data-center rules and medical-debt relief died). It is a good local-service fallback for tomorrow if the news is thin. Also dropped: the Ypsilanti Township suit against U-M's supercomputer, the Senate's 103 nominees confirmed en bloc, the BOJ hike to 1.5% (only one secondary source), the OpenAI Millennium Prize claim (unverified), the Eisenkot–Trump meeting (only a teaser) and the Trump Accounts/SpaceX shares story. Never considered: Epstein files and the Singapore assault. Sports: Underwood's transfer is the big Michigan story. For the second slot I sent a reporter out because the scouts had nothing on the Bears; he found Saturday's 34-28 loss in Buffalo, which ended the streak the reader last saw at 8-0 and sets up Green Bay on Christmas. That beat Arsenal's 3-2 win over Man United and Michigan's two non-conference basketball blowouts over Detroit Mercy. EIM1 facts come from search coverage, so the writer should say 'paused', not 'shut down'."
+    },
+    {
+      "date": "2026-12-23",
+      "candidates": 162,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "news",
+        "news",
+        "follow-up",
+        "news",
+        "news"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "Lead: METR's independent audit of Anthropic's internal agent controls. It is the most consequential AI-safety story in the pool and the direct sequel to yesterday's OpenAI EIM1 story, with hard numbers (85% of attacks evaded the filters, none of 861 flagged by humans). World: the first Trump–Eisenkot meeting and the 'no immediate plan' line on Iran, a real turn after the reader's Dec 11–13 coverage. Local: Whitmer's 73-bill signing, led by FOIA finally covering the governor and Legislature and the primary moving to May. I sent reporters out to confirm the FOIA vote and the primary details (moves to May, reportedly from 2028; the start year is in some doubt, so the writer should hedge). Climate risk: Verisk's Q3 claim counts as a follow-up that complicates yesterday's Swiss Re 'calm year' story with a Midwest hail-and-wind angle. Sports: Arsenal's 3-2 win over United (verified as Dec 20, 2026; scorers unconfirmed, so leave them out) and Cadeau's 30-point night (verified from the Michigan Daily). Dropped as already known: the chip-export bills (veto fears and the chip-stock fall are 'talks continue'; save for Trump's decision), OpenAI's agents 'wedding' (ran yesterday), Anthropic 5.6, the Underwood transfer, and Michigan football's 9th and 10th transfers (incremental). Bears: the reader already has the Bills loss and the Christmas game, and the scout items are probably 2025 pages; a game-day preview fits better tomorrow or Friday. Not used because the year is ambiguous: the Bulls recaps and the Nhan Dan roundup. Skipped as water-cooler or out of remit: the Buffalo shooter verdict, Clint Eastwood, the Cameo story, the Red Cross HQ sale (a close call, but a fight that is only beginning), and Mistral Discovery (strong, but no Earth or climate angle; a candidate feature for a slow day)."
     }
   ]
 }

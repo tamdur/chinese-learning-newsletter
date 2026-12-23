@@ -1,38 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-22",
-      "rank": 1,
-      "topic_id": "policy",
-      "topic": "US midterm elections",
-      "angle": "Divided government's first formal legal weapon: the administration moves from the 14 Nov verbal threats against oversight probes to a signed order that controls what contractors and civil servants may tell the incoming Democratic Congress.",
-      "headline": "川普下令：給國會資料前先問白宮"
-    },
-    {
-      "date": "2026-11-22",
-      "rank": 2,
-      "topic_id": "ai",
-      "topic": "US–China tech trade",
-      "angle": "How chips actually leak and how Washington is now trying to plug the hole: export controls move from China's borders to Southeast Asian data centres, with a $2bn diversion case as the example. This differs from the Nvidia-succession entries (18, 21 Nov), the 8 Nov truce-expiry entry and the 15 Nov Beijing-blocks-shipments entry.",
-      "headline": "美國堵住晶片漏洞，輝達停賣中國H200"
-    },
-    {
-      "date": "2026-11-22",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Bears",
-      "angle": "The game-day offence lens: can Williams clean up his four-interception game, and will Johnson lean on the run against one of the league's worst run defences? This differs from the 20 Nov defence-off-the-bye preview of the same game and the 8-9 Nov Buccaneers turnover-survival entries.",
-      "headline": "熊隊今天戰聖徒，威廉斯要少犯錯"
-    },
-    {
-      "date": "2026-11-22",
-      "rank": 6,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "Day-one answer to the 20 Nov team-news entry and the 21 Nov match-day preview: did a back line missing both starting centre-backs hold at St James' Park, and where does that leave the lead going into Dortmund?",
-      "headline": "少了兩名主力後衛，兵工廠2比2和紐卡索打平"
-    },
-    {
       "date": "2026-11-23",
       "rank": 5,
       "topic_id": "sports-chicago",
@@ -969,6 +937,60 @@
       "story_type": "preview",
       "angle": "The streak ends in Buffalo; the Christmas game against Green Bay now matters for the NFC North and a top playoff seed.",
       "headline": "熊隊八連勝停了，聖誕節對包裝工"
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 1,
+      "topic_id": "ai",
+      "topic": "AI safety",
+      "story_type": "news",
+      "angle": "From one lab's incident to an outside audit: an independent group finds that a frontier lab's controls on its own internal AI agents were easy to evade.",
+      "headline": "外部檢查：AI 可能躲過 Anthropic 的監看"
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 2,
+      "topic_id": "world",
+      "topic": "US–Iran war",
+      "story_type": "news",
+      "angle": "The first Trump–Eisenkot meeting: Washington signals no new offensive against Iran while the war stays in an uneasy limbo.",
+      "headline": "川普見以色列新總理：暫時不打伊朗"
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 3,
+      "topic_id": "local",
+      "topic": "Michigan state government",
+      "story_type": "news",
+      "angle": "Outgoing Governor Whitmer signs the lame-duck package: the governor's office and Legislature come under FOIA, and the August primary moves to May.",
+      "headline": "密西根州長和議會，以後也要公開資料"
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 4,
+      "topic_id": "climate",
+      "topic": "Catastrophe insurance",
+      "story_type": "follow-up",
+      "angle": "The flip side of the 'calm year': claim counts jump on Midwest hail and wind even as hurricane claims collapse.",
+      "headline": "沒有颶風，房屋理賠還是變多"
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 5,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "news",
+      "angle": "Second straight league win: Arsenal survive a disputed Maguire penalty to beat United 3-2 and hold a six-point lead over City going into the holiday fixtures.",
+      "headline": "兵工廠 3 比 2 打敗曼聯"
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 6,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan men's basketball",
+      "story_type": "news",
+      "angle": "Cadeau sets a second straight career high (30 points, 10 assists) as Michigan routs Detroit Mercy without its injured frontcourt.",
+      "headline": "卡杜拿下 30 分，又破自己的紀錄"
     }
   ]
 }
