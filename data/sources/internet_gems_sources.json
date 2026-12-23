@@ -830,6 +830,16 @@
       "url": "https://www.aachm.org/tours",
       "type": "aggregator",
       "notes": "Tours page of the African American Cultural & Historical Museum of Washtenaw County: bus tours, walking tours and custom tour requests; good for under-publicized local history events."
+    },
+    {
+      "url": "https://smtd.umich.edu/26-27-season/",
+      "type": "aggregator",
+      "notes": "U-M School of Music, Theatre & Dance 2026-27 season calendar: dated event pages (e.g. /event/23-january-2027/) with venues and ticket prices for student performances."
+    },
+    {
+      "url": "https://www.michigan.org/events",
+      "type": "aggregator",
+      "notes": "Pure Michigan statewide events listing: dated pages for niche community events with hours and admission; useful when university and library calendars are thin around the holidays."
     }
   ]
 }
