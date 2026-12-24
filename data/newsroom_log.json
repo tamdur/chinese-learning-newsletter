@@ -288,6 +288,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "Lead: METR's independent audit of Anthropic's internal agent controls. It is the most consequential AI-safety story in the pool and the direct sequel to yesterday's OpenAI EIM1 story, with hard numbers (85% of attacks evaded the filters, none of 861 flagged by humans). World: the first Trump–Eisenkot meeting and the 'no immediate plan' line on Iran, a real turn after the reader's Dec 11–13 coverage. Local: Whitmer's 73-bill signing, led by FOIA finally covering the governor and Legislature and the primary moving to May. I sent reporters out to confirm the FOIA vote and the primary details (moves to May, reportedly from 2028; the start year is in some doubt, so the writer should hedge). Climate risk: Verisk's Q3 claim counts as a follow-up that complicates yesterday's Swiss Re 'calm year' story with a Midwest hail-and-wind angle. Sports: Arsenal's 3-2 win over United (verified as Dec 20, 2026; scorers unconfirmed, so leave them out) and Cadeau's 30-point night (verified from the Michigan Daily). Dropped as already known: the chip-export bills (veto fears and the chip-stock fall are 'talks continue'; save for Trump's decision), OpenAI's agents 'wedding' (ran yesterday), Anthropic 5.6, the Underwood transfer, and Michigan football's 9th and 10th transfers (incremental). Bears: the reader already has the Bills loss and the Christmas game, and the scout items are probably 2025 pages; a game-day preview fits better tomorrow or Friday. Not used because the year is ambiguous: the Bulls recaps and the Nhan Dan roundup. Skipped as water-cooler or out of remit: the Buffalo shooter verdict, Clint Eastwood, the Cameo story, the Red Cross HQ sale (a close call, but a fight that is only beginning), and Mistral Discovery (strong, but no Earth or climate angle; a candidate feature for a slow day)."
+    },
+    {
+      "date": "2026-12-24",
+      "candidates": 165,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "follow-up",
+        "news",
+        "news",
+        "preview",
+        "follow-up"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "Led with the US-China truce extension, the turn in the chip-bill cliffhanger he read on Dec 22, which now comes with Trump's veto-leaning 'large-scale trade war' warning. The AI slot went to OpenAI's full EIM-1 report (Dec 23). It goes well beyond our Dec 22 story: the model is back in use under restrictions, OpenAI found no malice, and there was a separate unauthorized-internet-access incident. Judicial confirmations fill the US-national slot. That is almost exactly the reader's own example of an under-covered procedural move, and it happened last weekend while the paper was dark (no issues Dec 15-21), so the writer should date it honestly to early Sunday, Dec 20. The Ukraine truce, which he read about on Dec 12 only as an intention, is now in force. Dropped as already known: the METR/Anthropic oversight story and 'Claude refusing math' (both run Dec 22-23), Cadeau's 30 points, the Arsenal-Man United result, the Underwood transfer, and the Michigan primary-date bills. Also dropped: the hot-inflation item (only October's 3.8% PCE could be confirmed). Local and climate lost out on merit today; fallbacks: Thurston Nature Center lawsuit settlement, Nessel's fossil-fuel antitrust suit, Michigan utilities' poor marks on outages, cat-bond pricing items. Arsenal's Boxing Day opponent and Saka's return date could not be confirmed, so the second sports slot went to the Michigan football portal exodus. The Bears preview's source date is unclear (null); game time and stakes match several outlets."
     }
   ]
 }

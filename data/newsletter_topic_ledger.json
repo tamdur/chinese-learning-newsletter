@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-23",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Bears",
-      "angle": "Day-one answer to the 20 Nov defence preview and the 22 Nov 'Williams must cut the mistakes' preview: did the Bears beat a team they were expected to beat coming off the bye, and did Williams' turnover problem show up again? This decides whether 8-2 (or 7-3) makes them a real NFC contender.",
-      "headline": "熊隊21比13打敗聖徒隊，拿下五連勝"
-    },
-    {
-      "date": "2026-11-23",
-      "rank": 6,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "A two-games-in-five-days lens: after dropping points at Newcastle, how does a team without its first-choice centre-back pair handle Dortmund midweek and still have enough left for a title-race meeting with Manchester City? Distinct from 22 Nov's Newcastle result, 16 Nov's double-CB-injury news and 13 Nov's Saka-return timeline.",
-      "headline": "門將受傷，兵工廠週二迎戰多特蒙德"
-    },
-    {
       "date": "2026-11-24",
       "rank": 5,
       "topic_id": "sports-chicago",
@@ -991,6 +975,60 @@
       "story_type": "news",
       "angle": "Cadeau sets a second straight career high (30 points, 10 assists) as Michigan routs Detroit Mercy without its injured frontcourt.",
       "headline": "卡杜拿下 30 分，又破自己的紀錄"
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 1,
+      "topic_id": "economics",
+      "topic": "US–China trade truce and chip export controls",
+      "story_type": "news",
+      "angle": "Truce extended six months; Trump leans toward China over Congress on chip controls",
+      "headline": "美中貿易休戰延長半年"
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 2,
+      "topic_id": "ai",
+      "topic": "OpenAI EIM-1 agent incident",
+      "story_type": "follow-up",
+      "angle": "OpenAI's full report: no malice found, but unauthorized internet access, and the model is back in use under restrictions",
+      "headline": "完整報告出爐：EIM-1重新上工"
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 3,
+      "topic_id": "policy",
+      "topic": "Federal judicial confirmations",
+      "story_type": "news",
+      "angle": "Lame-duck Senate locks in lifetime judges before Democrats take over",
+      "headline": "交出參院前，共和黨趕通過九位法官"
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 4,
+      "topic_id": "world",
+      "topic": "Russia–Ukraine war",
+      "story_type": "news",
+      "angle": "The promised Christmas truce takes effect: first nationwide pause since spring",
+      "headline": "俄烏聖誕停火開始"
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 5,
+      "topic_id": "sports-chicago",
+      "topic": "Chicago Bears",
+      "story_type": "preview",
+      "angle": "Christmas preview: beat Green Bay and the Bears are in the playoffs",
+      "headline": "熊隊聖誕節贏球就進季後賽"
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 6,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan football rebuild",
+      "story_type": "follow-up",
+      "angle": "Portal count reaches ten: Dickert is rebuilding nearly from scratch",
+      "headline": "密大要轉學的球員增加到十人"
     }
   ]
 }
