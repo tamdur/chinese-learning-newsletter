@@ -840,6 +840,16 @@
       "url": "https://www.michigan.org/events",
       "type": "aggregator",
       "notes": "Pure Michigan statewide events listing: dated pages for niche community events with hours and admission; useful when university and library calendars are thin around the holidays."
+    },
+    {
+      "url": "https://lesliesnc.org/events/",
+      "type": "aggregator",
+      "notes": "Leslie Science & Nature Center's events calendar: free adult Speaker Series talks, nature walks, raptor programs and family nights, each with date, time, age range and registration link."
+    },
+    {
+      "url": "https://www.follies.org.uk/",
+      "type": "single-source gem",
+      "notes": "Volunteer-run (1988-) UK charity's site cataloguing and campaigning for architectural follies — towers, grottoes, sham ruins — with a gazetteer and 30-year newsletter archive."
     }
   ]
 }
