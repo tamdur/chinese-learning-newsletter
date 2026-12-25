@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-24",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Bulls",
-      "angle": "The rebuild seen through narrow losses and a thinning roster rather than the 11 Nov 'worst record: tank or failure?' framing: the Bulls are now competitive (one missed shot from beating Washington, overtime against a contender) but still losing, and Powell's injury and the Robinson release cut their depth further.",
-      "headline": "公牛延長賽輸金塊，戰績4勝11敗"
-    },
-    {
-      "date": "2026-11-24",
-      "rank": 6,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "The Champions League table lens: tonight is a direct meeting between two sides one point apart in the league phase, with a top-eight place (and skipping the play-off round) at stake. It differs from 23 Nov's 'two games in five days / squad fatigue' preview, 22 Nov's Newcastle result and 16 Nov's double centre-back injury news.",
-      "headline": "兵工廠今晚主場迎戰多特蒙德"
-    },
-    {
       "date": "2026-11-25",
       "rank": 1,
       "topic_id": "world",
@@ -1029,6 +1013,60 @@
       "story_type": "follow-up",
       "angle": "Portal count reaches ten: Dickert is rebuilding nearly from scratch",
       "headline": "密大要轉學的球員增加到十人"
+    },
+    {
+      "date": "2026-12-25",
+      "rank": 1,
+      "topic_id": "policy",
+      "topic": "US chip export controls",
+      "story_type": "news",
+      "angle": "Trump drops veto threat and says he will sign the chip export-control bills; Beijing threatens rare-earth retaliation",
+      "headline": "川普改口，會簽晶片法案"
+    },
+    {
+      "date": "2026-12-25",
+      "rank": 2,
+      "topic_id": "ai",
+      "topic": "Nvidia",
+      "story_type": "news",
+      "angle": "Nvidia moves from chip seller to model maker: Huang says it will be a 'frontier AI model company' with open models",
+      "headline": "輝達要自己做 AI 模型"
+    },
+    {
+      "date": "2026-12-25",
+      "rank": 3,
+      "topic_id": "economics",
+      "topic": "Oil prices and the Iran war",
+      "story_type": "follow-up",
+      "angle": "Year-end oil ledger: 2026's war premium cost importers $680bn; forecasters now expect a glut in 2027",
+      "headline": "今年油太貴，明年油太多？"
+    },
+    {
+      "date": "2026-12-25",
+      "rank": 4,
+      "topic_id": "local",
+      "topic": "Michigan minimum wage",
+      "story_type": "local-service",
+      "angle": "Michigan hits a $15 minimum wage on Jan 1, the same day Benson takes office, and advocates say it's already not enough",
+      "headline": "密西根最低工資漲到 15 美元"
+    },
+    {
+      "date": "2026-12-25",
+      "rank": 5,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan football",
+      "story_type": "explainer",
+      "angle": "New national college-sports law (transfer, eligibility, pay-cap rules) lands just as Michigan football rebuilds through the portal",
+      "headline": "大學運動有新法，密西根要照著走"
+    },
+    {
+      "date": "2026-12-25",
+      "rank": 6,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "preview",
+      "angle": "Arsenal top at Christmas head to Palace Sunday and Fulham Dec 30; Saka close to return but won't be rushed",
+      "headline": "薩卡快回來，阿森納不急"
     }
   ]
 }
