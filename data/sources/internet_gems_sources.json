@@ -850,6 +850,11 @@
       "url": "https://www.follies.org.uk/",
       "type": "single-source gem",
       "notes": "Volunteer-run (1988-) UK charity's site cataloguing and campaigning for architectural follies — towers, grottoes, sham ruins — with a gazetteer and 30-year newsletter archive."
+    },
+    {
+      "url": "https://taubmancollege.umich.edu/events/",
+      "type": "aggregator",
+      "notes": "Taubman College (U-M architecture and urban planning) events page: public exhibitions, gallery talks and lectures at the Liberty Annex and elsewhere, many free and little publicized."
     }
   ]
 }
