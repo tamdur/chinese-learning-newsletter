@@ -322,6 +322,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "Led with Trump's turn on the chip bills. Yesterday's paper said he might veto them, so 'he will sign' is a real change, and China's rare-earth threat raises the stakes. Nvidia saying it will make frontier models is the AI story of the week the paper hadn't run (1,200+ points on HN). It's a few days old and dated honestly. The economics slot is a year-end oil story: the FT's $680bn cost to importers plus forecasts of a 2027 glut. It follows up the Dec 12-13 oil pieces without repeating them. For local, Michigan's $15 minimum wage starting Jan 1 beat the Augusta Township data-center moratorium, which isn't decided until special meetings in January. That one is worth running once the board votes. Sports: the college-sports-law story is now framed around Michigan football. Its new rules on transfers, eligibility and pay arrive just as Dickert rebuilds through the portal, and the hockey angle has been cut because hockey is outside the remit. Arsenal gets a preview of the Palace and Fulham games with Saka's status. Bears-Packers kicks off at 1 p.m. today, after the paper comes out, and the reader already had the preview yesterday, so the result runs tomorrow. Dropped as already known: the US-China truce extension, the EIM-1 restart, the Christmas ceasefire and accusations it was broken, the METR/Anthropic report, Claude 5.6 refusing math, Swiss Re cat losses, the Whitmer FOIA bills, Brandt/Tonielli entering the portal, and the Cadeau 30-point game. Skipped as water-cooler or out of remit: the U-M prosthetist shooting, the hockey hazing lawsuit, the Epstein interview, the GOP 2028 poll, and the Mar-a-Lago spat. Reporters used 8 searches plus a few page fetches. They confirmed the Nvidia reinstatement timeline (Nov 23), found the college-sports law's final passage and its provisions, and confirmed Arsenal's fixtures and Saka's status. Michigan's coordinator hires are still only reported, and there was nothing timely for Michigan women's basketball or the Bulls. The scout's Premier League 'Christmas No 1' article was thrown out: its details match the 2025-26 season, not this one."
+    },
+    {
+      "date": "2026-12-26",
+      "candidates": 152,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "news",
+        "follow-up",
+        "news",
+        "news",
+        "preview"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "The lead is OpenAI's claimed proof of part of the Birch and Swinnerton-Dyer conjecture. The paper never ran it because there was no issue between Dec 15 and 21, it is far bigger than the abc claim the reader saw on Dec 13, and it is honestly framed as machine-checked but not yet accepted by mathematicians. Trump's threat of force against Cuba covers US national: it is a new thread with a war-powers clash before the Democratic Congress arrives. The Russian strikes on Kyiv answer the Dec 24 truce story with a real consequence: water cut, one person dead. Local is Michigan's TikTok lawsuit, a concrete state legal action. I dropped stories the reader already knows: China's warning on the chip law and Trump's NPR 'will sign' piece (both printed Dec 25), the oil glut and $680bn fuel bill (Dec 25), the trade truce (Dec 24), EIM-1 resuming and the METR report (Dec 23-24), the Opus 5.6 math refusals (Dec 22), the minimum wage (Dec 25), Whitmer and FOIA (Dec 23), and Swiss Re (Dec 22). I skipped crime stories (the Michigan Medicine killing, the influencer death), the hockey hazing lawsuit and the Epstein item as water-cooler. I didn't use the PBS and News4JAX archive items (Zelenskyy in Florida, the Japan budget, Thailand-Cambodia, Najib, the Venezuela tanker) because they look like December 2025 headlines. I didn't find a strong market story; gold's year-end sell-off was the best on offer and lost to the four above. I sent reporters out with 8 searches and fetches. They confirmed and filled in the Birch and Swinnerton-Dyer claim (posted Dec 19, 896 pages, Lean checks by Sutherland, Clay still lists it open). They found the Bears-Packers result (21-19, playoff berth clinched), which the sports scout had missed. They got the TikTok suit details from the AG's release, since MLive blocked the fetch. Searches for the Michigan basketball schedule turned up nothing current. Michigan football staffing reports (Ezell and Hazelton hires) were undated and mostly known to the reader. So the second sports slot is an Arsenal preview with a new defensive angle that isn't in the Dec 25 piece."
     }
   ]
 }

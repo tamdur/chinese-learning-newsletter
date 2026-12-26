@@ -1,38 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-25",
-      "rank": 1,
-      "topic_id": "world",
-      "topic": "UN climate negotiations (COP31)",
-      "angle": "The closing verdict on the summit the paper opened on 10 and 11 Nov: its organisers said it was about paying for old promises, and it ended with a process on finance but no deal on adaptation money or a just transition. The piece asks what was actually delivered against that test.",
-      "headline": "氣候大會落幕 窮國要的錢還在等"
-    },
-    {
-      "date": "2026-11-25",
-      "rank": 2,
-      "topic_id": "chicago",
-      "topic": "Chicago city government / City Hall ethics",
-      "angle": "The council's distrust of the mayor (the 20 Nov self-audit vote) gets a concrete example: a no-bid airport transit contract went to campaign donors. This is a contracting-ethics angle, different from the 15 and 20 Nov budget-gap and audit entries.",
-      "headline": "機場列車合約沒招標 得標公司主管捐錢給市長"
-    },
-    {
-      "date": "2026-11-25",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Bears",
-      "angle": "A division-rivalry lens: the first real NFC North test of the winning streak, a Thanksgiving road game at Detroit on a short week, framed around the division race and playoff seeding. This differs from the defence (20 Nov), Williams-mistakes (22 Nov) and Saints-result (23 Nov) entries.",
-      "headline": "Chicago Bears head into pivotal NFC North showdown at Detroit Lions on Thanksgiving (Nov 26)"
-    },
-    {
-      "date": "2026-11-25",
-      "rank": 6,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "Day-one answer to the 23 and 24 Nov Dortmund previews: did a team without its first-choice centre-backs secure a Champions League top-eight position, and what does it carry into the Manchester City title-race meeting?",
-      "headline": "Arsenal vs Borussia Dortmund, Champions League league phase (played 24 Nov) — result to be verified"
-    },
-    {
       "date": "2026-11-26",
       "rank": 1,
       "topic_id": "chicago",
@@ -1067,6 +1035,60 @@
       "story_type": "preview",
       "angle": "Arsenal top at Christmas head to Palace Sunday and Fulham Dec 30; Saka close to return but won't be rushed",
       "headline": "薩卡快回來，阿森納不急"
+    },
+    {
+      "date": "2026-12-26",
+      "rank": 1,
+      "topic_id": "ai",
+      "topic": "AI and mathematics",
+      "story_type": "news",
+      "angle": "From hard open problems to a Millennium Prize problem: OpenAI's claimed, machine-checked proof of the rank part of Birch and Swinnerton-Dyer, which experts have not yet accepted.",
+      "headline": "OpenAI說AI幫忙解開百萬美元數學難題"
+    },
+    {
+      "date": "2026-12-26",
+      "rank": 2,
+      "topic_id": "policy",
+      "topic": "US–Cuba",
+      "story_type": "news",
+      "angle": "A new thread: the White House openly weighs force against Cuba before the Democratic Congress arrives, setting up a fight over war powers.",
+      "headline": "川普說可能很快對古巴出兵"
+    },
+    {
+      "date": "2026-12-26",
+      "rank": 3,
+      "topic_id": "world",
+      "topic": "Russia–Ukraine war",
+      "story_type": "follow-up",
+      "angle": "The answer to the Dec 24 question: the Christmas truce held only for its two days, and strikes resumed straight away, cutting Kyiv's water supply.",
+      "headline": "停火一結束　俄羅斯就打基輔"
+    },
+    {
+      "date": "2026-12-26",
+      "rank": 4,
+      "topic_id": "local",
+      "topic": "Michigan state government",
+      "story_type": "news",
+      "angle": "Michigan's attorney general takes TikTok to state court under consumer-protection law over an addictive feed, its virtual-currency gifting and inflated safety claims.",
+      "headline": "密西根州告TikTok　說它傷害孩子"
+    },
+    {
+      "date": "2026-12-26",
+      "rank": 5,
+      "topic_id": "sports-chicago",
+      "topic": "Chicago Bears",
+      "story_type": "news",
+      "angle": "The result of the Christmas game previewed on Dec 24: a narrow win that clinches back-to-back playoff berths, carried by the running game and a recovered onside kick rather than Williams.",
+      "headline": "熊隊聖誕節險勝包裝工　打進季後賽"
+    },
+    {
+      "date": "2026-12-26",
+      "rank": 6,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "preview",
+      "angle": "The defensive angle, not the Saka angle already printed on Dec 25: eight games without a clean sheet and 14 goals conceded, as the leaders go to Palace.",
+      "headline": "兵工廠明天踢水晶宮　防守是大問題"
     }
   ]
 }
