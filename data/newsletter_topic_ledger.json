@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-26",
-      "rank": 1,
-      "topic_id": "chicago",
-      "topic": "Chicago public safety / community violence intervention",
-      "angle": "A new Chicago thread for the paper: the street-level violence-intervention workers the city relies on as an alternative to policing are now being shot themselves, four in recent weeks, which tests whether the peacekeeper model can hold up.",
-      "headline": "芝加哥又一名和平員中槍，幾週來第四人"
-    },
-    {
-      "date": "2026-11-26",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Bears",
-      "angle": "A Thanksgiving-tradition and history lens on game day: the Lions' seven-game holiday losing streak against the Bears' 4-of-5 Thanksgiving record (and the 23-20 loss in 2024), explaining why this rivalry is a fixture of the American holiday. This differs from 25 Nov's division-race/playoff-seeding preview of the same game, 22 Nov's Williams-mistakes preview, 20 Nov's defence preview and 23 Nov's Saints result.",
-      "headline": "NFC-leading Lions host Bears on Thanksgiving, trying to stop 7-game losing streak on the holiday"
-    },
-    {
       "date": "2026-11-27",
       "rank": 1,
       "topic_id": "world",
@@ -1089,6 +1073,60 @@
       "story_type": "preview",
       "angle": "The defensive angle, not the Saka angle already printed on Dec 25: eight games without a clean sheet and 14 goals conceded, as the leaders go to Palace.",
       "headline": "兵工廠明天踢水晶宮　防守是大問題"
+    },
+    {
+      "date": "2026-12-27",
+      "rank": 1,
+      "topic_id": "world",
+      "topic": "Israel–Hezbollah / Lebanon",
+      "story_type": "news",
+      "angle": "New government, first big blow: the most significant Israeli strike on Hezbollah since Eisenkot took office, landing just as Hezbollah is in its worst standoff with Lebanon's own government in years.",
+      "headline": "以色列空襲　打死真主黨軍事首領"
+    },
+    {
+      "date": "2026-12-27",
+      "rank": 2,
+      "topic_id": "economics",
+      "topic": "Markets / AI trade",
+      "story_type": "news",
+      "angle": "The year the AI trade cracked: value stocks are up about 19-24% and growth stocks are down about 7-10%, the biggest gap since the dot-com bust of 2000.",
+      "headline": "今年美股　「價值股」大贏「成長股」"
+    },
+    {
+      "date": "2026-12-27",
+      "rank": 3,
+      "topic_id": "ai",
+      "topic": "Open-weight AI models",
+      "story_type": "feature",
+      "angle": "How far behind is the AI on your own laptop? About 11 months on average, but the lag has widened from 6 months in early 2024 to 16 months now.",
+      "headline": "筆電上的AI　落後最強AI約11個月"
+    },
+    {
+      "date": "2026-12-27",
+      "rank": 4,
+      "topic_id": "local",
+      "topic": "Ann Arbor city government",
+      "story_type": "local-service",
+      "angle": "What a resident should know from the last council meeting of 2026: no ice at Veterans Memorial this winter, an early split between Mayor Rabhi and the council over outsourcing, and a date for the bus hub to reopen.",
+      "headline": "安娜堡冰場今冬不開　公車站1月重開"
+    },
+    {
+      "date": "2026-12-27",
+      "rank": 5,
+      "topic_id": "sports-chicago",
+      "topic": "Chicago Bears",
+      "story_type": "preview",
+      "angle": "From 'in the playoffs' to 'who wins the division': the NFC North comes down to a home showdown with Detroit next Sunday, and the Lions play the Giants Monday night first.",
+      "headline": "熊隊下週日對獅子隊　爭分區冠軍"
+    },
+    {
+      "date": "2026-12-27",
+      "rank": 6,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan men's basketball",
+      "story_type": "preview",
+      "angle": "Last tune-up of 2026: an 8-5 defending champion that has leaned on Cadeau needs its injured big men back before the Big Ten grind.",
+      "headline": "密大男籃　週三回主場再出發"
     }
   ]
 }

@@ -339,6 +339,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "The lead is OpenAI's claimed proof of part of the Birch and Swinnerton-Dyer conjecture. The paper never ran it because there was no issue between Dec 15 and 21, it is far bigger than the abc claim the reader saw on Dec 13, and it is honestly framed as machine-checked but not yet accepted by mathematicians. Trump's threat of force against Cuba covers US national: it is a new thread with a war-powers clash before the Democratic Congress arrives. The Russian strikes on Kyiv answer the Dec 24 truce story with a real consequence: water cut, one person dead. Local is Michigan's TikTok lawsuit, a concrete state legal action. I dropped stories the reader already knows: China's warning on the chip law and Trump's NPR 'will sign' piece (both printed Dec 25), the oil glut and $680bn fuel bill (Dec 25), the trade truce (Dec 24), EIM-1 resuming and the METR report (Dec 23-24), the Opus 5.6 math refusals (Dec 22), the minimum wage (Dec 25), Whitmer and FOIA (Dec 23), and Swiss Re (Dec 22). I skipped crime stories (the Michigan Medicine killing, the influencer death), the hockey hazing lawsuit and the Epstein item as water-cooler. I didn't use the PBS and News4JAX archive items (Zelenskyy in Florida, the Japan budget, Thailand-Cambodia, Najib, the Venezuela tanker) because they look like December 2025 headlines. I didn't find a strong market story; gold's year-end sell-off was the best on offer and lost to the four above. I sent reporters out with 8 searches and fetches. They confirmed and filled in the Birch and Swinnerton-Dyer claim (posted Dec 19, 896 pages, Lean checks by Sutherland, Clay still lists it open). They found the Bears-Packers result (21-19, playoff berth clinched), which the sports scout had missed. They got the TikTok suit details from the AG's release, since MLive blocked the fetch. Searches for the Michigan basketball schedule turned up nothing current. Michigan football staffing reports (Ezell and Hazelton hires) were undated and mostly known to the reader. So the second sports slot is an Arsenal preview with a new defensive angle that isn't in the Dec 25 piece."
+    },
+    {
+      "date": "2026-12-27",
+      "candidates": 135,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "news",
+        "feature",
+        "local-service",
+        "preview",
+        "preview"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "The paper leads with Israel's killing of Hezbollah's top military commander, the first big move by Eisenkot's new government, set against Hezbollah's standoff with Lebanon's government that shut Beirut's airport. Next comes the FT's markets story: value stocks beating growth by the most since 2000 as the AI trade unwound. AI is Epoch's measurement that laptop-sized open models trail the frontier by about 11 months, with the gap widening. Local is the last Ann Arbor council meeting of the year: the rink is closed, outsourced engineering passed 9-2 over Mayor Rabhi's no, and Blake Transit Center reopens Jan 24. Dropped as already known: the Cuba threats, the chip-law signing and China's reaction, the oil glut, the OpenAI math proof, EIM-1 testing again, the Opus 5.6 release, the minimum wage, the Whitmer FOIA bills, and the Bears-Packers result. Arsenal play Crystal Palace today, but the match hasn't kicked off at press time and he has read two previews, so the result is for tomorrow. Runners-up: Serbia's presidential election (voting today; run tomorrow with a result), the FT on Permira buying into CDP, the FT on Hormuz oil spills, and the Michigan Court of Claims earmark ruling. US national has no slot; scout leads (Kennedy Center ruling, Epstein-bill veto) were unverified. The writer must confirm the Hezbollah commander's name before printing it. Michigan basketball is the weakest slot: the Dec 30 home date is fairly solid, the opponent (Toledo) only moderately sourced."
     }
   ]
 }
