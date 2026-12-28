@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-27",
-      "rank": 1,
-      "topic_id": "world",
-      "topic": "Spanish general election",
-      "angle": "A new world thread for the paper: on the last day of campaigning, Spain looks set to swap Sánchez's Socialist government for a PP-Vox right-wing majority, with 163,000 disputed overseas ballots still awaiting a Supreme Court ruling.",
-      "headline": "西班牙週日大選，右派可能拿下過半"
-    },
-    {
-      "date": "2026-11-27",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Bears",
-      "angle": "Result of the recent division-race and Thanksgiving-tradition previews: the Bears came back late to win at Detroit and took over first place in the NFC North, against the old club of their own coach.",
-      "headline": "Bears vs. Lions final score, takeaways: Chicago's defense dominates, comeback win on Thanksgiving"
-    },
-    {
       "date": "2026-11-28",
       "rank": 5,
       "topic_id": "sports-chicago",
@@ -1127,6 +1111,60 @@
       "story_type": "preview",
       "angle": "Last tune-up of 2026: an 8-5 defending champion that has leaned on Cadeau needs its injured big men back before the Big Ten grind.",
       "headline": "密大男籃　週三回主場再出發"
+    },
+    {
+      "date": "2026-12-28",
+      "rank": 1,
+      "topic_id": "world",
+      "topic": "US–Cuba confrontation",
+      "story_type": "news",
+      "angle": "From threat to action: the US carries out its first strike on Havana's military facilities.",
+      "headline": "美國空襲古巴首都"
+    },
+    {
+      "date": "2026-12-28",
+      "rank": 2,
+      "topic_id": "ai",
+      "topic": "US AI chip export controls",
+      "story_type": "follow-up",
+      "angle": "The chip limits become law without Trump's name on them, and the first criminal case over smuggled Nvidia chips begins.",
+      "headline": "川普不簽晶片法案，但也不擋"
+    },
+    {
+      "date": "2026-12-28",
+      "rank": 3,
+      "topic_id": "world",
+      "topic": "Serbia politics",
+      "story_type": "news",
+      "angle": "A student protest movement now holds both parliament and the presidency in Serbia after ending Vučić's 14 years in power.",
+      "headline": "塞爾維亞學生運動贏得總統選舉"
+    },
+    {
+      "date": "2026-12-28",
+      "rank": 4,
+      "topic_id": "world",
+      "topic": "Congo Ebola outbreak",
+      "story_type": "news",
+      "angle": "Congo's Ebola outbreak crosses 14,000 cases and 7,000 deaths, one of the largest Ebola outbreaks on record.",
+      "headline": "剛果伊波拉病例破一萬四千"
+    },
+    {
+      "date": "2026-12-28",
+      "rank": 5,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "news",
+      "angle": "Dropped points at Palace and nine games without a clean sheet: the defensive worry became a real cost.",
+      "headline": "兵工廠作客水晶宮，只拿到平手"
+    },
+    {
+      "date": "2026-12-28",
+      "rank": 6,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan women's basketball",
+      "story_type": "feature",
+      "angle": "While football rebuilds and the men stumble, the best team in Ann Arbor this winter is the women's basketball team.",
+      "headline": "安娜堡今年冬天最強的隊：密西根女籃"
     }
   ]
 }
