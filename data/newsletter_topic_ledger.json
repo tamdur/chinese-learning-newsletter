@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-28",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan football",
-      "angle": "The Game as the season-arc verdict on Whittingham's first year: a team that went from close losses to upsetting unbeaten UCLA now travels to a ranked but beatable Ohio State, so the question is whether the rebuild can win the one rivalry that defines a Michigan coach.",
-      "headline": "Michigan Wolverines vs. Ohio State Buckeyes — The Game, Nov. 28, 2026"
-    },
-    {
-      "date": "2026-11-28",
-      "rank": 6,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "angle": "Pre-City team news as a 'who is actually available for the title clash' lens: Raya's fitness after the keeper scare, Saliba's second comeback, and Saka's return target slipping later into December.",
-      "headline": "David Raya misses Arsenal training as Mikel Arteta issues update ahead of Man City game"
-    },
-    {
       "date": "2026-11-29",
       "rank": 5,
       "topic_id": "sports-chicago",
@@ -1165,6 +1149,60 @@
       "story_type": "feature",
       "angle": "While football rebuilds and the men stumble, the best team in Ann Arbor this winter is the women's basketball team.",
       "headline": "安娜堡今年冬天最強的隊：密西根女籃"
+    },
+    {
+      "date": "2026-12-29",
+      "rank": 1,
+      "topic_id": "world",
+      "topic": "US–Cuba conflict",
+      "story_type": "follow-up",
+      "angle": "Day after: Cuba cuts ties, Trump says US 'may go all the way', allies condemn, Democrats move to curb war powers",
+      "headline": "古巴跟美國斷交，川普說可能打到底"
+    },
+    {
+      "date": "2026-12-29",
+      "rank": 2,
+      "topic_id": "ai",
+      "topic": "Anthropic / Claude user trust",
+      "story_type": "news",
+      "angle": "Anthropic pulls a hidden device-fingerprinting test from Claude Desktop amid a 'DeClaude' backlash",
+      "headline": "Claude偷偷檢查電腦，Anthropic喊停"
+    },
+    {
+      "date": "2026-12-29",
+      "rank": 3,
+      "topic_id": "world",
+      "topic": "Russia–NATO",
+      "story_type": "news",
+      "angle": "A Russian missile enters NATO airspace over Finland; Putin makes a rare admission",
+      "headline": "俄國飛彈飛進芬蘭，普丁少見地承認"
+    },
+    {
+      "date": "2026-12-29",
+      "rank": 4,
+      "topic_id": "economics",
+      "topic": "Markets 2026 year-end",
+      "story_type": "news",
+      "angle": "China's CSI 300 heads for its worst year since the pandemic as tech stocks are crushed",
+      "headline": "中國股市今年大跌，科技股傷最重"
+    },
+    {
+      "date": "2026-12-29",
+      "rank": 5,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan men's basketball",
+      "story_type": "news",
+      "angle": "Injuries pile up: freshman Hartman out for the season before Big Ten play",
+      "headline": "哈特曼肩膀開刀，整季不能打"
+    },
+    {
+      "date": "2026-12-29",
+      "rank": 6,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "preview",
+      "angle": "Before Fulham and the January window: what Arsenal's squad needs to keep the lead",
+      "headline": "轉會窗要開了，兵工廠缺什麼？"
     }
   ]
 }

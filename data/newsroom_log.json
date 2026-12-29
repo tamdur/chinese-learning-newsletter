@@ -373,6 +373,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "The US strike on Havana leads. It is the turn the reader was set up for by Friday's 'Trump weighs sending troops' story. The chip bill comes next as a real follow-up: Trump changed course again, and the bill is expected to become law without his signature. I paired it with Singapore's first criminal charge in the Nvidia smuggling case, which is the AI-security angle. Serbia is the European election surprise the standards ask for, and the paper had never covered the movement. Ebola at 14,000 cases and 7,066 deaths is the important story that is easy to miss.\n\nDropped as already known: Hezbollah commander's killing and funeral (ran 12-27), value vs growth stocks (12-27), Marsh's 15% cut in reinsurance rates (12-22 already said 15-20% cheaper), Swiss Re losses (12-22), Opus 5.6 (12-22), Bears' Christmas win (12-26), Ann Arbor council and ice rink (12-27), Whitmer's FOIA bills (12-23).\n\nAlso dropped: FT's record cost of AI debt insurance (good, but the paywall left too few facts and the beat ran yesterday), the HN tweets about Anthropic (unverified tweets that read as outrage), El-Sayed as first Muslim senator (November news), the Saline data-center training site (a soft feature), and the Japan execution and Whitmer kidnapping-plot stories (crime).\n\nReporters sent out (8 searches): no Michigan bowl game this year (the team declined a bid at 6-6). The Bulls are 13-17 with nothing notable, and the Bears have no new facts until the Lions play tonight. I could not confirm the Palace–Arsenal score, so the writer must check it and the table gap. The Michigan women's basketball feature rests on search snippets (AP piece around Dec 11, NCAA.com on Nov 6). Its current record is not confirmed, and the writer is told to drop numbers that can't be confirmed. BBC, FT and the team sites blocked fetching, and NPR timed out, so several summaries rest on feed descriptions and search results. Each 'when' field says how sure the date is."
+    },
+    {
+      "date": "2026-12-29",
+      "candidates": 144,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "follow-up",
+        "news",
+        "news",
+        "news",
+        "news",
+        "preview"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "Led with Cuba because the story turned overnight: Cuba cut diplomatic ties and Trump now talks of regime change. The reader only knew the strike itself, so this runs as a follow-up rather than a repeat. AI goes second with Anthropic's own admission about a hidden device check in Claude Desktop, alongside the 'DeClaude' backlash at the top of Hacker News. It builds on his Dec 22 story about the Opus 5.6 restrictions without repeating it. Finland/Putin is a few days old, but the paper never ran it, and the missile was shot down over NATO airspace. Its date is stated honestly. Economy is the FT's year-end China tech sell-off, which pairs with his Dec 27 value-vs-growth story. Dropped as already known: Trump letting the chip bill become law and the Singapore Megaspeed charges (both printed yesterday; I skipped the Jensen Huang affair angle as gossip), Jan 1 reinsurance rates falling 15% (he read 15-20% on Dec 22), the Arsenal-Palace analysis (printed yesterday), the Bears' clinch, and more Michigan football transfers (another installment of the same attrition story). No Ann Arbor story earned a slot: the local feed was a meadery closing, snow-plow reminders and the mayor's 2027 hopes. A search for an Ann Arbor ordinance taking effect Jan 1 found nothing new, and the minimum wage story already ran. I searched twice for the Lions-Giants Monday night result, which could have settled the Bears' division race, and found nothing, so the Bears sat out. A search for Michigan's Dec 30 opponent was inconclusive, so the writer should not name one. Skipped: the Iran Kurdish camp item (unreliable URL), Gaza's 75,000 death toll (no new turn for this reader), and the East Coast storm (weather news, no risk angle). BBC pages could not be fetched, so the writer should confirm the Arsenal transfer details at the source. Searches used: 6."
     }
   ]
 }
