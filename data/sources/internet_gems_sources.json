@@ -865,6 +865,11 @@
       "url": "https://recreation.umich.edu/trips/",
       "type": "aggregator",
       "notes": "U-M Recreational Sports Adventure Leadership trip listings: dogsled weekends, winter outdoor trips and similar unusual outings with dates and prices."
+    },
+    {
+      "url": "https://wiki.airraidsirens.net/",
+      "type": "aggregator",
+      "notes": "Hobbyist wiki and forum for siren collectors (airraidsirens.net), with entries on makers like Federal Signal and Chrysler and links to personal projects such as VictorySiren.com."
     }
   ]
 }
