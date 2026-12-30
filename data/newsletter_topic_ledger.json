@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-29",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Michigan football",
-      "angle": "The answer to the 28 Nov 'season-arc verdict' preview: Whittingham's first-year rebuild ends its regular season 6-6 after a historic 45-0 shutout in Columbus, so the story is the size of the gap between Michigan and its rival, and what a bowl-eligible but rivalry-humiliated first year means going into the offseason.",
-      "headline": "Ohio State routs Michigan 45-0 in 'The Game'"
-    },
-    {
       "date": "2026-11-30",
       "rank": 6,
       "topic_id": "sports-arsenal",
@@ -1203,6 +1195,60 @@
       "story_type": "preview",
       "angle": "Before Fulham and the January window: what Arsenal's squad needs to keep the lead",
       "headline": "轉會窗要開了，兵工廠缺什麼？"
+    },
+    {
+      "date": "2026-12-30",
+      "rank": 1,
+      "topic_id": "ai",
+      "topic": "AI and cybersecurity",
+      "story_type": "news",
+      "angle": "AI security stops being hypothetical: a leading lab admits that code for two of its frontier models was stolen over Christmas.",
+      "headline": "谷歌承認Gemini模型程式碼被偷"
+    },
+    {
+      "date": "2026-12-30",
+      "rank": 2,
+      "topic_id": "world",
+      "topic": "US–Cuba confrontation",
+      "story_type": "follow-up",
+      "angle": "The Cuba story moves to the UN: America's closest allies won't back the strike, and Trump shifts from threats to daily talks.",
+      "headline": "聯合國開會　英法也不挺美國打古巴"
+    },
+    {
+      "date": "2026-12-30",
+      "rank": 3,
+      "topic_id": "economics",
+      "topic": "AI investment and markets",
+      "story_type": "news",
+      "angle": "The other side of the AI-stock cooldown: the spending isn't slowing, and five companies are about to outspend the rest of corporate America.",
+      "headline": "五家科技大公司　明年花錢比另外495家還多"
+    },
+    {
+      "date": "2026-12-30",
+      "rank": 4,
+      "topic_id": "local",
+      "topic": "Michigan state government",
+      "story_type": "news",
+      "angle": "A surprise exit decision: an outgoing Democratic governor signs Michigan up for a Trump school-choice program, against the wishes of her own party.",
+      "headline": "惠特默下台前　讓密州加入川普獎學金計畫"
+    },
+    {
+      "date": "2026-12-30",
+      "rank": 5,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan women's basketball",
+      "story_type": "news",
+      "angle": "The best team in Ann Arbor passes its first real test: down 12 early to its unbeaten-at-home rival, Michigan comes back to stay perfect.",
+      "headline": "密大女籃逆轉密州大　保持全勝"
+    },
+    {
+      "date": "2026-12-30",
+      "rank": 6,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "preview",
+      "angle": "Game day at Fulham, through one name: Arteta's answer to the youth question is to promise more minutes for teenager Max Dowman.",
+      "headline": "兵工廠今天戰富勒姆　小將道曼受期待"
     }
   ]
 }

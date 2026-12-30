@@ -390,6 +390,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "Led with Cuba because the story turned overnight: Cuba cut diplomatic ties and Trump now talks of regime change. The reader only knew the strike itself, so this runs as a follow-up rather than a repeat. AI goes second with Anthropic's own admission about a hidden device check in Claude Desktop, alongside the 'DeClaude' backlash at the top of Hacker News. It builds on his Dec 22 story about the Opus 5.6 restrictions without repeating it. Finland/Putin is a few days old, but the paper never ran it, and the missile was shot down over NATO airspace. Its date is stated honestly. Economy is the FT's year-end China tech sell-off, which pairs with his Dec 27 value-vs-growth story. Dropped as already known: Trump letting the chip bill become law and the Singapore Megaspeed charges (both printed yesterday; I skipped the Jensen Huang affair angle as gossip), Jan 1 reinsurance rates falling 15% (he read 15-20% on Dec 22), the Arsenal-Palace analysis (printed yesterday), the Bears' clinch, and more Michigan football transfers (another installment of the same attrition story). No Ann Arbor story earned a slot: the local feed was a meadery closing, snow-plow reminders and the mayor's 2027 hopes. A search for an Ann Arbor ordinance taking effect Jan 1 found nothing new, and the minimum wage story already ran. I searched twice for the Lions-Giants Monday night result, which could have settled the Bears' division race, and found nothing, so the Bears sat out. A search for Michigan's Dec 30 opponent was inconclusive, so the writer should not name one. Skipped: the Iran Kurdish camp item (unreliable URL), Gaza's 75,000 death toll (no new turn for this reader), and the East Coast storm (weather news, no risk angle). BBC pages could not be fetched, so the writer should confirm the Arsenal transfer details at the source. Searches used: 6."
+    },
+    {
+      "date": "2026-12-30",
+      "candidates": 154,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "follow-up",
+        "news",
+        "news",
+        "news",
+        "preview"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "The paper leads with Google's admission that code for two Gemini models was stolen over Christmas. It is the most important AI security story of the week, entirely new to the reader, and confirmed by Google's own blog, which I read. Cuba runs again because there is a real turn: the UN Security Council meeting where Britain and France refused to back the strike, Guterres calling it illegal, and Trump now talking to Havana every day. Ordinary reaction pieces would not have earned another installment. The FT's $1.2tn capex story is the other side of the 'AI stocks cooled' theme he read on Dec 27; figures checked against Goldman and JPMorgan forecasts because the FT page was paywalled. For local, Whitmer's last-minute opt-in to the federal scholarship program beat year-ahead roundups and a pizzeria closing. Dropped as already known: the 1/1 reinsurance rate fall (read Dec 22), Trump letting the chip bill become law (Dec 28), Anthropic removing Claude's device scanner (Dec 29), and more Michigan football transfers. Skipped the unverified viral tweet about Opus 5.6 'sabotage' and the Meta/Alexandr Wang recording (water-cooler). Skipped the California storms (still only a forecast) and kept climate out today rather than force it. Sports: the women's comeback win over 12-1 Michigan State is a real result. Arsenal runs on game day with a new angle (Dowman), not a rerun of yesterday's Fulham preview. Michigan men's basketball (home tonight) and Bears-Lions were both previewed recently. BBC and FT pages could not be fetched, so the Guterres quote and Dowman details come from feed summaries; no Arsenal-Fulham kick-off time stated. No reported Dickert hire needed verifying: recent Michigan Daily pieces already refer to Dickert as coach."
     }
   ]
 }
