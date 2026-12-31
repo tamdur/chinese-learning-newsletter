@@ -407,6 +407,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "The paper leads with Google's admission that code for two Gemini models was stolen over Christmas. It is the most important AI security story of the week, entirely new to the reader, and confirmed by Google's own blog, which I read. Cuba runs again because there is a real turn: the UN Security Council meeting where Britain and France refused to back the strike, Guterres calling it illegal, and Trump now talking to Havana every day. Ordinary reaction pieces would not have earned another installment. The FT's $1.2tn capex story is the other side of the 'AI stocks cooled' theme he read on Dec 27; figures checked against Goldman and JPMorgan forecasts because the FT page was paywalled. For local, Whitmer's last-minute opt-in to the federal scholarship program beat year-ahead roundups and a pizzeria closing. Dropped as already known: the 1/1 reinsurance rate fall (read Dec 22), Trump letting the chip bill become law (Dec 28), Anthropic removing Claude's device scanner (Dec 29), and more Michigan football transfers. Skipped the unverified viral tweet about Opus 5.6 'sabotage' and the Meta/Alexandr Wang recording (water-cooler). Skipped the California storms (still only a forecast) and kept climate out today rather than force it. Sports: the women's comeback win over 12-1 Michigan State is a real result. Arsenal runs on game day with a new angle (Dowman), not a rerun of yesterday's Fulham preview. Michigan men's basketball (home tonight) and Bears-Lions were both previewed recently. BBC and FT pages could not be fetched, so the Guterres quote and Dowman details come from feed summaries; no Arsenal-Fulham kick-off time stated. No reported Dickert hire needed verifying: recent Michigan Daily pieces already refer to Dickert as coach."
+    },
+    {
+      "date": "2026-12-31",
+      "candidates": 160,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "news",
+        "follow-up",
+        "local-service",
+        "news",
+        "news"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "AI leads with the NYT/Semafor report that Anthropic cut off SpaceX for distilling Claude. It pairs naturally with yesterday's Gemini theft story but tells him something different: a model can be copied through its answers, not only through a hack. Second is the Chinese car ban, which is new to him, consequential for Michigan's auto industry, and the next step after the chip-export laws he has followed. Economy combines the Fed minutes (more hikes in 2027, stocks down) with oil rising this morning as Trump weighs Iran strikes. That reverses both the Dec 23 'no plans' line and the Dec 25 'cheaper oil next year' outlook he read. Local is the judge freezing the Saline Barn data center's tax break, a real turn in a thread he has followed since early December. Sports are the results of the two previews he read: Michigan beating Toledo with Thiam back, and Arsenal's 2-1 win at Fulham. Dropped as already known: the FBI joining the Gemini investigation, Whitmer's FOIA signing (run Dec 23), the tax-credit scholarship (run yesterday), the Michigan women beating Michigan State (run yesterday), Hartman's surgery, the Anthropic device-scanner removal, the Jan 1 minimum wage (run Dec 25), the Swiss Re cat losses, the Cuba UN and 'free Cuba' follow-ups, and the New Year ceasefire. Also considered and left out: the California storm and the first-ever Rose Parade postponement, the 15% copper tariff, the Pentagon's Taiwan report, and the Bears-Lions preview (already previewed Dec 27). Never runs: the Meta/Alexandr Wang leaked-audio story (water-cooler), the Epstein report, the Nigerian concert rampage. The search index is stale: it returned no Dec 30 results for the Arsenal or Toledo games, the Iran strikes, or the signing. So the Arsenal story rests on the BBC Sport RSS items and does not name scorers; the Toledo facts come from the Michigan Daily recap; the car-ban details come from December coverage of the bill's passage plus the BBC headline on the signing. FT and BBC pages could not be fetched, so the oil/Iran detail is limited to the FT headline and summary."
     }
   ]
 }
