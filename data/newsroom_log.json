@@ -424,6 +424,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "AI leads with the NYT/Semafor report that Anthropic cut off SpaceX for distilling Claude. It pairs naturally with yesterday's Gemini theft story but tells him something different: a model can be copied through its answers, not only through a hack. Second is the Chinese car ban, which is new to him, consequential for Michigan's auto industry, and the next step after the chip-export laws he has followed. Economy combines the Fed minutes (more hikes in 2027, stocks down) with oil rising this morning as Trump weighs Iran strikes. That reverses both the Dec 23 'no plans' line and the Dec 25 'cheaper oil next year' outlook he read. Local is the judge freezing the Saline Barn data center's tax break, a real turn in a thread he has followed since early December. Sports are the results of the two previews he read: Michigan beating Toledo with Thiam back, and Arsenal's 2-1 win at Fulham. Dropped as already known: the FBI joining the Gemini investigation, Whitmer's FOIA signing (run Dec 23), the tax-credit scholarship (run yesterday), the Michigan women beating Michigan State (run yesterday), Hartman's surgery, the Anthropic device-scanner removal, the Jan 1 minimum wage (run Dec 25), the Swiss Re cat losses, the Cuba UN and 'free Cuba' follow-ups, and the New Year ceasefire. Also considered and left out: the California storm and the first-ever Rose Parade postponement, the 15% copper tariff, the Pentagon's Taiwan report, and the Bears-Lions preview (already previewed Dec 27). Never runs: the Meta/Alexandr Wang leaked-audio story (water-cooler), the Epstein report, the Nigerian concert rampage. The search index is stale: it returned no Dec 30 results for the Arsenal or Toledo games, the Iran strikes, or the signing. So the Arsenal story rests on the BBC Sport RSS items and does not name scorers; the Toledo facts come from the Michigan Daily recap; the car-ban details come from December coverage of the bill's passage plus the BBC headline on the signing. FT and BBC pages could not be fetched, so the oil/Iran detail is limited to the FT headline and summary."
+    },
+    {
+      "date": "2027-01-01",
+      "candidates": 156,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "news",
+        "local-service",
+        "news",
+        "preview",
+        "news"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "The Semafor report on the White House AI accord leads. It's AI oversight news with a deadline attached, and it follows directly from the METR and EIM-1 stories he has read. Second is the 35% tariff on Canadian cars and parts, the economy story that hits Michigan hardest. Benson's swearing-in today runs as local service with the laws that start today; I left out the minimum wage, which he already read on Dec 25, and led with the Medicaid work requirements and higher unemployment benefits. For world I picked Taiwan's pushback over the 'China (Taiwan!)' post, which we never ran. It is dated honestly to Dec 28-30 and includes the Pentagon's warning. I dropped these because he already knows them: the Fed minutes, oil rising on Iran fears (Trump now saying 'nothing imminent' isn't enough of a change), the SpaceX distillation story, the reinsurance renewals (he read on Dec 22 that prices would fall 15-20%), the Whitmer scholarship decision, the Toledo and MSU basketball games, and the Fulham win. I skipped crime items (Platt Road shooting, police chase, the Georgia killing) and the Kiefer Sutherland charges as water-cooler stories. I left out Grok 5 and River-1 because I couldn't confirm their details. On reporting: the Semafor article supplied the accord details; a search found the Lions beat the Giants 17-10 Monday, which turns Sunday into a true division decider; AP confirmed the Taiwan facts. My searches for the Canada tariff only turned up older 25%/50% reports, so the writer is told to stick to the NPR and BBC facts. A search for Arsenal's next match came up empty, so the Arsenal story is built on the Dowman contract and the penalty ruling."
     }
   ]
 }

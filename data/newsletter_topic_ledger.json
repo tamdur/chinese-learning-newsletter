@@ -1,60 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-01",
-      "rank": 1,
-      "topic_id": "ai",
-      "topic": "AI safety and regulation",
-      "story_type": "news",
-      "angle": "The AI story turns from money to brakes: a month after its record IPO, the first public frontier lab slows its own next model and asks Washington to make slowing down a legal requirement.",
-      "headline": "Anthropic 放慢腳步，請政府設「限速」"
-    },
-    {
-      "date": "2026-12-01",
-      "rank": 2,
-      "topic_id": "world",
-      "topic": "Spanish general election",
-      "story_type": "follow-up",
-      "angle": "The answer to the Nov 27 preview: one of the last centre-left governments in a big EU country falls, but the right won less than the polls predicted and Feijóo will need Vox to govern.",
-      "headline": "西班牙大選，右派拿下過半"
-    },
-    {
-      "date": "2026-12-01",
-      "rank": 3,
-      "topic_id": "ai",
-      "topic": "Nvidia leadership succession",
-      "story_type": "news",
-      "angle": "The Nvidia succession story becomes a national-security story: the founder's resignation ties back to the chip-smuggling company the paper covered on Nov 22, and Congress now wants answers on whether AI-chip secrets were exposed to China.",
-      "headline": "黃仁勳今天到國會回答問題"
-    },
-    {
-      "date": "2026-12-01",
-      "rank": 4,
-      "topic_id": "local",
-      "topic": "Ann Arbor-area data centers",
-      "story_type": "local-service",
-      "angle": "A new local thread: the AI build-out arrives in Washtenaw County's backyard, raising questions about water and power for nearby residents.",
-      "headline": "AI 資料中心，可能蓋到安娜堡南邊"
-    },
-    {
-      "date": "2026-12-01",
-      "rank": 5,
-      "topic_id": "sports-michigan",
-      "topic": "Michigan women's basketball",
-      "story_type": "news",
-      "angle": "A first look at a Michigan team that is winning: the No. 2 women stay unbeaten at 8-0, a hometown contrast to the 45-0 football loss he read about on Nov 29.",
-      "headline": "密大女籃大勝48分，八戰全勝"
-    },
-    {
-      "date": "2026-12-01",
-      "rank": 6,
-      "topic_id": "sports-arsenal",
-      "topic": "Arsenal FC",
-      "story_type": "preview",
-      "angle": "A busy-schedule lens: three days after the City draw, the leaders go to an in-form Brentford still short of attacking players. Brentford was once Saka's target return date, and he will now miss it.",
-      "headline": "兵工廠明天客場打布倫特福德"
-    },
-    {
       "date": "2026-12-02",
       "rank": 1,
       "topic_id": "ai",
@@ -1295,6 +1241,60 @@
       "story_type": "news",
       "angle": "The result of yesterday's preview: a 2-1 win at Craven Cottage carried by Raya, plus Arteta shutting down talk of selling Lewis-Skelly before the January window.",
       "headline": "兵工廠客場2比1贏富勒姆"
+    },
+    {
+      "date": "2027-01-01",
+      "rank": 1,
+      "topic_id": "ai",
+      "topic": "AI safety and oversight",
+      "story_type": "news",
+      "angle": "Deadline day for the voluntary White House Accord on Super Intelligence: labs hire outside auditors, and the government bets on companies policing themselves rather than passing new laws.",
+      "headline": "AI公司請外人查安全"
+    },
+    {
+      "date": "2027-01-01",
+      "rank": 2,
+      "topic_id": "economics",
+      "topic": "US tariffs and trade",
+      "story_type": "news",
+      "angle": "Trade war with Canada escalates: 35% tariffs on Canadian vehicles and parts hit the cross-border supply chain Michigan's auto industry runs on.",
+      "headline": "美國對加拿大汽車加稅到35%"
+    },
+    {
+      "date": "2027-01-01",
+      "rank": 3,
+      "topic_id": "local",
+      "topic": "Michigan state government",
+      "story_type": "local-service",
+      "angle": "Inauguration day: Benson takes office with full Democratic control of Lansing, as Healthy Michigan work requirements and higher unemployment benefits start.",
+      "headline": "班森今天當上密西根州長"
+    },
+    {
+      "date": "2027-01-01",
+      "rank": 4,
+      "topic_id": "world",
+      "topic": "US–China chips and Taiwan",
+      "story_type": "news",
+      "angle": "Trump's 'China (Taiwan!)' post draws a rare public rebuke from Taipei, while the Pentagon warns China's military buildup raises the risk of a Taiwan showdown.",
+      "headline": "台灣回應川普：「台灣就是台灣」"
+    },
+    {
+      "date": "2027-01-01",
+      "rank": 5,
+      "topic_id": "sports-chicago",
+      "topic": "Chicago Bears",
+      "story_type": "preview",
+      "angle": "Now a true winner-take-the-division game: Bears and Lions both 12-3 going into Sunday at Soldier Field.",
+      "headline": "熊隊對獅子隊，週日爭分區冠軍"
+    },
+    {
+      "date": "2027-01-01",
+      "rank": 6,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "news",
+      "angle": "Arsenal Line (兵工廠線): as the January window opens, Arsenal lock up teenage star Dowman to 2029, and a panel backs Arteta on the Maguire penalty.",
+      "headline": "兵工廠留住17歲的Dowman"
     }
   ]
 }
