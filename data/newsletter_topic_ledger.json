@@ -1,60 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-02",
-      "rank": 1,
-      "topic_id": "ai",
-      "topic": "AI and cybersecurity",
-      "story_type": "news",
-      "angle": "AI as a security risk to the financial system: a false 'encryption is broken' panic gives way to a real, smaller result, and regulators start asking banks for contingency plans against AI-driven codebreaking.",
-      "headline": "AI破解密碼是假消息，銀行還是很擔心"
-    },
-    {
-      "date": "2026-12-02",
-      "rank": 2,
-      "topic_id": "economics",
-      "topic": "Warren Buffett / Berkshire Hathaway",
-      "story_type": "news",
-      "angle": "The end of an era for American investing: the man who made patient, long-term stock-picking famous dies, a year after handing Berkshire to his successor.",
-      "headline": "股神巴菲特過世，96歲"
-    },
-    {
-      "date": "2026-12-02",
-      "rank": 3,
-      "topic_id": "policy",
-      "topic": "US permitting reform",
-      "story_type": "follow-up",
-      "angle": "The answer to the Nov 30 'now it goes to the House' story: the permitting overhaul clears Congress, and the trade-off between faster building and weaker environmental protection becomes law.",
-      "headline": "加快蓋電線的法案過關，送到川普手上"
-    },
-    {
-      "date": "2026-12-02",
-      "rank": 4,
-      "topic_id": "local",
-      "topic": "Michigan dam safety",
-      "story_type": "local-service",
-      "angle": "Flood risk as a Michigan law: after years of stalling, and after this spring's floods, the state moves to raise its weak dam standards and inspections.",
-      "headline": "密西根水壩安全新法，等州長簽名"
-    },
-    {
-      "date": "2026-12-02",
-      "rank": 5,
-      "topic_id": "sports-chicago",
-      "topic": "Chicago Cubs",
-      "story_type": "news",
-      "angle": "A new Cubs thread: the offseason stops before it starts, because owners lock out players over a first-ever salary cap and the union vows to fight.",
-      "headline": "大聯盟停工，小熊隊的冬天卡住了"
-    },
-    {
-      "date": "2026-12-02",
-      "rank": 6,
-      "topic_id": "sports-michigan",
-      "topic": "Michigan basketball",
-      "story_type": "follow-up",
-      "angle": "The 123-point team of mid-November has stumbled: two big losses in a week and a scare against a winless opponent show how fast a rebuilt champion can slip under first-year coach Boynton.",
-      "headline": "密西根男籃大輸兩場後，又差點出事"
-    },
-    {
       "date": "2026-12-03",
       "rank": 1,
       "topic_id": "ai",
@@ -1295,6 +1241,60 @@
       "story_type": "news",
       "angle": "Arsenal Line (兵工廠線): as the January window opens, Arsenal lock up teenage star Dowman to 2029, and a panel backs Arteta on the Maguire penalty.",
       "headline": "兵工廠留住17歲的Dowman"
+    },
+    {
+      "date": "2027-01-02",
+      "rank": 1,
+      "topic_id": "world",
+      "topic": "US–Iran war",
+      "story_type": "news",
+      "angle": "The decision he was weighing has been made: the Iran war restarts in a joint US–Israel attack, two days before Democrats take Congress.",
+      "headline": "美國和以色列再次攻打伊朗"
+    },
+    {
+      "date": "2027-01-02",
+      "rank": 2,
+      "topic_id": "ai",
+      "topic": "Anthropic / Claude privacy",
+      "story_type": "follow-up",
+      "angle": "The privacy story widens: not a two-week test but a two-year leak of chat titles and locations to an outside firm, admitted by Anthropic.",
+      "headline": "Anthropic承認：兩年來把聊天資料給別家公司"
+    },
+    {
+      "date": "2027-01-02",
+      "rank": 3,
+      "topic_id": "local",
+      "topic": "Michigan open records / Gov. Benson",
+      "story_type": "news",
+      "angle": "Michigan's transparency law, three years early: the new governor opens her own records on day one, and reporters put it to the test.",
+      "headline": "新州長班森第一天就公開紀錄"
+    },
+    {
+      "date": "2027-01-02",
+      "rank": 4,
+      "topic_id": "climate",
+      "topic": "El Niño storms / California",
+      "story_type": "news",
+      "angle": "The quiet cat year ends loudly: an El Niño storm floods Los Angeles and postpones the Rose Bowl for the first time ever.",
+      "headline": "暴風雨打到洛杉磯，玫瑰盃第一次延期"
+    },
+    {
+      "date": "2027-01-02",
+      "rank": 5,
+      "topic_id": "sports-michigan",
+      "topic": "Michigan women's basketball",
+      "story_type": "news",
+      "angle": "Depth test passed: the unbeaten No. 2 team wins big on the road without its star, and a new scorer steps up.",
+      "headline": "少了明星，密西根女籃還是大勝"
+    },
+    {
+      "date": "2027-01-02",
+      "rank": 6,
+      "topic_id": "sports-arsenal",
+      "topic": "Arsenal FC",
+      "story_type": "preview",
+      "angle": "Preview: the leaders start 2027 at home to Ipswich, with Arteta naming Rice the key man and a Vini Jr loan rumor in the air.",
+      "headline": "兵工廠新年首戰，主場對上伊普斯威奇"
     }
   ]
 }

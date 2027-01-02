@@ -441,6 +441,23 @@
       ],
       "dropped_by_writer": [],
       "rationale": "The Semafor report on the White House AI accord leads. It's AI oversight news with a deadline attached, and it follows directly from the METR and EIM-1 stories he has read. Second is the 35% tariff on Canadian cars and parts, the economy story that hits Michigan hardest. Benson's swearing-in today runs as local service with the laws that start today; I left out the minimum wage, which he already read on Dec 25, and led with the Medicaid work requirements and higher unemployment benefits. For world I picked Taiwan's pushback over the 'China (Taiwan!)' post, which we never ran. It is dated honestly to Dec 28-30 and includes the Pentagon's warning. I dropped these because he already knows them: the Fed minutes, oil rising on Iran fears (Trump now saying 'nothing imminent' isn't enough of a change), the SpaceX distillation story, the reinsurance renewals (he read on Dec 22 that prices would fall 15-20%), the Whitmer scholarship decision, the Toledo and MSU basketball games, and the Fulham win. I skipped crime items (Platt Road shooting, police chase, the Georgia killing) and the Kiefer Sutherland charges as water-cooler stories. I left out Grok 5 and River-1 because I couldn't confirm their details. On reporting: the Semafor article supplied the accord details; a search found the Lions beat the Giants 17-10 Monday, which turns Sunday into a true division decider; AP confirmed the Taiwan facts. My searches for the Canada tariff only turned up older 25%/50% reports, so the writer is told to stick to the NPR and BBC facts. A search for Arsenal's next match came up empty, so the Arsenal story is built on the Dowman contract and the penalty ruling."
+    },
+    {
+      "date": "2027-01-02",
+      "candidates": 160,
+      "selected": 6,
+      "printed": 6,
+      "sports_selected": 2,
+      "story_types": [
+        "news",
+        "follow-up",
+        "news",
+        "news",
+        "news",
+        "preview"
+      ],
+      "dropped_by_writer": [],
+      "rationale": "The Iran strikes lead the paper. The reader's Dec 31 issue left Trump undecided, and now he has acted. The oil and markets angle goes inside that story rather than getting its own slot. For AI, I chose Anthropic's admission that it sent chat titles and locations to Sift for more than two years. It is a real turn on the Dec 29 privacy story, broader than the 12-day test he read about, and the company confirmed it. The runner-up was River-1-Base (HN 1114): a 2.66T-parameter open-weight base model that its four-person team says it trained in 60 days. I fetched the page, but all the benchmarks are the company's own, it is a base model, and there is no safety section. It is worth a feature if others confirm it. For local, the Benson FOIA portal beat a second inauguration story: the 2029 start date and Bridge's test requests are new to him. For climate, the California storm and first-ever Rose Bowl postponement fit his catastrophe-risk work. I dropped the Jan 1 reinsurance renewal results (Howden, Marsh, Aon at 15 to 20% cheaper) because he read that forecast on Dec 22, and the outcome only confirms it. Other drops: the AI-audits accord and Canada tariffs (both ran yesterday); the Cuba follow-ups (no new turn); Medicaid and new Michigan laws (run Jan 1 and Dec 25); the Zeldin UN dual role and the NCPC golf course (minor next to Iran); the Michigan crime items and the Epstein report (water-cooler); UK energy bills (not his market). Sports: the women's team win at Purdue is a fresh result. Bears–Lions was previewed in full yesterday and is not played until Sunday, so it waits for the result. I searched twice for the Michigan men's game against Washington today and found only a bare NCAA schedule listing with no preview, so I didn't run it. The Michigan football portal churn (Rod Moore to the draft, offensive linemen into the portal) is more of what he already knows. That left the Arsenal preview for the second slot. I used about six web searches and fetches. BBC and Verge pages would not load, so those facts come from feed summaries plus Bridge, Semafor and Michigan Daily pages I did read."
     }
   ]
 }
